@@ -1,19 +1,19 @@
 {
-  "checkedAt": "2026-11-28T13:03:15+00:00",
+  "checkedAt": "2026-11-28T20:56:52+00:00",
   "fullyComprehensive": false,
   "completeHistoricalBackfill": false,
-  "retentionStart": "2023-11-28",
+  "retentionStart": "2023-11-29",
   "discovery": {
-    "lastAttemptAt": "2026-11-28T13:03:15+00:00",
+    "lastAttemptAt": "2026-11-28T20:56:52+00:00",
     "feedCount": 9,
     "successfulFeeds": 9,
     "successfulArchivePages": 1,
-    "newsCandidates": 1875,
-    "newsArticlesChecked": 70,
+    "newsCandidates": 1874,
+    "newsArticlesChecked": 61,
     "deferredNewsArticles": 0,
-    "officialFetches": 73,
+    "officialFetches": 45,
     "confirmedOfficialAnnouncements": 440,
-    "pendingNewsArticles": 1133,
+    "pendingNewsArticles": 1132,
     "skippedReviewedArticles": 26,
     "archiveCursors": {
       "Security NEXT 月別記事": [
@@ -56,14 +56,50 @@
       ]
     },
     "tdnet": {
-      "lastAttemptAt": "2026-11-28T13:06:22+00:00",
-      "listPagesChecked": 4,
+      "lastAttemptAt": "2026-11-28T20:59:05+00:00",
+      "listPagesChecked": 2,
       "documentsChecked": 20,
       "pendingListPages": 0,
-      "pendingDocuments": 40
+      "pendingDocuments": 41
     }
   },
   "sourceErrors": [
+    {
+      "url": "https://scan.netsecurity.ne.jp/article/2026/11/26/56904.html",
+      "error": "HTTPError: HTTP Error 502: Gateway Error"
+    },
+    {
+      "url": "https://scan.netsecurity.ne.jp/article/2026/11/26/56903.html",
+      "error": "HTTPError: HTTP Error 502: Gateway Error"
+    },
+    {
+      "url": "https://scan.netsecurity.ne.jp/article/2026/11/18/56825.html",
+      "error": "HTTPError: HTTP Error 502: Gateway Error"
+    },
+    {
+      "url": "https://scan.netsecurity.ne.jp/article/2026/11/18/56824.html",
+      "error": "HTTPError: HTTP Error 502: Gateway Error"
+    },
+    {
+      "url": "https://scan.netsecurity.ne.jp/article/2026/11/18/56822.html",
+      "error": "HTTPError: HTTP Error 502: Gateway Error"
+    },
+    {
+      "url": "https://scan.netsecurity.ne.jp/article/2026/11/09/56702.html",
+      "error": "HTTPError: HTTP Error 502: Gateway Error"
+    },
+    {
+      "url": "https://scan.netsecurity.ne.jp/article/2026/11/05/56677.html",
+      "error": "HTTPError: HTTP Error 502: Gateway Error"
+    },
+    {
+      "url": "https://scan.netsecurity.ne.jp/article/2026/11/02/56643.html",
+      "error": "HTTPError: HTTP Error 502: Gateway Error"
+    },
+    {
+      "url": "https://scan.netsecurity.ne.jp/article/2026/11/02/56639.html",
+      "error": "HTTPError: HTTP Error 502: Gateway Error"
+    },
     {
       "url": "https://www.lashinbang.com/info/26357/",
       "error": "HTTP Error 403: Forbidden"
@@ -237,6 +273,18 @@
       "error": "HTTP Error 404: Not Found"
     },
     {
+      "url": "https://www.release.tdnet.info/inbs/140120261020553396.pdf",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://www.release.tdnet.info/inbs/140120261020553586.pdf",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://www.release.tdnet.info/inbs/140120261020553707.pdf",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
       "url": "https://www.active-pro.jp/news/4303/",
       "error": "<urlopen error [Errno 101] Network is unreachable>"
     },
@@ -289,10 +337,6 @@
       "error": "HTTP Error 403: Forbidden"
     },
     {
-      "url": "https://www.bunbun.co.jp/news/20261113.html",
-      "error": "<urlopen error timed out>"
-    },
-    {
       "url": "https://www.nikkei.co.jp/",
       "error": "Redirect to an unregistered host"
     },
@@ -343,11 +387,11 @@
   ],
   "candidateTriageCounts": {
     "out_of_scope": 9,
-    "needs_source_lookup": 531,
+    "needs_source_lookup": 521,
     "reopened": 14,
     "covered": 9,
-    "fetch_failed": 102,
-    "needs_review": 505,
+    "fetch_failed": 111,
+    "needs_review": 506,
     "duplicate": 3
   },
   "baselineReview": {
@@ -1339,7 +1383,7 @@
       "reportedDate": "2026-10-16",
       "publisher": "ITmedia NEWS 全新着",
       "firstSeenAt": "2026-10-16T23:15:06+00:00",
-      "lastCheckedAt": "2026-11-28T13:03:15+00:00",
+      "lastCheckedAt": "2026-11-28T20:56:52+00:00",
       "attempts": 78,
       "reasons": [
         {
@@ -1643,7 +1687,7 @@
       "reportedDate": "2026-10-14",
       "publisher": "ScanNetSecurity",
       "firstSeenAt": "2026-10-16T23:19:33+00:00",
-      "lastCheckedAt": "2026-11-13T07:38:29+00:00",
+      "lastCheckedAt": "2026-11-28T20:56:52+00:00",
       "attempts": 6,
       "reasons": [
         {
@@ -3040,8 +3084,8 @@
       "reportedDate": "2026-06-10",
       "publisher": "Security NEXT 月別記事",
       "firstSeenAt": "2026-10-17T08:44:56+00:00",
-      "lastCheckedAt": "2026-11-13T07:38:29+00:00",
-      "attempts": 7,
+      "lastCheckedAt": "2026-11-28T20:56:52+00:00",
+      "attempts": 8,
       "reasons": [
         {
           "url": "https://www.kyuden.co.jp/td.html",
@@ -6908,7 +6952,7 @@
       "reportedDate": "2026-10-20",
       "publisher": "ITmedia 総合",
       "firstSeenAt": "2026-10-20T13:30:18+00:00",
-      "lastCheckedAt": "2026-11-28T13:03:15+00:00",
+      "lastCheckedAt": "2026-11-28T20:56:52+00:00",
       "attempts": 44,
       "reasons": [
         {
@@ -12619,24 +12663,6 @@
       "recordIds": []
     },
     {
-      "newsSource": "https://www.security-next.com/151466",
-      "title": "複数端末やサーバがランサム被害、情報流出の可能性 - 中嶋製作所",
-      "reportedDate": "2023-11-28",
-      "publisher": "Security NEXT 月別記事",
-      "firstSeenAt": "2026-10-22T09:50:55+00:00",
-      "lastCheckedAt": "2026-11-24T00:54:58+00:00",
-      "attempts": 0,
-      "reasons": [
-        {
-          "url": "https://www.security-next.com/151466",
-          "reason": "No direct official announcement link found"
-        }
-      ],
-      "classification": "needs_source_lookup",
-      "reason": "自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。",
-      "recordIds": []
-    },
-    {
       "newsSource": "https://internet.watch.impress.co.jp/docs/news/2150509.html",
       "title": "カプコンのオンラインサービスで約1177万件のユーザー情報漏えい、パスワードの不正な変更も　",
       "reportedDate": "2026-10-22",
@@ -13694,7 +13720,7 @@
       "reportedDate": "2026-10-23",
       "publisher": "ITmedia 総合",
       "firstSeenAt": "2026-10-23T09:48:37+00:00",
-      "lastCheckedAt": "2026-11-28T13:03:15+00:00",
+      "lastCheckedAt": "2026-11-28T20:56:52+00:00",
       "attempts": 20,
       "reasons": [
         {
@@ -13832,7 +13858,7 @@
       "reportedDate": "2026-10-26",
       "publisher": "ITmedia 総合",
       "firstSeenAt": "2026-10-26T03:50:52+00:00",
-      "lastCheckedAt": "2026-11-28T13:03:15+00:00",
+      "lastCheckedAt": "2026-11-28T20:56:52+00:00",
       "attempts": 2,
       "reasons": [
         {
@@ -15946,15 +15972,15 @@
       "reportedDate": "2026-11-02",
       "publisher": "ScanNetSecurity",
       "firstSeenAt": "2026-11-01T23:45:23+00:00",
-      "lastCheckedAt": "2026-11-26T00:23:30+00:00",
-      "attempts": 0,
+      "lastCheckedAt": "2026-11-28T20:56:52+00:00",
+      "attempts": 1,
       "reasons": [
         {
           "url": "https://scan.netsecurity.ne.jp/article/2026/11/02/56643.html",
-          "reason": "No direct official announcement link found"
+          "reason": "HTTPError: HTTP Error 502: Gateway Error"
         }
       ],
-      "classification": "needs_source_lookup",
+      "classification": "fetch_failed",
       "reason": "自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。",
       "recordIds": []
     },
@@ -15964,7 +15990,7 @@
       "reportedDate": "2026-11-02",
       "publisher": "ScanNetSecurity",
       "firstSeenAt": "2026-11-01T23:45:23+00:00",
-      "lastCheckedAt": "2026-11-26T00:23:30+00:00",
+      "lastCheckedAt": "2026-11-28T20:56:52+00:00",
       "attempts": 0,
       "reasons": [
         {
@@ -15982,7 +16008,7 @@
       "reportedDate": "2026-11-02",
       "publisher": "ScanNetSecurity",
       "firstSeenAt": "2026-11-01T23:45:23+00:00",
-      "lastCheckedAt": "2026-11-26T00:23:30+00:00",
+      "lastCheckedAt": "2026-11-28T20:56:52+00:00",
       "attempts": 0,
       "reasons": [
         {
@@ -16000,15 +16026,15 @@
       "reportedDate": "2026-11-02",
       "publisher": "ScanNetSecurity",
       "firstSeenAt": "2026-11-01T23:45:23+00:00",
-      "lastCheckedAt": "2026-11-26T00:23:30+00:00",
-      "attempts": 0,
+      "lastCheckedAt": "2026-11-28T20:56:52+00:00",
+      "attempts": 1,
       "reasons": [
         {
           "url": "https://scan.netsecurity.ne.jp/article/2026/11/02/56639.html",
-          "reason": "No direct official announcement link found"
+          "reason": "HTTPError: HTTP Error 502: Gateway Error"
         }
       ],
-      "classification": "needs_source_lookup",
+      "classification": "fetch_failed",
       "reason": "自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。",
       "recordIds": []
     },
@@ -16018,7 +16044,7 @@
       "reportedDate": "2026-11-02",
       "publisher": "ScanNetSecurity",
       "firstSeenAt": "2026-11-01T23:45:23+00:00",
-      "lastCheckedAt": "2026-11-26T00:23:30+00:00",
+      "lastCheckedAt": "2026-11-28T20:56:52+00:00",
       "attempts": 0,
       "reasons": [
         {
@@ -16036,8 +16062,8 @@
       "reportedDate": "2026-11-02",
       "publisher": "ITmedia NEWS 全新着",
       "firstSeenAt": "2026-11-02T03:01:44+00:00",
-      "lastCheckedAt": "2026-11-26T00:23:30+00:00",
-      "attempts": 40,
+      "lastCheckedAt": "2026-11-28T20:56:52+00:00",
+      "attempts": 41,
       "reasons": [
         {
           "url": "https://corp.world.co.jp/company/notice/pdf/20261030_%E4%B8%8D%E6%AD%A3%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9%E3%81%AB%E3%82%88%E3%82%8B%E5%80%8B%E4%BA%BA%E6%83%85%E5%A0%B1%E6%B5%81%E5%87%BA_%E9%96%8B%E7%A4%BA.pdf",
@@ -16054,8 +16080,8 @@
       "reportedDate": "2026-11-02",
       "publisher": "ITmedia NEWS 全新着",
       "firstSeenAt": "2026-11-02T03:01:44+00:00",
-      "lastCheckedAt": "2026-11-26T00:23:30+00:00",
-      "attempts": 40,
+      "lastCheckedAt": "2026-11-28T20:56:52+00:00",
+      "attempts": 41,
       "reasons": [
         {
           "url": "https://www.club-tourism.co.jp/jpn/news/2026/1031/",
@@ -16072,16 +16098,16 @@
       "reportedDate": "2026-11-02",
       "publisher": "ITmedia NEWS 全新着",
       "firstSeenAt": "2026-11-02T04:10:22+00:00",
-      "lastCheckedAt": "2026-11-26T00:23:30+00:00",
-      "attempts": 40,
+      "lastCheckedAt": "2026-11-28T20:56:52+00:00",
+      "attempts": 41,
       "reasons": [
-        {
-          "url": "https://www.nttdata.com/global/ja/news/release/2026/103101/",
-          "reason": "ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed"
-        },
         {
           "url": "https://www.rakuten-sec.co.jp/web/info/info20261031-01.html",
           "reason": "ValueError: Article encoding could not be read reliably"
+        },
+        {
+          "url": "https://www.nttdata.com/global/ja/news/release/2026/103101/",
+          "reason": "ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed"
         }
       ],
       "classification": "needs_review",
@@ -16094,7 +16120,7 @@
       "reportedDate": "2026-11-02",
       "publisher": "INTERNET Watch",
       "firstSeenAt": "2026-11-02T08:31:28+00:00",
-      "lastCheckedAt": "2026-11-26T00:23:30+00:00",
+      "lastCheckedAt": "2026-11-28T20:56:52+00:00",
       "attempts": 0,
       "reasons": [
         {
@@ -16896,7 +16922,7 @@
       "reportedDate": "2026-11-05",
       "publisher": "ScanNetSecurity",
       "firstSeenAt": "2026-11-04T23:53:31+00:00",
-      "lastCheckedAt": "2026-11-26T00:23:30+00:00",
+      "lastCheckedAt": "2026-11-28T20:56:52+00:00",
       "attempts": 0,
       "reasons": [
         {
@@ -16914,15 +16940,15 @@
       "reportedDate": "2026-11-05",
       "publisher": "ScanNetSecurity",
       "firstSeenAt": "2026-11-04T23:53:31+00:00",
-      "lastCheckedAt": "2026-11-26T00:23:30+00:00",
-      "attempts": 0,
+      "lastCheckedAt": "2026-11-28T20:56:52+00:00",
+      "attempts": 1,
       "reasons": [
         {
           "url": "https://scan.netsecurity.ne.jp/article/2026/11/05/56677.html",
-          "reason": "No direct official announcement link found"
+          "reason": "HTTPError: HTTP Error 502: Gateway Error"
         }
       ],
-      "classification": "needs_source_lookup",
+      "classification": "fetch_failed",
       "reason": "自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。",
       "recordIds": []
     },
@@ -16932,7 +16958,7 @@
       "reportedDate": "2026-11-05",
       "publisher": "ScanNetSecurity",
       "firstSeenAt": "2026-11-04T23:53:31+00:00",
-      "lastCheckedAt": "2026-11-26T00:23:30+00:00",
+      "lastCheckedAt": "2026-11-28T20:56:52+00:00",
       "attempts": 0,
       "reasons": [
         {
@@ -16950,7 +16976,7 @@
       "reportedDate": "2026-11-05",
       "publisher": "ScanNetSecurity",
       "firstSeenAt": "2026-11-04T23:53:31+00:00",
-      "lastCheckedAt": "2026-11-26T00:23:30+00:00",
+      "lastCheckedAt": "2026-11-28T20:56:52+00:00",
       "attempts": 0,
       "reasons": [
         {
@@ -16968,7 +16994,7 @@
       "reportedDate": "2026-11-05",
       "publisher": "ScanNetSecurity",
       "firstSeenAt": "2026-11-04T23:53:31+00:00",
-      "lastCheckedAt": "2026-11-26T00:23:30+00:00",
+      "lastCheckedAt": "2026-11-28T20:56:52+00:00",
       "attempts": 0,
       "reasons": [
         {
@@ -16986,7 +17012,7 @@
       "reportedDate": "2026-11-05",
       "publisher": "ScanNetSecurity",
       "firstSeenAt": "2026-11-04T23:53:31+00:00",
-      "lastCheckedAt": "2026-11-26T00:23:30+00:00",
+      "lastCheckedAt": "2026-11-28T20:56:52+00:00",
       "attempts": 0,
       "reasons": [
         {
@@ -17004,7 +17030,7 @@
       "reportedDate": "2026-11-05",
       "publisher": "ScanNetSecurity",
       "firstSeenAt": "2026-11-04T23:53:31+00:00",
-      "lastCheckedAt": "2026-11-26T00:23:30+00:00",
+      "lastCheckedAt": "2026-11-28T20:56:52+00:00",
       "attempts": 0,
       "reasons": [
         {
@@ -17274,15 +17300,19 @@
       "reportedDate": "2026-11-06",
       "publisher": "INTERNET Watch",
       "firstSeenAt": "2026-11-05T21:58:02+00:00",
-      "lastCheckedAt": "2026-11-26T00:23:30+00:00",
-      "attempts": 29,
+      "lastCheckedAt": "2026-11-28T20:56:52+00:00",
+      "attempts": 30,
       "reasons": [
         {
           "url": "https://www.npa.go.jp/bureau/cyber/pdf/R8_Vol.20cpal.pdf",
           "reason": "ValueError: PDF metadata needs review: publisher=False, date=False, title=False"
         },
         {
-          "url": "https://www.m2ri.jp/release/detail.html?id=745",
+          "url": "https://www.m2ri.jp/release/detail.html?id=741",
+          "reason": "ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed"
+        },
+        {
+          "url": "https://www.m2ri.jp/release/detail.html?id=746",
           "reason": "ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed"
         },
         {
@@ -17290,8 +17320,8 @@
           "reason": "ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed"
         },
         {
-          "url": "https://www.city.shizuoka.lg.jp/documents/59469/kaiken1014.pdf",
-          "reason": "ValueError: PDF metadata needs review: publisher=False, date=False, title=True"
+          "url": "https://internet.watch.impress.co.jp/docs/column/netliteracy/2153541.html",
+          "reason": "Remaining official links deferred by the per-run/per-article limit"
         }
       ],
       "classification": "needs_review",
@@ -17678,7 +17708,7 @@
       "reportedDate": "2026-11-06",
       "publisher": "ITmedia NEWS 全新着",
       "firstSeenAt": "2026-11-06T04:06:23+00:00",
-      "lastCheckedAt": "2026-11-25T15:38:58+00:00",
+      "lastCheckedAt": "2026-11-28T20:56:52+00:00",
       "attempts": 0,
       "reasons": [
         {
@@ -17696,7 +17726,7 @@
       "reportedDate": "2026-11-06",
       "publisher": "INTERNET Watch",
       "firstSeenAt": "2026-11-06T05:11:16+00:00",
-      "lastCheckedAt": "2026-11-26T00:23:30+00:00",
+      "lastCheckedAt": "2026-11-28T20:56:52+00:00",
       "attempts": 0,
       "reasons": [
         {
@@ -17938,7 +17968,7 @@
       "reportedDate": "2026-11-09",
       "publisher": "ScanNetSecurity",
       "firstSeenAt": "2026-11-08T23:47:58+00:00",
-      "lastCheckedAt": "2026-11-26T00:23:30+00:00",
+      "lastCheckedAt": "2026-11-28T20:56:52+00:00",
       "attempts": 0,
       "reasons": [
         {
@@ -17956,15 +17986,15 @@
       "reportedDate": "2026-11-09",
       "publisher": "ScanNetSecurity",
       "firstSeenAt": "2026-11-08T23:47:58+00:00",
-      "lastCheckedAt": "2026-11-26T00:23:30+00:00",
-      "attempts": 0,
+      "lastCheckedAt": "2026-11-28T20:56:52+00:00",
+      "attempts": 1,
       "reasons": [
         {
           "url": "https://scan.netsecurity.ne.jp/article/2026/11/09/56702.html",
-          "reason": "No direct official announcement link found"
+          "reason": "HTTPError: HTTP Error 502: Gateway Error"
         }
       ],
-      "classification": "needs_source_lookup",
+      "classification": "fetch_failed",
       "reason": "自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。",
       "recordIds": []
     },
@@ -17974,7 +18004,7 @@
       "reportedDate": "2026-11-09",
       "publisher": "ScanNetSecurity",
       "firstSeenAt": "2026-11-08T23:47:58+00:00",
-      "lastCheckedAt": "2026-11-26T00:23:30+00:00",
+      "lastCheckedAt": "2026-11-28T20:56:52+00:00",
       "attempts": 0,
       "reasons": [
         {
@@ -18210,7 +18240,7 @@
       "reportedDate": "2026-11-09",
       "publisher": "ITmedia 総合",
       "firstSeenAt": "2026-11-09T12:08:45+00:00",
-      "lastCheckedAt": "2026-11-26T00:23:30+00:00",
+      "lastCheckedAt": "2026-11-28T20:56:52+00:00",
       "attempts": 0,
       "reasons": [
         {
@@ -18246,7 +18276,7 @@
       "reportedDate": "2026-11-10",
       "publisher": "INTERNET Watch",
       "firstSeenAt": "2026-11-09T22:57:16+00:00",
-      "lastCheckedAt": "2026-11-26T00:23:30+00:00",
+      "lastCheckedAt": "2026-11-28T20:56:52+00:00",
       "attempts": 0,
       "reasons": [
         {
@@ -18890,8 +18920,8 @@
       "reportedDate": "2026-11-11",
       "publisher": "Security NEXT 月別記事",
       "firstSeenAt": "2026-11-11T17:10:38+00:00",
-      "lastCheckedAt": "2026-11-26T00:23:30+00:00",
-      "attempts": 14,
+      "lastCheckedAt": "2026-11-28T20:56:52+00:00",
+      "attempts": 15,
       "reasons": [
         {
           "url": "https://corp.raksul.com/news/press/261016raksul_studio/",
@@ -20224,15 +20254,15 @@
       "reportedDate": "2026-11-18",
       "publisher": "ScanNetSecurity",
       "firstSeenAt": "2026-11-18T04:25:47+00:00",
-      "lastCheckedAt": "2026-11-26T00:23:30+00:00",
-      "attempts": 0,
+      "lastCheckedAt": "2026-11-28T20:56:52+00:00",
+      "attempts": 1,
       "reasons": [
         {
           "url": "https://scan.netsecurity.ne.jp/article/2026/11/18/56825.html",
-          "reason": "No direct official announcement link found"
+          "reason": "HTTPError: HTTP Error 502: Gateway Error"
         }
       ],
-      "classification": "needs_source_lookup",
+      "classification": "fetch_failed",
       "reason": "自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。",
       "recordIds": []
     },
@@ -20242,15 +20272,15 @@
       "reportedDate": "2026-11-18",
       "publisher": "ScanNetSecurity",
       "firstSeenAt": "2026-11-18T04:25:47+00:00",
-      "lastCheckedAt": "2026-11-26T00:23:30+00:00",
-      "attempts": 0,
+      "lastCheckedAt": "2026-11-28T20:56:52+00:00",
+      "attempts": 1,
       "reasons": [
         {
           "url": "https://scan.netsecurity.ne.jp/article/2026/11/18/56824.html",
-          "reason": "No direct official announcement link found"
+          "reason": "HTTPError: HTTP Error 502: Gateway Error"
         }
       ],
-      "classification": "needs_source_lookup",
+      "classification": "fetch_failed",
       "reason": "自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。",
       "recordIds": []
     },
@@ -20260,7 +20290,7 @@
       "reportedDate": "2026-11-18",
       "publisher": "ScanNetSecurity",
       "firstSeenAt": "2026-11-18T04:25:47+00:00",
-      "lastCheckedAt": "2026-11-26T00:23:30+00:00",
+      "lastCheckedAt": "2026-11-28T20:56:52+00:00",
       "attempts": 0,
       "reasons": [
         {
@@ -20278,15 +20308,15 @@
       "reportedDate": "2026-11-18",
       "publisher": "ScanNetSecurity",
       "firstSeenAt": "2026-11-18T04:25:47+00:00",
-      "lastCheckedAt": "2026-11-26T00:23:30+00:00",
-      "attempts": 0,
+      "lastCheckedAt": "2026-11-28T20:56:52+00:00",
+      "attempts": 1,
       "reasons": [
         {
           "url": "https://scan.netsecurity.ne.jp/article/2026/11/18/56822.html",
-          "reason": "No direct official announcement link found"
+          "reason": "HTTPError: HTTP Error 502: Gateway Error"
         }
       ],
-      "classification": "needs_source_lookup",
+      "classification": "fetch_failed",
       "reason": "自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。",
       "recordIds": []
     },
@@ -20296,7 +20326,7 @@
       "reportedDate": "2026-11-18",
       "publisher": "ScanNetSecurity",
       "firstSeenAt": "2026-11-18T04:25:47+00:00",
-      "lastCheckedAt": "2026-11-26T00:23:30+00:00",
+      "lastCheckedAt": "2026-11-28T20:56:52+00:00",
       "attempts": 0,
       "reasons": [
         {
@@ -20314,7 +20344,7 @@
       "reportedDate": "2026-11-18",
       "publisher": "ScanNetSecurity",
       "firstSeenAt": "2026-11-18T04:25:47+00:00",
-      "lastCheckedAt": "2026-11-26T00:23:30+00:00",
+      "lastCheckedAt": "2026-11-28T20:56:52+00:00",
       "attempts": 0,
       "reasons": [
         {
@@ -20332,7 +20362,7 @@
       "reportedDate": "2026-11-18",
       "publisher": "ScanNetSecurity",
       "firstSeenAt": "2026-11-18T04:25:47+00:00",
-      "lastCheckedAt": "2026-11-26T00:23:30+00:00",
+      "lastCheckedAt": "2026-11-28T20:56:52+00:00",
       "attempts": 0,
       "reasons": [
         {
@@ -20350,7 +20380,7 @@
       "reportedDate": "2026-11-18",
       "publisher": "ScanNetSecurity",
       "firstSeenAt": "2026-11-18T04:25:47+00:00",
-      "lastCheckedAt": "2026-11-26T00:23:30+00:00",
+      "lastCheckedAt": "2026-11-28T20:56:52+00:00",
       "attempts": 0,
       "reasons": [
         {
@@ -20368,7 +20398,7 @@
       "reportedDate": "2026-11-18",
       "publisher": "ScanNetSecurity",
       "firstSeenAt": "2026-11-18T04:25:47+00:00",
-      "lastCheckedAt": "2026-11-26T00:23:30+00:00",
+      "lastCheckedAt": "2026-11-28T20:56:52+00:00",
       "attempts": 0,
       "reasons": [
         {
@@ -20386,7 +20416,7 @@
       "reportedDate": "2026-11-18",
       "publisher": "ScanNetSecurity",
       "firstSeenAt": "2026-11-18T04:25:47+00:00",
-      "lastCheckedAt": "2026-11-26T00:23:30+00:00",
+      "lastCheckedAt": "2026-11-28T20:56:52+00:00",
       "attempts": 0,
       "reasons": [
         {
@@ -20404,7 +20434,7 @@
       "reportedDate": "2026-11-18",
       "publisher": "INTERNET Watch",
       "firstSeenAt": "2026-11-18T04:25:47+00:00",
-      "lastCheckedAt": "2026-11-26T00:23:30+00:00",
+      "lastCheckedAt": "2026-11-28T20:56:52+00:00",
       "attempts": 0,
       "reasons": [
         {
@@ -20422,16 +20452,16 @@
       "reportedDate": "2026-11-18",
       "publisher": "ITmedia NEWS 全新着",
       "firstSeenAt": "2026-11-18T04:25:47+00:00",
-      "lastCheckedAt": "2026-11-26T00:23:30+00:00",
-      "attempts": 4,
+      "lastCheckedAt": "2026-11-28T20:56:52+00:00",
+      "attempts": 5,
       "reasons": [
-        {
-          "url": "https://www.rizapgroup.com/news/detail?topics_id=1573",
-          "reason": "ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed"
-        },
         {
           "url": "https://www.shimamura.gr.jp/assets-c/uploads/release20261117_Informationleak.pdf",
           "reason": "ValueError: PDF metadata needs review: publisher=False, date=True, title=True"
+        },
+        {
+          "url": "https://www.rizapgroup.com/news/detail?topics_id=1573",
+          "reason": "ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed"
         }
       ],
       "classification": "needs_review",
@@ -20444,7 +20474,7 @@
       "reportedDate": "2026-11-18",
       "publisher": "ITmedia NEWS 全新着",
       "firstSeenAt": "2026-11-18T04:25:47+00:00",
-      "lastCheckedAt": "2026-11-26T00:23:30+00:00",
+      "lastCheckedAt": "2026-11-28T20:56:52+00:00",
       "attempts": 0,
       "reasons": [
         {
@@ -20462,8 +20492,8 @@
       "reportedDate": "2026-11-18",
       "publisher": "ITmedia NEWS 全新着",
       "firstSeenAt": "2026-11-18T04:25:47+00:00",
-      "lastCheckedAt": "2026-11-26T00:23:30+00:00",
-      "attempts": 4,
+      "lastCheckedAt": "2026-11-28T20:56:52+00:00",
+      "attempts": 5,
       "reasons": [
         {
           "url": "https://www.rakuten-sec.co.jp/web/info/info20261117-02.html",
@@ -20480,8 +20510,8 @@
       "reportedDate": "2026-11-18",
       "publisher": "ITmedia 総合",
       "firstSeenAt": "2026-11-18T04:25:47+00:00",
-      "lastCheckedAt": "2026-11-26T00:23:30+00:00",
-      "attempts": 4,
+      "lastCheckedAt": "2026-11-28T20:56:52+00:00",
+      "attempts": 5,
       "reasons": [
         {
           "url": "https://amzn.asia/d/gwTaqTX",
@@ -21856,7 +21886,7 @@
       "reportedDate": "2026-11-26",
       "publisher": "ScanNetSecurity",
       "firstSeenAt": "2026-11-26T00:23:30+00:00",
-      "lastCheckedAt": "2026-11-26T00:23:30+00:00",
+      "lastCheckedAt": "2026-11-28T20:56:52+00:00",
       "attempts": 0,
       "reasons": [
         {
@@ -21874,7 +21904,7 @@
       "reportedDate": "2026-11-26",
       "publisher": "ScanNetSecurity",
       "firstSeenAt": "2026-11-26T00:23:30+00:00",
-      "lastCheckedAt": "2026-11-26T00:23:30+00:00",
+      "lastCheckedAt": "2026-11-28T20:56:52+00:00",
       "attempts": 0,
       "reasons": [
         {
@@ -21892,7 +21922,7 @@
       "reportedDate": "2026-11-26",
       "publisher": "ScanNetSecurity",
       "firstSeenAt": "2026-11-26T00:23:30+00:00",
-      "lastCheckedAt": "2026-11-26T00:23:30+00:00",
+      "lastCheckedAt": "2026-11-28T20:56:52+00:00",
       "attempts": 0,
       "reasons": [
         {
@@ -21910,7 +21940,7 @@
       "reportedDate": "2026-11-26",
       "publisher": "ScanNetSecurity",
       "firstSeenAt": "2026-11-26T00:23:30+00:00",
-      "lastCheckedAt": "2026-11-26T00:23:30+00:00",
+      "lastCheckedAt": "2026-11-28T20:56:52+00:00",
       "attempts": 0,
       "reasons": [
         {
@@ -21928,15 +21958,15 @@
       "reportedDate": "2026-11-26",
       "publisher": "ScanNetSecurity",
       "firstSeenAt": "2026-11-26T00:23:30+00:00",
-      "lastCheckedAt": "2026-11-26T00:23:30+00:00",
-      "attempts": 0,
+      "lastCheckedAt": "2026-11-28T20:56:52+00:00",
+      "attempts": 1,
       "reasons": [
         {
           "url": "https://scan.netsecurity.ne.jp/article/2026/11/26/56904.html",
-          "reason": "No direct official announcement link found"
+          "reason": "HTTPError: HTTP Error 502: Gateway Error"
         }
       ],
-      "classification": "needs_source_lookup",
+      "classification": "fetch_failed",
       "reason": "自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。",
       "recordIds": []
     },
@@ -21946,15 +21976,15 @@
       "reportedDate": "2026-11-26",
       "publisher": "ScanNetSecurity",
       "firstSeenAt": "2026-11-26T00:23:30+00:00",
-      "lastCheckedAt": "2026-11-26T00:23:30+00:00",
-      "attempts": 0,
+      "lastCheckedAt": "2026-11-28T20:56:52+00:00",
+      "attempts": 1,
       "reasons": [
         {
           "url": "https://scan.netsecurity.ne.jp/article/2026/11/26/56903.html",
-          "reason": "No direct official announcement link found"
+          "reason": "HTTPError: HTTP Error 502: Gateway Error"
         }
       ],
-      "classification": "needs_source_lookup",
+      "classification": "fetch_failed",
       "reason": "自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。",
       "recordIds": []
     },
@@ -21964,7 +21994,7 @@
       "reportedDate": "2026-11-26",
       "publisher": "ScanNetSecurity",
       "firstSeenAt": "2026-11-26T00:23:30+00:00",
-      "lastCheckedAt": "2026-11-26T00:23:30+00:00",
+      "lastCheckedAt": "2026-11-28T20:56:52+00:00",
       "attempts": 0,
       "reasons": [
         {
@@ -21982,8 +22012,8 @@
       "reportedDate": "2026-11-26",
       "publisher": "ITmedia NEWS 全新着",
       "firstSeenAt": "2026-11-26T00:23:30+00:00",
-      "lastCheckedAt": "2026-11-26T00:23:30+00:00",
-      "attempts": 1,
+      "lastCheckedAt": "2026-11-28T20:56:52+00:00",
+      "attempts": 2,
       "reasons": [
         {
           "url": "https://mmap.co.jp/news/news_20261124/",
@@ -22018,8 +22048,8 @@
       "reportedDate": "2026-11-26",
       "publisher": "ITmedia エンタープライズ",
       "firstSeenAt": "2026-11-26T09:33:39+00:00",
-      "lastCheckedAt": "2026-11-26T09:33:39+00:00",
-      "attempts": 1,
+      "lastCheckedAt": "2026-11-28T20:56:52+00:00",
+      "attempts": 2,
       "reasons": [
         {
           "url": "https://1password.com/blog/update-on-nov-2026-security-incident",
@@ -22441,7 +22471,7 @@
       "reportedDate": "2026-10-15",
       "publisher": "TDnet",
       "firstSeenAt": "2026-10-16T23:42:45+00:00",
-      "lastCheckedAt": "2026-11-26T09:37:31+00:00",
+      "lastCheckedAt": "2026-11-28T20:59:05+00:00",
       "reasons": [
         {
           "url": "https://www.release.tdnet.info/inbs/140120261015551574.pdf",
@@ -22611,7 +22641,7 @@
       "reportedDate": "2026-10-09",
       "publisher": "TDnet",
       "firstSeenAt": "2026-10-16T23:45:02+00:00",
-      "lastCheckedAt": "2026-11-26T09:37:31+00:00",
+      "lastCheckedAt": "2026-11-28T20:59:05+00:00",
       "reasons": [
         {
           "url": "https://www.release.tdnet.info/inbs/140120261009548929.pdf",
@@ -22645,7 +22675,7 @@
       "reportedDate": "2026-10-09",
       "publisher": "TDnet",
       "firstSeenAt": "2026-10-16T23:45:02+00:00",
-      "lastCheckedAt": "2026-11-26T09:37:31+00:00",
+      "lastCheckedAt": "2026-11-28T20:59:05+00:00",
       "reasons": [
         {
           "url": "https://www.release.tdnet.info/inbs/140120261009548299.pdf",
@@ -22713,7 +22743,7 @@
       "reportedDate": "2026-10-05",
       "publisher": "TDnet",
       "firstSeenAt": "2026-10-16T23:48:55+00:00",
-      "lastCheckedAt": "2026-11-26T09:37:31+00:00",
+      "lastCheckedAt": "2026-11-28T20:59:05+00:00",
       "reasons": [
         {
           "url": "https://www.release.tdnet.info/inbs/140120261005546223.pdf",
@@ -22747,7 +22777,7 @@
       "reportedDate": "2026-09-28",
       "publisher": "TDnet",
       "firstSeenAt": "2026-10-17T01:20:43+00:00",
-      "lastCheckedAt": "2026-11-26T19:40:30+00:00",
+      "lastCheckedAt": "2026-11-28T20:59:05+00:00",
       "reasons": [
         {
           "url": "https://www.release.tdnet.info/inbs/140120260928541262.pdf",
@@ -22802,6 +22832,23 @@
       "reasons": [
         {
           "url": "https://www.release.tdnet.info/inbs/140120261019553141.pdf",
+          "reason": "HTTP Error 404: Not Found"
+        }
+      ],
+      "classification": "needs_review",
+      "reason": "自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。",
+      "recordIds": []
+    },
+    {
+      "newsSource": "https://www.release.tdnet.info/inbs/140120261019552813.pdf",
+      "title": "不正アクセスによるシステム障害発生のお詫びとお知らせ",
+      "reportedDate": "2026-10-19",
+      "publisher": "TDnet",
+      "firstSeenAt": "2026-10-20T13:33:24+00:00",
+      "lastCheckedAt": "2026-11-28T20:59:05+00:00",
+      "reasons": [
+        {
+          "url": "https://www.release.tdnet.info/inbs/140120261019552813.pdf",
           "reason": "HTTP Error 404: Not Found"
         }
       ],
@@ -22883,7 +22930,7 @@
       "reportedDate": "2026-11-13",
       "publisher": "TDnet",
       "firstSeenAt": "2026-11-13T07:40:32+00:00",
-      "lastCheckedAt": "2026-11-26T09:37:31+00:00",
+      "lastCheckedAt": "2026-11-28T20:59:05+00:00",
       "reasons": [
         {
           "url": "https://www.release.tdnet.info/inbs/140120261113579653.pdf",
@@ -23621,7 +23668,7 @@
       "reportedDate": "2026-10-16",
       "publisher": "ITmedia NEWS 全新着",
       "firstSeenAt": "2026-10-16T23:15:06+00:00",
-      "lastCheckedAt": "2026-11-28T13:03:15+00:00",
+      "lastCheckedAt": "2026-11-28T20:56:52+00:00",
       "attempts": 78,
       "reasons": [
         {
@@ -23873,7 +23920,7 @@
       "reportedDate": "2026-10-14",
       "publisher": "ScanNetSecurity",
       "firstSeenAt": "2026-10-16T23:19:33+00:00",
-      "lastCheckedAt": "2026-11-13T07:38:29+00:00",
+      "lastCheckedAt": "2026-11-28T20:56:52+00:00",
       "attempts": 6,
       "reasons": [
         {
@@ -25154,8 +25201,8 @@
       "reportedDate": "2026-06-10",
       "publisher": "Security NEXT 月別記事",
       "firstSeenAt": "2026-10-17T08:44:56+00:00",
-      "lastCheckedAt": "2026-11-13T07:38:29+00:00",
-      "attempts": 7,
+      "lastCheckedAt": "2026-11-28T20:56:52+00:00",
+      "attempts": 8,
       "reasons": [
         {
           "url": "https://www.kyuden.co.jp/td.html",
@@ -29022,7 +29069,7 @@
       "reportedDate": "2026-10-20",
       "publisher": "ITmedia 総合",
       "firstSeenAt": "2026-10-20T13:30:18+00:00",
-      "lastCheckedAt": "2026-11-28T13:03:15+00:00",
+      "lastCheckedAt": "2026-11-28T20:56:52+00:00",
       "attempts": 44,
       "reasons": [
         {
@@ -34733,24 +34780,6 @@
       "recordIds": []
     },
     {
-      "newsSource": "https://www.security-next.com/151466",
-      "title": "複数端末やサーバがランサム被害、情報流出の可能性 - 中嶋製作所",
-      "reportedDate": "2023-11-28",
-      "publisher": "Security NEXT 月別記事",
-      "firstSeenAt": "2026-10-22T09:50:55+00:00",
-      "lastCheckedAt": "2026-11-24T00:54:58+00:00",
-      "attempts": 0,
-      "reasons": [
-        {
-          "url": "https://www.security-next.com/151466",
-          "reason": "No direct official announcement link found"
-        }
-      ],
-      "classification": "needs_source_lookup",
-      "reason": "自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。",
-      "recordIds": []
-    },
-    {
       "newsSource": "https://internet.watch.impress.co.jp/docs/news/2150509.html",
       "title": "カプコンのオンラインサービスで約1177万件のユーザー情報漏えい、パスワードの不正な変更も　",
       "reportedDate": "2026-10-22",
@@ -35808,7 +35837,7 @@
       "reportedDate": "2026-10-23",
       "publisher": "ITmedia 総合",
       "firstSeenAt": "2026-10-23T09:48:37+00:00",
-      "lastCheckedAt": "2026-11-28T13:03:15+00:00",
+      "lastCheckedAt": "2026-11-28T20:56:52+00:00",
       "attempts": 20,
       "reasons": [
         {
@@ -35946,7 +35975,7 @@
       "reportedDate": "2026-10-26",
       "publisher": "ITmedia 総合",
       "firstSeenAt": "2026-10-26T03:50:52+00:00",
-      "lastCheckedAt": "2026-11-28T13:03:15+00:00",
+      "lastCheckedAt": "2026-11-28T20:56:52+00:00",
       "attempts": 2,
       "reasons": [
         {
@@ -38060,15 +38089,15 @@
       "reportedDate": "2026-11-02",
       "publisher": "ScanNetSecurity",
       "firstSeenAt": "2026-11-01T23:45:23+00:00",
-      "lastCheckedAt": "2026-11-26T00:23:30+00:00",
-      "attempts": 0,
+      "lastCheckedAt": "2026-11-28T20:56:52+00:00",
+      "attempts": 1,
       "reasons": [
         {
           "url": "https://scan.netsecurity.ne.jp/article/2026/11/02/56643.html",
-          "reason": "No direct official announcement link found"
+          "reason": "HTTPError: HTTP Error 502: Gateway Error"
         }
       ],
-      "classification": "needs_source_lookup",
+      "classification": "fetch_failed",
       "reason": "自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。",
       "recordIds": []
     },
@@ -38078,7 +38107,7 @@
       "reportedDate": "2026-11-02",
       "publisher": "ScanNetSecurity",
       "firstSeenAt": "2026-11-01T23:45:23+00:00",
-      "lastCheckedAt": "2026-11-26T00:23:30+00:00",
+      "lastCheckedAt": "2026-11-28T20:56:52+00:00",
       "attempts": 0,
       "reasons": [
         {
@@ -38096,7 +38125,7 @@
       "reportedDate": "2026-11-02",
       "publisher": "ScanNetSecurity",
       "firstSeenAt": "2026-11-01T23:45:23+00:00",
-      "lastCheckedAt": "2026-11-26T00:23:30+00:00",
+      "lastCheckedAt": "2026-11-28T20:56:52+00:00",
       "attempts": 0,
       "reasons": [
         {
@@ -38114,15 +38143,15 @@
       "reportedDate": "2026-11-02",
       "publisher": "ScanNetSecurity",
       "firstSeenAt": "2026-11-01T23:45:23+00:00",
-      "lastCheckedAt": "2026-11-26T00:23:30+00:00",
-      "attempts": 0,
+      "lastCheckedAt": "2026-11-28T20:56:52+00:00",
+      "attempts": 1,
       "reasons": [
         {
           "url": "https://scan.netsecurity.ne.jp/article/2026/11/02/56639.html",
-          "reason": "No direct official announcement link found"
+          "reason": "HTTPError: HTTP Error 502: Gateway Error"
         }
       ],
-      "classification": "needs_source_lookup",
+      "classification": "fetch_failed",
       "reason": "自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。",
       "recordIds": []
     },
@@ -38132,7 +38161,7 @@
       "reportedDate": "2026-11-02",
       "publisher": "ScanNetSecurity",
       "firstSeenAt": "2026-11-01T23:45:23+00:00",
-      "lastCheckedAt": "2026-11-26T00:23:30+00:00",
+      "lastCheckedAt": "2026-11-28T20:56:52+00:00",
       "attempts": 0,
       "reasons": [
         {
@@ -38150,8 +38179,8 @@
       "reportedDate": "2026-11-02",
       "publisher": "ITmedia NEWS 全新着",
       "firstSeenAt": "2026-11-02T03:01:44+00:00",
-      "lastCheckedAt": "2026-11-26T00:23:30+00:00",
-      "attempts": 40,
+      "lastCheckedAt": "2026-11-28T20:56:52+00:00",
+      "attempts": 41,
       "reasons": [
         {
           "url": "https://corp.world.co.jp/company/notice/pdf/20261030_%E4%B8%8D%E6%AD%A3%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9%E3%81%AB%E3%82%88%E3%82%8B%E5%80%8B%E4%BA%BA%E6%83%85%E5%A0%B1%E6%B5%81%E5%87%BA_%E9%96%8B%E7%A4%BA.pdf",
@@ -38168,8 +38197,8 @@
       "reportedDate": "2026-11-02",
       "publisher": "ITmedia NEWS 全新着",
       "firstSeenAt": "2026-11-02T03:01:44+00:00",
-      "lastCheckedAt": "2026-11-26T00:23:30+00:00",
-      "attempts": 40,
+      "lastCheckedAt": "2026-11-28T20:56:52+00:00",
+      "attempts": 41,
       "reasons": [
         {
           "url": "https://www.club-tourism.co.jp/jpn/news/2026/1031/",
@@ -38186,16 +38215,16 @@
       "reportedDate": "2026-11-02",
       "publisher": "ITmedia NEWS 全新着",
       "firstSeenAt": "2026-11-02T04:10:22+00:00",
-      "lastCheckedAt": "2026-11-26T00:23:30+00:00",
-      "attempts": 40,
+      "lastCheckedAt": "2026-11-28T20:56:52+00:00",
+      "attempts": 41,
       "reasons": [
-        {
-          "url": "https://www.nttdata.com/global/ja/news/release/2026/103101/",
-          "reason": "ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed"
-        },
         {
           "url": "https://www.rakuten-sec.co.jp/web/info/info20261031-01.html",
           "reason": "ValueError: Article encoding could not be read reliably"
+        },
+        {
+          "url": "https://www.nttdata.com/global/ja/news/release/2026/103101/",
+          "reason": "ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed"
         }
       ],
       "classification": "needs_review",
@@ -38208,7 +38237,7 @@
       "reportedDate": "2026-11-02",
       "publisher": "INTERNET Watch",
       "firstSeenAt": "2026-11-02T08:31:28+00:00",
-      "lastCheckedAt": "2026-11-26T00:23:30+00:00",
+      "lastCheckedAt": "2026-11-28T20:56:52+00:00",
       "attempts": 0,
       "reasons": [
         {
@@ -39010,7 +39039,7 @@
       "reportedDate": "2026-11-05",
       "publisher": "ScanNetSecurity",
       "firstSeenAt": "2026-11-04T23:53:31+00:00",
-      "lastCheckedAt": "2026-11-26T00:23:30+00:00",
+      "lastCheckedAt": "2026-11-28T20:56:52+00:00",
       "attempts": 0,
       "reasons": [
         {
@@ -39028,15 +39057,15 @@
       "reportedDate": "2026-11-05",
       "publisher": "ScanNetSecurity",
       "firstSeenAt": "2026-11-04T23:53:31+00:00",
-      "lastCheckedAt": "2026-11-26T00:23:30+00:00",
-      "attempts": 0,
+      "lastCheckedAt": "2026-11-28T20:56:52+00:00",
+      "attempts": 1,
       "reasons": [
         {
           "url": "https://scan.netsecurity.ne.jp/article/2026/11/05/56677.html",
-          "reason": "No direct official announcement link found"
+          "reason": "HTTPError: HTTP Error 502: Gateway Error"
         }
       ],
-      "classification": "needs_source_lookup",
+      "classification": "fetch_failed",
       "reason": "自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。",
       "recordIds": []
     },
@@ -39046,7 +39075,7 @@
       "reportedDate": "2026-11-05",
       "publisher": "ScanNetSecurity",
       "firstSeenAt": "2026-11-04T23:53:31+00:00",
-      "lastCheckedAt": "2026-11-26T00:23:30+00:00",
+      "lastCheckedAt": "2026-11-28T20:56:52+00:00",
       "attempts": 0,
       "reasons": [
         {
@@ -39064,7 +39093,7 @@
       "reportedDate": "2026-11-05",
       "publisher": "ScanNetSecurity",
       "firstSeenAt": "2026-11-04T23:53:31+00:00",
-      "lastCheckedAt": "2026-11-26T00:23:30+00:00",
+      "lastCheckedAt": "2026-11-28T20:56:52+00:00",
       "attempts": 0,
       "reasons": [
         {
@@ -39082,7 +39111,7 @@
       "reportedDate": "2026-11-05",
       "publisher": "ScanNetSecurity",
       "firstSeenAt": "2026-11-04T23:53:31+00:00",
-      "lastCheckedAt": "2026-11-26T00:23:30+00:00",
+      "lastCheckedAt": "2026-11-28T20:56:52+00:00",
       "attempts": 0,
       "reasons": [
         {
@@ -39100,7 +39129,7 @@
       "reportedDate": "2026-11-05",
       "publisher": "ScanNetSecurity",
       "firstSeenAt": "2026-11-04T23:53:31+00:00",
-      "lastCheckedAt": "2026-11-26T00:23:30+00:00",
+      "lastCheckedAt": "2026-11-28T20:56:52+00:00",
       "attempts": 0,
       "reasons": [
         {
@@ -39118,7 +39147,7 @@
       "reportedDate": "2026-11-05",
       "publisher": "ScanNetSecurity",
       "firstSeenAt": "2026-11-04T23:53:31+00:00",
-      "lastCheckedAt": "2026-11-26T00:23:30+00:00",
+      "lastCheckedAt": "2026-11-28T20:56:52+00:00",
       "attempts": 0,
       "reasons": [
         {
@@ -39388,15 +39417,19 @@
       "reportedDate": "2026-11-06",
       "publisher": "INTERNET Watch",
       "firstSeenAt": "2026-11-05T21:58:02+00:00",
-      "lastCheckedAt": "2026-11-26T00:23:30+00:00",
-      "attempts": 29,
+      "lastCheckedAt": "2026-11-28T20:56:52+00:00",
+      "attempts": 30,
       "reasons": [
         {
           "url": "https://www.npa.go.jp/bureau/cyber/pdf/R8_Vol.20cpal.pdf",
           "reason": "ValueError: PDF metadata needs review: publisher=False, date=False, title=False"
         },
         {
-          "url": "https://www.m2ri.jp/release/detail.html?id=745",
+          "url": "https://www.m2ri.jp/release/detail.html?id=741",
+          "reason": "ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed"
+        },
+        {
+          "url": "https://www.m2ri.jp/release/detail.html?id=746",
           "reason": "ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed"
         },
         {
@@ -39404,8 +39437,8 @@
           "reason": "ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed"
         },
         {
-          "url": "https://www.city.shizuoka.lg.jp/documents/59469/kaiken1014.pdf",
-          "reason": "ValueError: PDF metadata needs review: publisher=False, date=False, title=True"
+          "url": "https://internet.watch.impress.co.jp/docs/column/netliteracy/2153541.html",
+          "reason": "Remaining official links deferred by the per-run/per-article limit"
         }
       ],
       "classification": "needs_review",
@@ -39792,7 +39825,7 @@
       "reportedDate": "2026-11-06",
       "publisher": "ITmedia NEWS 全新着",
       "firstSeenAt": "2026-11-06T04:06:23+00:00",
-      "lastCheckedAt": "2026-11-25T15:38:58+00:00",
+      "lastCheckedAt": "2026-11-28T20:56:52+00:00",
       "attempts": 0,
       "reasons": [
         {
@@ -39810,7 +39843,7 @@
       "reportedDate": "2026-11-06",
       "publisher": "INTERNET Watch",
       "firstSeenAt": "2026-11-06T05:11:16+00:00",
-      "lastCheckedAt": "2026-11-26T00:23:30+00:00",
+      "lastCheckedAt": "2026-11-28T20:56:52+00:00",
       "attempts": 0,
       "reasons": [
         {
@@ -40052,7 +40085,7 @@
       "reportedDate": "2026-11-09",
       "publisher": "ScanNetSecurity",
       "firstSeenAt": "2026-11-08T23:47:58+00:00",
-      "lastCheckedAt": "2026-11-26T00:23:30+00:00",
+      "lastCheckedAt": "2026-11-28T20:56:52+00:00",
       "attempts": 0,
       "reasons": [
         {
@@ -40070,15 +40103,15 @@
       "reportedDate": "2026-11-09",
       "publisher": "ScanNetSecurity",
       "firstSeenAt": "2026-11-08T23:47:58+00:00",
-      "lastCheckedAt": "2026-11-26T00:23:30+00:00",
-      "attempts": 0,
+      "lastCheckedAt": "2026-11-28T20:56:52+00:00",
+      "attempts": 1,
       "reasons": [
         {
           "url": "https://scan.netsecurity.ne.jp/article/2026/11/09/56702.html",
-          "reason": "No direct official announcement link found"
+          "reason": "HTTPError: HTTP Error 502: Gateway Error"
         }
       ],
-      "classification": "needs_source_lookup",
+      "classification": "fetch_failed",
       "reason": "自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。",
       "recordIds": []
     },
@@ -40088,7 +40121,7 @@
       "reportedDate": "2026-11-09",
       "publisher": "ScanNetSecurity",
       "firstSeenAt": "2026-11-08T23:47:58+00:00",
-      "lastCheckedAt": "2026-11-26T00:23:30+00:00",
+      "lastCheckedAt": "2026-11-28T20:56:52+00:00",
       "attempts": 0,
       "reasons": [
         {
@@ -40324,7 +40357,7 @@
       "reportedDate": "2026-11-09",
       "publisher": "ITmedia 総合",
       "firstSeenAt": "2026-11-09T12:08:45+00:00",
-      "lastCheckedAt": "2026-11-26T00:23:30+00:00",
+      "lastCheckedAt": "2026-11-28T20:56:52+00:00",
       "attempts": 0,
       "reasons": [
         {
@@ -40360,7 +40393,7 @@
       "reportedDate": "2026-11-10",
       "publisher": "INTERNET Watch",
       "firstSeenAt": "2026-11-09T22:57:16+00:00",
-      "lastCheckedAt": "2026-11-26T00:23:30+00:00",
+      "lastCheckedAt": "2026-11-28T20:56:52+00:00",
       "attempts": 0,
       "reasons": [
         {
@@ -41004,8 +41037,8 @@
       "reportedDate": "2026-11-11",
       "publisher": "Security NEXT 月別記事",
       "firstSeenAt": "2026-11-11T17:10:38+00:00",
-      "lastCheckedAt": "2026-11-26T00:23:30+00:00",
-      "attempts": 14,
+      "lastCheckedAt": "2026-11-28T20:56:52+00:00",
+      "attempts": 15,
       "reasons": [
         {
           "url": "https://corp.raksul.com/news/press/261016raksul_studio/",
@@ -42338,15 +42371,15 @@
       "reportedDate": "2026-11-18",
       "publisher": "ScanNetSecurity",
       "firstSeenAt": "2026-11-18T04:25:47+00:00",
-      "lastCheckedAt": "2026-11-26T00:23:30+00:00",
-      "attempts": 0,
+      "lastCheckedAt": "2026-11-28T20:56:52+00:00",
+      "attempts": 1,
       "reasons": [
         {
           "url": "https://scan.netsecurity.ne.jp/article/2026/11/18/56825.html",
-          "reason": "No direct official announcement link found"
+          "reason": "HTTPError: HTTP Error 502: Gateway Error"
         }
       ],
-      "classification": "needs_source_lookup",
+      "classification": "fetch_failed",
       "reason": "自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。",
       "recordIds": []
     },
@@ -42356,15 +42389,15 @@
       "reportedDate": "2026-11-18",
       "publisher": "ScanNetSecurity",
       "firstSeenAt": "2026-11-18T04:25:47+00:00",
-      "lastCheckedAt": "2026-11-26T00:23:30+00:00",
-      "attempts": 0,
+      "lastCheckedAt": "2026-11-28T20:56:52+00:00",
+      "attempts": 1,
       "reasons": [
         {
           "url": "https://scan.netsecurity.ne.jp/article/2026/11/18/56824.html",
-          "reason": "No direct official announcement link found"
+          "reason": "HTTPError: HTTP Error 502: Gateway Error"
         }
       ],
-      "classification": "needs_source_lookup",
+      "classification": "fetch_failed",
       "reason": "自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。",
       "recordIds": []
     },
@@ -42374,7 +42407,7 @@
       "reportedDate": "2026-11-18",
       "publisher": "ScanNetSecurity",
       "firstSeenAt": "2026-11-18T04:25:47+00:00",
-      "lastCheckedAt": "2026-11-26T00:23:30+00:00",
+      "lastCheckedAt": "2026-11-28T20:56:52+00:00",
       "attempts": 0,
       "reasons": [
         {
@@ -42392,15 +42425,15 @@
       "reportedDate": "2026-11-18",
       "publisher": "ScanNetSecurity",
       "firstSeenAt": "2026-11-18T04:25:47+00:00",
-      "lastCheckedAt": "2026-11-26T00:23:30+00:00",
-      "attempts": 0,
+      "lastCheckedAt": "2026-11-28T20:56:52+00:00",
+      "attempts": 1,
       "reasons": [
         {
           "url": "https://scan.netsecurity.ne.jp/article/2026/11/18/56822.html",
-          "reason": "No direct official announcement link found"
+          "reason": "HTTPError: HTTP Error 502: Gateway Error"
         }
       ],
-      "classification": "needs_source_lookup",
+      "classification": "fetch_failed",
       "reason": "自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。",
       "recordIds": []
     },
@@ -42410,7 +42443,7 @@
       "reportedDate": "2026-11-18",
       "publisher": "ScanNetSecurity",
       "firstSeenAt": "2026-11-18T04:25:47+00:00",
-      "lastCheckedAt": "2026-11-26T00:23:30+00:00",
+      "lastCheckedAt": "2026-11-28T20:56:52+00:00",
       "attempts": 0,
       "reasons": [
         {
@@ -42428,7 +42461,7 @@
       "reportedDate": "2026-11-18",
       "publisher": "ScanNetSecurity",
       "firstSeenAt": "2026-11-18T04:25:47+00:00",
-      "lastCheckedAt": "2026-11-26T00:23:30+00:00",
+      "lastCheckedAt": "2026-11-28T20:56:52+00:00",
       "attempts": 0,
       "reasons": [
         {
@@ -42446,7 +42479,7 @@
       "reportedDate": "2026-11-18",
       "publisher": "ScanNetSecurity",
       "firstSeenAt": "2026-11-18T04:25:47+00:00",
-      "lastCheckedAt": "2026-11-26T00:23:30+00:00",
+      "lastCheckedAt": "2026-11-28T20:56:52+00:00",
       "attempts": 0,
       "reasons": [
         {
@@ -42464,7 +42497,7 @@
       "reportedDate": "2026-11-18",
       "publisher": "ScanNetSecurity",
       "firstSeenAt": "2026-11-18T04:25:47+00:00",
-      "lastCheckedAt": "2026-11-26T00:23:30+00:00",
+      "lastCheckedAt": "2026-11-28T20:56:52+00:00",
       "attempts": 0,
       "reasons": [
         {
@@ -42482,7 +42515,7 @@
       "reportedDate": "2026-11-18",
       "publisher": "ScanNetSecurity",
       "firstSeenAt": "2026-11-18T04:25:47+00:00",
-      "lastCheckedAt": "2026-11-26T00:23:30+00:00",
+      "lastCheckedAt": "2026-11-28T20:56:52+00:00",
       "attempts": 0,
       "reasons": [
         {
@@ -42500,7 +42533,7 @@
       "reportedDate": "2026-11-18",
       "publisher": "ScanNetSecurity",
       "firstSeenAt": "2026-11-18T04:25:47+00:00",
-      "lastCheckedAt": "2026-11-26T00:23:30+00:00",
+      "lastCheckedAt": "2026-11-28T20:56:52+00:00",
       "attempts": 0,
       "reasons": [
         {
@@ -42518,7 +42551,7 @@
       "reportedDate": "2026-11-18",
       "publisher": "INTERNET Watch",
       "firstSeenAt": "2026-11-18T04:25:47+00:00",
-      "lastCheckedAt": "2026-11-26T00:23:30+00:00",
+      "lastCheckedAt": "2026-11-28T20:56:52+00:00",
       "attempts": 0,
       "reasons": [
         {
@@ -42536,16 +42569,16 @@
       "reportedDate": "2026-11-18",
       "publisher": "ITmedia NEWS 全新着",
       "firstSeenAt": "2026-11-18T04:25:47+00:00",
-      "lastCheckedAt": "2026-11-26T00:23:30+00:00",
-      "attempts": 4,
+      "lastCheckedAt": "2026-11-28T20:56:52+00:00",
+      "attempts": 5,
       "reasons": [
-        {
-          "url": "https://www.rizapgroup.com/news/detail?topics_id=1573",
-          "reason": "ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed"
-        },
         {
           "url": "https://www.shimamura.gr.jp/assets-c/uploads/release20261117_Informationleak.pdf",
           "reason": "ValueError: PDF metadata needs review: publisher=False, date=True, title=True"
+        },
+        {
+          "url": "https://www.rizapgroup.com/news/detail?topics_id=1573",
+          "reason": "ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed"
         }
       ],
       "classification": "needs_review",
@@ -42558,7 +42591,7 @@
       "reportedDate": "2026-11-18",
       "publisher": "ITmedia NEWS 全新着",
       "firstSeenAt": "2026-11-18T04:25:47+00:00",
-      "lastCheckedAt": "2026-11-26T00:23:30+00:00",
+      "lastCheckedAt": "2026-11-28T20:56:52+00:00",
       "attempts": 0,
       "reasons": [
         {
@@ -42576,8 +42609,8 @@
       "reportedDate": "2026-11-18",
       "publisher": "ITmedia NEWS 全新着",
       "firstSeenAt": "2026-11-18T04:25:47+00:00",
-      "lastCheckedAt": "2026-11-26T00:23:30+00:00",
-      "attempts": 4,
+      "lastCheckedAt": "2026-11-28T20:56:52+00:00",
+      "attempts": 5,
       "reasons": [
         {
           "url": "https://www.rakuten-sec.co.jp/web/info/info20261117-02.html",
@@ -42594,8 +42627,8 @@
       "reportedDate": "2026-11-18",
       "publisher": "ITmedia 総合",
       "firstSeenAt": "2026-11-18T04:25:47+00:00",
-      "lastCheckedAt": "2026-11-26T00:23:30+00:00",
-      "attempts": 4,
+      "lastCheckedAt": "2026-11-28T20:56:52+00:00",
+      "attempts": 5,
       "reasons": [
         {
           "url": "https://amzn.asia/d/gwTaqTX",
@@ -43970,7 +44003,7 @@
       "reportedDate": "2026-11-26",
       "publisher": "ScanNetSecurity",
       "firstSeenAt": "2026-11-26T00:23:30+00:00",
-      "lastCheckedAt": "2026-11-26T00:23:30+00:00",
+      "lastCheckedAt": "2026-11-28T20:56:52+00:00",
       "attempts": 0,
       "reasons": [
         {
@@ -43988,7 +44021,7 @@
       "reportedDate": "2026-11-26",
       "publisher": "ScanNetSecurity",
       "firstSeenAt": "2026-11-26T00:23:30+00:00",
-      "lastCheckedAt": "2026-11-26T00:23:30+00:00",
+      "lastCheckedAt": "2026-11-28T20:56:52+00:00",
       "attempts": 0,
       "reasons": [
         {
@@ -44006,7 +44039,7 @@
       "reportedDate": "2026-11-26",
       "publisher": "ScanNetSecurity",
       "firstSeenAt": "2026-11-26T00:23:30+00:00",
-      "lastCheckedAt": "2026-11-26T00:23:30+00:00",
+      "lastCheckedAt": "2026-11-28T20:56:52+00:00",
       "attempts": 0,
       "reasons": [
         {
@@ -44024,7 +44057,7 @@
       "reportedDate": "2026-11-26",
       "publisher": "ScanNetSecurity",
       "firstSeenAt": "2026-11-26T00:23:30+00:00",
-      "lastCheckedAt": "2026-11-26T00:23:30+00:00",
+      "lastCheckedAt": "2026-11-28T20:56:52+00:00",
       "attempts": 0,
       "reasons": [
         {
@@ -44042,15 +44075,15 @@
       "reportedDate": "2026-11-26",
       "publisher": "ScanNetSecurity",
       "firstSeenAt": "2026-11-26T00:23:30+00:00",
-      "lastCheckedAt": "2026-11-26T00:23:30+00:00",
-      "attempts": 0,
+      "lastCheckedAt": "2026-11-28T20:56:52+00:00",
+      "attempts": 1,
       "reasons": [
         {
           "url": "https://scan.netsecurity.ne.jp/article/2026/11/26/56904.html",
-          "reason": "No direct official announcement link found"
+          "reason": "HTTPError: HTTP Error 502: Gateway Error"
         }
       ],
-      "classification": "needs_source_lookup",
+      "classification": "fetch_failed",
       "reason": "自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。",
       "recordIds": []
     },
@@ -44060,15 +44093,15 @@
       "reportedDate": "2026-11-26",
       "publisher": "ScanNetSecurity",
       "firstSeenAt": "2026-11-26T00:23:30+00:00",
-      "lastCheckedAt": "2026-11-26T00:23:30+00:00",
-      "attempts": 0,
+      "lastCheckedAt": "2026-11-28T20:56:52+00:00",
+      "attempts": 1,
       "reasons": [
         {
           "url": "https://scan.netsecurity.ne.jp/article/2026/11/26/56903.html",
-          "reason": "No direct official announcement link found"
+          "reason": "HTTPError: HTTP Error 502: Gateway Error"
         }
       ],
-      "classification": "needs_source_lookup",
+      "classification": "fetch_failed",
       "reason": "自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。",
       "recordIds": []
     },
@@ -44078,7 +44111,7 @@
       "reportedDate": "2026-11-26",
       "publisher": "ScanNetSecurity",
       "firstSeenAt": "2026-11-26T00:23:30+00:00",
-      "lastCheckedAt": "2026-11-26T00:23:30+00:00",
+      "lastCheckedAt": "2026-11-28T20:56:52+00:00",
       "attempts": 0,
       "reasons": [
         {
@@ -44096,8 +44129,8 @@
       "reportedDate": "2026-11-26",
       "publisher": "ITmedia NEWS 全新着",
       "firstSeenAt": "2026-11-26T00:23:30+00:00",
-      "lastCheckedAt": "2026-11-26T00:23:30+00:00",
-      "attempts": 1,
+      "lastCheckedAt": "2026-11-28T20:56:52+00:00",
+      "attempts": 2,
       "reasons": [
         {
           "url": "https://mmap.co.jp/news/news_20261124/",
@@ -44132,8 +44165,8 @@
       "reportedDate": "2026-11-26",
       "publisher": "ITmedia エンタープライズ",
       "firstSeenAt": "2026-11-26T09:33:39+00:00",
-      "lastCheckedAt": "2026-11-26T09:33:39+00:00",
-      "attempts": 1,
+      "lastCheckedAt": "2026-11-28T20:56:52+00:00",
+      "attempts": 2,
       "reasons": [
         {
           "url": "https://1password.com/blog/update-on-nov-2026-security-incident",
@@ -44555,7 +44588,7 @@
       "reportedDate": "2026-10-15",
       "publisher": "TDnet",
       "firstSeenAt": "2026-10-16T23:42:45+00:00",
-      "lastCheckedAt": "2026-11-26T09:37:31+00:00",
+      "lastCheckedAt": "2026-11-28T20:59:05+00:00",
       "reasons": [
         {
           "url": "https://www.release.tdnet.info/inbs/140120261015551574.pdf",
@@ -44725,7 +44758,7 @@
       "reportedDate": "2026-10-09",
       "publisher": "TDnet",
       "firstSeenAt": "2026-10-16T23:45:02+00:00",
-      "lastCheckedAt": "2026-11-26T09:37:31+00:00",
+      "lastCheckedAt": "2026-11-28T20:59:05+00:00",
       "reasons": [
         {
           "url": "https://www.release.tdnet.info/inbs/140120261009548929.pdf",
@@ -44759,7 +44792,7 @@
       "reportedDate": "2026-10-09",
       "publisher": "TDnet",
       "firstSeenAt": "2026-10-16T23:45:02+00:00",
-      "lastCheckedAt": "2026-11-26T09:37:31+00:00",
+      "lastCheckedAt": "2026-11-28T20:59:05+00:00",
       "reasons": [
         {
           "url": "https://www.release.tdnet.info/inbs/140120261009548299.pdf",
@@ -44827,7 +44860,7 @@
       "reportedDate": "2026-10-05",
       "publisher": "TDnet",
       "firstSeenAt": "2026-10-16T23:48:55+00:00",
-      "lastCheckedAt": "2026-11-26T09:37:31+00:00",
+      "lastCheckedAt": "2026-11-28T20:59:05+00:00",
       "reasons": [
         {
           "url": "https://www.release.tdnet.info/inbs/140120261005546223.pdf",
@@ -44861,7 +44894,7 @@
       "reportedDate": "2026-09-28",
       "publisher": "TDnet",
       "firstSeenAt": "2026-10-17T01:20:43+00:00",
-      "lastCheckedAt": "2026-11-26T19:40:30+00:00",
+      "lastCheckedAt": "2026-11-28T20:59:05+00:00",
       "reasons": [
         {
           "url": "https://www.release.tdnet.info/inbs/140120260928541262.pdf",
@@ -44916,6 +44949,23 @@
       "reasons": [
         {
           "url": "https://www.release.tdnet.info/inbs/140120261019553141.pdf",
+          "reason": "HTTP Error 404: Not Found"
+        }
+      ],
+      "classification": "needs_review",
+      "reason": "自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。",
+      "recordIds": []
+    },
+    {
+      "newsSource": "https://www.release.tdnet.info/inbs/140120261019552813.pdf",
+      "title": "不正アクセスによるシステム障害発生のお詫びとお知らせ",
+      "reportedDate": "2026-10-19",
+      "publisher": "TDnet",
+      "firstSeenAt": "2026-10-20T13:33:24+00:00",
+      "lastCheckedAt": "2026-11-28T20:59:05+00:00",
+      "reasons": [
+        {
+          "url": "https://www.release.tdnet.info/inbs/140120261019552813.pdf",
           "reason": "HTTP Error 404: Not Found"
         }
       ],
@@ -44997,7 +45047,7 @@
       "reportedDate": "2026-11-13",
       "publisher": "TDnet",
       "firstSeenAt": "2026-11-13T07:40:32+00:00",
-      "lastCheckedAt": "2026-11-26T09:37:31+00:00",
+      "lastCheckedAt": "2026-11-28T20:59:05+00:00",
       "reasons": [
         {
           "url": "https://www.release.tdnet.info/inbs/140120261113579653.pdf",

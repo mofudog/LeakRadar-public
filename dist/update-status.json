@@ -1,16 +1,52 @@
 {
   "status": "partial",
-  "lastAttemptAt": "2026-11-28T13:03:15+00:00",
+  "lastAttemptAt": "2026-11-28T20:56:52+00:00",
   "lastSuccessAt": null,
-  "lastPartialSuccessAt": "2026-11-28T13:03:15+00:00",
-  "successfulFetches": 511,
-  "failedFetches": 69,
+  "lastPartialSuccessAt": "2026-11-28T20:56:52+00:00",
+  "successfulFetches": 509,
+  "failedFetches": 80,
   "changedReviewedSources": 100,
   "automaticAnnouncements": 373,
   "watchedDocumentCount": 526,
   "watchedIndexCount": 52,
   "schedule": "毎時（GitHub Actionsの遅延・停止があり得ます）",
   "errors": [
+    {
+      "url": "https://scan.netsecurity.ne.jp/article/2026/11/26/56904.html",
+      "error": "HTTPError: HTTP Error 502: Gateway Error"
+    },
+    {
+      "url": "https://scan.netsecurity.ne.jp/article/2026/11/26/56903.html",
+      "error": "HTTPError: HTTP Error 502: Gateway Error"
+    },
+    {
+      "url": "https://scan.netsecurity.ne.jp/article/2026/11/18/56825.html",
+      "error": "HTTPError: HTTP Error 502: Gateway Error"
+    },
+    {
+      "url": "https://scan.netsecurity.ne.jp/article/2026/11/18/56824.html",
+      "error": "HTTPError: HTTP Error 502: Gateway Error"
+    },
+    {
+      "url": "https://scan.netsecurity.ne.jp/article/2026/11/18/56822.html",
+      "error": "HTTPError: HTTP Error 502: Gateway Error"
+    },
+    {
+      "url": "https://scan.netsecurity.ne.jp/article/2026/11/09/56702.html",
+      "error": "HTTPError: HTTP Error 502: Gateway Error"
+    },
+    {
+      "url": "https://scan.netsecurity.ne.jp/article/2026/11/05/56677.html",
+      "error": "HTTPError: HTTP Error 502: Gateway Error"
+    },
+    {
+      "url": "https://scan.netsecurity.ne.jp/article/2026/11/02/56643.html",
+      "error": "HTTPError: HTTP Error 502: Gateway Error"
+    },
+    {
+      "url": "https://scan.netsecurity.ne.jp/article/2026/11/02/56639.html",
+      "error": "HTTPError: HTTP Error 502: Gateway Error"
+    },
     {
       "url": "https://www.lashinbang.com/info/26357/",
       "error": "HTTP Error 403: Forbidden"
@@ -184,6 +220,18 @@
       "error": "HTTP Error 404: Not Found"
     },
     {
+      "url": "https://www.release.tdnet.info/inbs/140120261020553396.pdf",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://www.release.tdnet.info/inbs/140120261020553586.pdf",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://www.release.tdnet.info/inbs/140120261020553707.pdf",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
       "url": "https://www.active-pro.jp/news/4303/",
       "error": "<urlopen error [Errno 101] Network is unreachable>"
     },
@@ -234,10 +282,6 @@
     {
       "url": "https://www.recruit.co.jp/wp-content/uploads/2026/10/20261021_eZ84iR_01.pdf",
       "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "url": "https://www.bunbun.co.jp/news/20261113.html",
-      "error": "<urlopen error timed out>"
     },
     {
       "url": "https://www.nikkei.co.jp/",
@@ -291,18 +335,18 @@
   "fullyComprehensive": false,
   "summaryReviewedAt": "2026-10-25",
   "cloudRun": true,
-  "retentionStart": "2023-11-28",
+  "retentionStart": "2023-11-29",
   "newsDiscovery": {
-    "lastAttemptAt": "2026-11-28T13:03:15+00:00",
+    "lastAttemptAt": "2026-11-28T20:56:52+00:00",
     "feedCount": 9,
     "successfulFeeds": 9,
     "successfulArchivePages": 1,
-    "newsCandidates": 1875,
-    "newsArticlesChecked": 70,
+    "newsCandidates": 1874,
+    "newsArticlesChecked": 61,
     "deferredNewsArticles": 0,
-    "officialFetches": 73,
+    "officialFetches": 45,
     "confirmedOfficialAnnouncements": 440,
-    "pendingNewsArticles": 1133,
+    "pendingNewsArticles": 1132,
     "skippedReviewedArticles": 26,
     "archiveCursors": {
       "Security NEXT 月別記事": [
@@ -345,29 +389,29 @@
       ]
     },
     "tdnet": {
-      "lastAttemptAt": "2026-11-28T13:06:22+00:00",
-      "listPagesChecked": 4,
+      "lastAttemptAt": "2026-11-28T20:59:05+00:00",
+      "listPagesChecked": 2,
       "documentsChecked": 20,
       "pendingListPages": 0,
-      "pendingDocuments": 40
+      "pendingDocuments": 41
     }
   },
   "automaticSummaries": {
-    "ready": 79,
-    "partial": 197,
-    "pending": 138,
-    "fetchFailed": 47
+    "ready": 78,
+    "partial": 196,
+    "pending": 140,
+    "fetchFailed": 49
   },
   "aiSummary": {
     "status": "active",
     "model": "gemini-3.5-flash-lite",
     "requestsThisRun": 5,
-    "requestsLast24Hours": 15,
-    "cachedSources": 147,
-    "acceptedSources": 2,
-    "noMatchingSources": 1,
-    "failedSources": 2,
-    "deferredSources": 124,
+    "requestsLast24Hours": 20,
+    "cachedSources": 148,
+    "acceptedSources": 0,
+    "noMatchingSources": 0,
+    "failedSources": 5,
+    "deferredSources": 120,
     "lastError": "irrelevant_count",
     "dailySafetyLimit": 100,
     "runSafetyLimit": 5
@@ -388,11 +432,11 @@
   "coverageReport": "data/coverage-report.json",
   "candidateTriageCounts": {
     "out_of_scope": 9,
-    "needs_source_lookup": 531,
+    "needs_source_lookup": 521,
     "reopened": 14,
     "covered": 9,
-    "fetch_failed": 102,
-    "needs_review": 505,
+    "fetch_failed": 111,
+    "needs_review": 506,
     "duplicate": 3
   },
   "reviewBoard": "data/coverage-review.md",

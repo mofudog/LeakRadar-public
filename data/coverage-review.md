@@ -1,15 +1,15 @@
 # 収集候補の確認状況
 
-確認日時: 2026-11-28T13:03:15+00:00
+確認日時: 2026-11-28T20:56:52+00:00
 
 記事単位の件数です。未掲載事故数・企業数ではありません。元の候補と理由は削除せず保存します。
 
 - 掲載済み: 9件
 - 同一事案の別記事: 3件
 - 掲載対象外: 9件
-- 取得失敗: 102件
-- 公式発表の発見待ち: 531件
-- 内容確認が必要: 505件
+- 取得失敗: 111件
+- 公式発表の発見待ち: 521件
+- 内容確認が必要: 506件
 - 未処理: 0件
 - 再確認が必要: 14件
 
@@ -203,23 +203,23 @@
 
 ### 「KARTE」への不正アクセス、ZAP ID登録者 最大約432万件のメールアドレスが漏えいした可能性
 
-公式発表の発見待ち / 報道・公表日: 2026-11-26
+取得失敗 / 報道・公表日: 2026-11-26
 
 <https://scan.netsecurity.ne.jp/article/2026/11/26/56904.html>
 
 自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
 
-- 取得結果: No direct official announcement link found / <https://scan.netsecurity.ne.jp/article/2026/11/26/56904.html>
+- 取得結果: HTTPError: HTTP Error 502: Gateway Error / <https://scan.netsecurity.ne.jp/article/2026/11/26/56904.html>
 
 ### LiPLUSホールディングスが利用する架電システム「Telforce」に不正アクセス、約28万件の電話番号等が漏えいした可能性
 
-公式発表の発見待ち / 報道・公表日: 2026-11-26
+取得失敗 / 報道・公表日: 2026-11-26
 
 <https://scan.netsecurity.ne.jp/article/2026/11/26/56903.html>
 
 自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
 
-- 取得結果: No direct official announcement link found / <https://scan.netsecurity.ne.jp/article/2026/11/26/56903.html>
+- 取得結果: HTTPError: HTTP Error 502: Gateway Error / <https://scan.netsecurity.ne.jp/article/2026/11/26/56903.html>
 
 ### ビックカメラグループが委託するアララ提供のメール配信システムに不正アクセス、1,520万4,757件の顧客情報漏えいを確認
 
@@ -987,23 +987,23 @@
 
 ### セブン銀行に不正アクセス、最大150件程度の在留カードの券面情報が漏えいした可能性
 
-公式発表の発見待ち / 報道・公表日: 2026-11-18
+取得失敗 / 報道・公表日: 2026-11-18
 
 <https://scan.netsecurity.ne.jp/article/2026/11/18/56825.html>
 
 自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
 
-- 取得結果: No direct official announcement link found / <https://scan.netsecurity.ne.jp/article/2026/11/18/56825.html>
+- 取得結果: HTTPError: HTTP Error 502: Gateway Error / <https://scan.netsecurity.ne.jp/article/2026/11/18/56825.html>
 
 ### 「マクロミル モニタサイト」に不正アクセス
 
-公式発表の発見待ち / 報道・公表日: 2026-11-18
+取得失敗 / 報道・公表日: 2026-11-18
 
 <https://scan.netsecurity.ne.jp/article/2026/11/18/56824.html>
 
 自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
 
-- 取得結果: No direct official announcement link found / <https://scan.netsecurity.ne.jp/article/2026/11/18/56824.html>
+- 取得結果: HTTPError: HTTP Error 502: Gateway Error / <https://scan.netsecurity.ne.jp/article/2026/11/18/56824.html>
 
 ### API接続設定不備が原因 不正アクセスでYenyの会員情報133万2,505件が漏えい
 
@@ -1017,13 +1017,13 @@
 
 ### オープンロジのシステムに不正アクセス、出荷データの持ち出しを確認
 
-公式発表の発見待ち / 報道・公表日: 2026-11-18
+取得失敗 / 報道・公表日: 2026-11-18
 
 <https://scan.netsecurity.ne.jp/article/2026/11/18/56822.html>
 
 自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
 
-- 取得結果: No direct official announcement link found / <https://scan.netsecurity.ne.jp/article/2026/11/18/56822.html>
+- 取得結果: HTTPError: HTTP Error 502: Gateway Error / <https://scan.netsecurity.ne.jp/article/2026/11/18/56822.html>
 
 ### マッチングアプリ「Lili」に不正アクセス、本人確認書類の画像含む会員情報が流出した可能性
 
@@ -1103,8 +1103,8 @@
 
 自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
 
-- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.rizapgroup.com/news/detail?topics_id=1573>
 - 取得結果: ValueError: PDF metadata needs review: publisher=False, date=True, title=True / <https://www.shimamura.gr.jp/assets-c/uploads/release20261117_Informationleak.pdf>
+- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.rizapgroup.com/news/detail?topics_id=1573>
 
 ### 口座情報漏えいの楽天証券、「ワンタイムキー発行に時間がかかっている」　出金やログインパス変更に必要
 
@@ -2387,13 +2387,13 @@
 
 ### 電力・ガス取引監視等委員会ウェブサイトに不正アクセス
 
-公式発表の発見待ち / 報道・公表日: 2026-11-09
+取得失敗 / 報道・公表日: 2026-11-09
 
 <https://scan.netsecurity.ne.jp/article/2026/11/09/56702.html>
 
 自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
 
-- 取得結果: No direct official announcement link found / <https://scan.netsecurity.ne.jp/article/2026/11/09/56702.html>
+- 取得結果: HTTPError: HTTP Error 502: Gateway Error / <https://scan.netsecurity.ne.jp/article/2026/11/09/56702.html>
 
 ### 花キューピットに不正アクセス、423万8,242件の会員情報が漏えい
 
@@ -2539,9 +2539,10 @@
 自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
 
 - 取得結果: ValueError: PDF metadata needs review: publisher=False, date=False, title=False / <https://www.npa.go.jp/bureau/cyber/pdf/R8_Vol.20cpal.pdf>
-- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.m2ri.jp/release/detail.html?id=745>
+- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.m2ri.jp/release/detail.html?id=741>
+- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.m2ri.jp/release/detail.html?id=746>
 - 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://bwhotels.jp/news/8187.html>
-- 取得結果: ValueError: PDF metadata needs review: publisher=False, date=False, title=True / <https://www.city.shizuoka.lg.jp/documents/59469/kaiken1014.pdf>
+- 取得結果: Remaining official links deferred by the per-run/per-article limit / <https://internet.watch.impress.co.jp/docs/column/netliteracy/2153541.html>
 
 ### ドコモ不正アクセス、最大30万件の顧客情報流出　「My docomo」など緊急メンテ、再開未定
 
@@ -2877,13 +2878,13 @@
 
 ### 日本郵政グループ労働組合に不正アクセス、4万件以上の組合員情報が漏えい
 
-公式発表の発見待ち / 報道・公表日: 2026-11-05
+取得失敗 / 報道・公表日: 2026-11-05
 
 <https://scan.netsecurity.ne.jp/article/2026/11/05/56677.html>
 
 自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
 
-- 取得結果: No direct official announcement link found / <https://scan.netsecurity.ne.jp/article/2026/11/05/56677.html>
+- 取得結果: HTTPError: HTTP Error 502: Gateway Error / <https://scan.netsecurity.ne.jp/article/2026/11/05/56677.html>
 
 ### 障害者支援アプリ運営委託事業者ミラボに不正アクセス、設計段階で想定していなかった不備
 
@@ -3417,13 +3418,13 @@
 
 ### 「SHIPS CYCLE MARKET」で利用している外部アプリケーション「Swym Wishlist Plus」に不正アクセス、外部の疑似サイトに誘導
 
-公式発表の発見待ち / 報道・公表日: 2026-11-02
+取得失敗 / 報道・公表日: 2026-11-02
 
 <https://scan.netsecurity.ne.jp/article/2026/11/02/56643.html>
 
 自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
 
-- 取得結果: No direct official announcement link found / <https://scan.netsecurity.ne.jp/article/2026/11/02/56643.html>
+- 取得結果: HTTPError: HTTP Error 502: Gateway Error / <https://scan.netsecurity.ne.jp/article/2026/11/02/56643.html>
 
 ### Sallyに2件の不正アクセス、問い合わせ情報が漏えいした可能性
 
@@ -3447,13 +3448,13 @@
 
 ### 会員名簿とされるデータがアップロードされていると警察から報告 ～ 在宅ワーク求人サイト「ママワークス」に不正アクセス
 
-公式発表の発見待ち / 報道・公表日: 2026-11-02
+取得失敗 / 報道・公表日: 2026-11-02
 
 <https://scan.netsecurity.ne.jp/article/2026/11/02/56639.html>
 
 自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
 
-- 取得結果: No direct official announcement link found / <https://scan.netsecurity.ne.jp/article/2026/11/02/56639.html>
+- 取得結果: HTTPError: HTTP Error 502: Gateway Error / <https://scan.netsecurity.ne.jp/article/2026/11/02/56639.html>
 
 ### 越境ECサービス「WorldShopping」に不正アクセス、海外顧客301名の個人情報が漏えい
 
@@ -3493,8 +3494,8 @@
 
 自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
 
-- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.nttdata.com/global/ja/news/release/2026/103101/>
 - 取得結果: ValueError: Article encoding could not be read reliably / <https://www.rakuten-sec.co.jp/web/info/info20261031-01.html>
+- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.nttdata.com/global/ja/news/release/2026/103101/>
 
 ### ペイクラウドHD、「アララ メッセージ」への不正アクセスで約7700万件のメールアドレスが流出　ラクスライトクラウド「ブラストメール」でも。法人向けメール配信サービスの不正アクセス続く
 
@@ -5929,6 +5930,16 @@
 自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
 
 - 取得結果: HTTP Error 404: Not Found / <https://www.release.tdnet.info/inbs/140120261019553141.pdf>
+
+### 不正アクセスによるシステム障害発生のお詫びとお知らせ
+
+内容確認が必要 / 報道・公表日: 2026-10-19
+
+<https://www.release.tdnet.info/inbs/140120261019552813.pdf>
+
+自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
+
+- 取得結果: HTTP Error 404: Not Found / <https://www.release.tdnet.info/inbs/140120261019552813.pdf>
 
 ### ファンケルとアテニアに不正アクセス、会員情報約83万件が漏えい　決済情報とメインのパスワードは対象外
 
@@ -11869,16 +11880,6 @@
 自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
 
 - 取得結果: No direct official announcement link found / <https://www.security-next.com/151506>
-
-### 複数端末やサーバがランサム被害、情報流出の可能性 - 中嶋製作所
-
-公式発表の発見待ち / 報道・公表日: 2023-11-28
-
-<https://www.security-next.com/151466>
-
-自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
-
-- 取得結果: No direct official announcement link found / <https://www.security-next.com/151466>
 
 ## 判断を記録した候補
 
