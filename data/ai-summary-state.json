@@ -1583,16 +1583,20 @@
       "passages": []
     },
     "d7494d9a5b88673910a8af7dc5a72b42830e0d30ac5858800b920fd70bb90a2e": {
-      "hash": "536d8da7836bc152e91b8bb765fd1e6d4ceb0ca2b34edad648805ab6d5b9a2fd",
+      "hash": "1b4268b8b5b7aaafb71bcc8d5e718097168e70129610629f81e6dae0539789da",
       "version": "gemini-excerpts-v1",
       "model": "gemini-3.5-flash-lite",
       "source": "https://www.nikkei.co.jp/nikkeiinfo/news/information/1561.html",
-      "attemptedAt": "2026-10-26T02:49:49+00:00",
+      "attemptedAt": "2026-11-30T01:28:06+00:00",
       "state": "success",
       "passages": [
         {
-          "kind": "scale",
+          "kind": "items",
           "quote": "氏名、メールアドレス、住所、電話番号、生年月日のいずれかが含まれる個人情報が約15万件漏洩し、このうちメールアドレスが含まれるのが約12万件でした。単体では個人を特定できない識別子のみが約168万件でした。"
+        },
+        {
+          "kind": "scale",
+          "quote": "日本経済新聞社がシステム開発に利用するクラウドサービスが不正アクセスを受け、16日時点で約183万件の個人情報が漏洩しました。"
         }
       ]
     },
@@ -1802,18 +1806,14 @@
       "retryAfter": 1795641318.0
     },
     "9f2d53f0cba99bd9227a3f8e00ea15fc8f24f41a4020b72dc995ea73bb8b7c88": {
-      "hash": "683e210664dbd55b3eee8757b5c8cb1c5835ba7b92e60c684db190268cfdf4f3",
+      "hash": "88ca9beea42a4979a115564ec0830b71fe239a9ed1b863bb2718874c47493e41",
       "version": "gemini-excerpts-v1",
       "model": "gemini-3.5-flash-lite",
       "source": "https://www.resorttrust.co.jp/topics/20261016/3397/",
-      "attemptedAt": "2026-11-14T05:05:12+00:00",
-      "state": "success",
-      "passages": [
-        {
-          "kind": "items",
-          "quote": "【一部の当社グループ会員様の情報】 ・会員(オーナー・メンバー)ご本人様の氏名・生年月日・住所・電話番号 ・法人(勤務先)の会社名・所在地・電話番号、ご家族の氏名・生年月日"
-        }
-      ]
+      "attemptedAt": "2026-11-30T01:28:06+00:00",
+      "state": "failed",
+      "error": "irrelevant_output",
+      "retryAfter": 1796088486.0
     },
     "f7661b9c3a655e9879a733688c02636a1f49516c58fc716d8139951679950df5": {
       "hash": "b43f6e518d14bb4ce35c93491daaa4d698a8ebd42a6491ba422b31725765730c",
@@ -3907,14 +3907,39 @@
           "quote": "漏えいの可能性がある対象情報は、メールアドレス、氏名、会員ID(最大2,994件)です。"
         }
       ]
+    },
+    "1edb6c3f3a0387c86adbd5898223beb28d4d293fc4a629111e59b42af52d8c1f": {
+      "hash": "bd5f1998dbaf046faebf26e8b8a1bf3774e6fa4ccafb2beea3cc6e7fa034e066",
+      "version": "gemini-excerpts-v1",
+      "model": "gemini-3.5-flash-lite",
+      "source": "https://www.bk.mufg.jp/news/news2026/pdf/news1118.pdf",
+      "attemptedAt": "2026-11-30T01:28:06+00:00",
+      "state": "failed",
+      "error": "irrelevant_output",
+      "retryAfter": 1796088486.0
+    },
+    "d94188dc635b37a86b524d0840b7c7c895fbcb326ad85d35ab04c5ecc2f07ac0": {
+      "hash": "07887c9d8ef3bbec3a2087e13ef2887848223193c2318da7ba44167655c774b8",
+      "version": "gemini-excerpts-v1",
+      "model": "gemini-3.5-flash-lite",
+      "source": "https://www.release.tdnet.info/inbs/140120261130588278.pdf",
+      "attemptedAt": "2026-11-30T01:28:06+00:00",
+      "state": "failed",
+      "error": "ungrounded_output",
+      "retryAfter": 1796088486.0
+    },
+    "a75940703c3dd677a9ffa0d7383c103e4815083709392904c78f586681e0dc0b": {
+      "hash": "e1ea45a58d472a678c5715d62d11318f89a7ecbbe68fa4282727f564525e04c9",
+      "version": "gemini-excerpts-v1",
+      "model": "gemini-3.5-flash-lite",
+      "source": "https://www.tr.mufg.jp/ippan/release/pdf_mutb/261118_2.pdf",
+      "attemptedAt": "2026-11-30T01:28:06+00:00",
+      "state": "failed",
+      "error": "ungrounded_output",
+      "retryAfter": 1796088486.0
     }
   },
   "requestTimes": [
-    1795899412.0,
-    1795899412.0,
-    1795899412.0,
-    1795899412.0,
-    1795899412.0,
     1795918023.0,
     1795918023.0,
     1795918023.0,
@@ -3929,6 +3954,11 @@
     1795979833.0,
     1795979833.0,
     1795979833.0,
-    1795979833.0
+    1795979833.0,
+    1796002086.0,
+    1796002086.0,
+    1796002086.0,
+    1796002086.0,
+    1796002086.0
   ]
 }
