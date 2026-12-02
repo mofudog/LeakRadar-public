@@ -1,13 +1,13 @@
 {
   "status": "partial",
-  "lastAttemptAt": "2026-12-01T19:25:57+00:00",
+  "lastAttemptAt": "2026-12-02T16:11:05+00:00",
   "lastSuccessAt": null,
-  "lastPartialSuccessAt": "2026-12-01T19:25:57+00:00",
-  "successfulFetches": 513,
-  "failedFetches": 87,
-  "changedReviewedSources": 105,
-  "automaticAnnouncements": 392,
-  "watchedDocumentCount": 546,
+  "lastPartialSuccessAt": "2026-12-02T16:11:05+00:00",
+  "successfulFetches": 515,
+  "failedFetches": 91,
+  "changedReviewedSources": 113,
+  "automaticAnnouncements": 397,
+  "watchedDocumentCount": 552,
   "watchedIndexCount": 52,
   "schedule": "毎時（GitHub Actionsの遅延・停止があり得ます）",
   "errors": [
@@ -30,6 +30,10 @@
     {
       "url": "https://www2.mouse-jp.co.jp/ssl/user_support2/info.asp?N_ID=535",
       "error": "<urlopen error timed out>"
+    },
+    {
+      "url": "https://www.legoland.jp/operation/news/news-release/news20260925/",
+      "error": "HTTP Error 403: Forbidden"
     },
     {
       "url": "https://www.mitsuifudosan.co.jp/letter/260928/download/260928.pdf",
@@ -160,6 +164,10 @@
       "error": "HTTP Error 404: Not Found"
     },
     {
+      "url": "https://www.ec-gendaibutsudan.com/view/news/20260619190311",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
       "url": "https://2nd-rtl.com/news/82023",
       "error": "HTTP Error 403: Forbidden"
     },
@@ -268,6 +276,14 @@
       "error": "HTTP Error 404: Not Found"
     },
     {
+      "url": "https://www.release.tdnet.info/inbs/140120261024555606.pdf",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://www.release.tdnet.info/inbs/140120261024555624.pdf",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
       "url": "https://www.sklg.co.jp/news/%e5%bd%93%e7%a4%be%e3%82%b5%e3%83%bc%e3%83%90%e3%83%bc%e3%81%b8%e3%81%ae%e4%b8%8d%e6%ad%a3%e3%82%a2%e3%82%af%e3%82%bb%e3%82%b9%e3%81%ab%e3%82%88%e3%82%8b%e3%81%8a%e7%9f%a5%e3%82%89%e3%81%9b%e3%81%a8/",
       "error": "Source body could not be read"
     },
@@ -363,18 +379,18 @@
   "fullyComprehensive": false,
   "summaryReviewedAt": "2026-10-25",
   "cloudRun": true,
-  "retentionStart": "2023-12-02",
+  "retentionStart": "2023-12-03",
   "newsDiscovery": {
-    "lastAttemptAt": "2026-12-01T19:25:57+00:00",
+    "lastAttemptAt": "2026-12-02T16:11:05+00:00",
     "feedCount": 9,
     "successfulFeeds": 9,
     "successfulArchivePages": 1,
-    "newsCandidates": 1910,
+    "newsCandidates": 1919,
     "newsArticlesChecked": 70,
     "deferredNewsArticles": 0,
-    "officialFetches": 55,
-    "confirmedOfficialAnnouncements": 460,
-    "pendingNewsArticles": 1159,
+    "officialFetches": 54,
+    "confirmedOfficialAnnouncements": 466,
+    "pendingNewsArticles": 1166,
     "skippedReviewedArticles": 26,
     "archiveCursors": {
       "Security NEXT 月別記事": [
@@ -417,30 +433,30 @@
       ]
     },
     "tdnet": {
-      "lastAttemptAt": "2026-12-01T19:27:58+00:00",
-      "listPagesChecked": 6,
+      "lastAttemptAt": "2026-12-02T16:13:02+00:00",
+      "listPagesChecked": 3,
       "documentsChecked": 20,
       "pendingListPages": 0,
-      "pendingDocuments": 49
+      "pendingDocuments": 53
     }
   },
   "automaticSummaries": {
-    "ready": 82,
-    "partial": 194,
-    "pending": 158,
-    "fetchFailed": 63
+    "ready": 83,
+    "partial": 193,
+    "pending": 165,
+    "fetchFailed": 66
   },
   "aiSummary": {
     "status": "active",
     "model": "gemini-3.5-flash-lite",
     "requestsThisRun": 5,
     "requestsLast24Hours": 10,
-    "cachedSources": 145,
+    "cachedSources": 134,
     "acceptedSources": 0,
-    "noMatchingSources": 0,
-    "failedSources": 5,
-    "deferredSources": 131,
-    "lastError": "irrelevant_output",
+    "noMatchingSources": 2,
+    "failedSources": 3,
+    "deferredSources": 143,
+    "lastError": "ungrounded_output",
     "dailySafetyLimit": 100,
     "runSafetyLimit": 5
   },
@@ -460,14 +476,14 @@
   "coverageReport": "data/coverage-report.json",
   "candidateTriageCounts": {
     "out_of_scope": 9,
-    "needs_source_lookup": 536,
-    "reopened": 16,
-    "fetch_failed": 110,
-    "covered": 8,
-    "needs_review": 527,
+    "needs_source_lookup": 543,
+    "reopened": 17,
+    "fetch_failed": 108,
+    "covered": 7,
+    "needs_review": 533,
     "duplicate": 2
   },
   "reviewBoard": "data/coverage-review.md",
-  "unresolvedNewsCandidates": 1189,
+  "unresolvedNewsCandidates": 1201,
   "deferredNewsCandidates": 0
 }

@@ -1,19 +1,101 @@
 # 収集候補の確認状況
 
-確認日時: 2026-12-01T19:25:57+00:00
+確認日時: 2026-12-02T16:11:05+00:00
 
 記事単位の件数です。未掲載事故数・企業数ではありません。元の候補と理由は削除せず保存します。
 
-- 掲載済み: 8件
+- 掲載済み: 7件
 - 同一事案の別記事: 2件
 - 掲載対象外: 9件
-- 取得失敗: 110件
-- 公式発表の発見待ち: 536件
-- 内容確認が必要: 527件
+- 取得失敗: 108件
+- 公式発表の発見待ち: 543件
+- 内容確認が必要: 533件
 - 未処理: 0件
-- 再確認が必要: 16件
+- 再確認が必要: 17件
 
 ## 確認待ち
+
+### 映像素材の受渡システムが侵害、個人情報流出か - MBS
+
+内容確認が必要 / 報道・公表日: 2026-12-02
+
+<https://www.security-next.com/193632>
+
+自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
+
+- 取得結果: ValueError: PDF metadata needs review: publisher=True, date=False, title=True / <https://www.mbs.jp/kouhou/log/9f38f737e042ab50334a23b0ceec6a79df12147d.pdf>
+
+### 業務システムや予約システムに不正アクセス - インドアゴルフスクール
+
+内容確認が必要 / 報道・公表日: 2026-12-02
+
+<https://www.security-next.com/192749>
+
+自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
+
+- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.stepgolf.co.jp/news/261115>
+
+### 同環境のブログ用ソフトの脆弱性を悪用か ～「RAGTAG Online」不正アクセスで延べ約120万件流出の可能性
+
+公式発表の発見待ち / 報道・公表日: 2026-12-02
+
+<https://scan.netsecurity.ne.jp/article/2026/12/02/56948.html>
+
+自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
+
+- 取得結果: No direct official announcement link found / <https://scan.netsecurity.ne.jp/article/2026/12/02/56948.html>
+
+### 異常な予約データの登録で不正アクセスが発覚、「モスのネット注文」で最大10万件漏えいの可能性
+
+公式発表の発見待ち / 報道・公表日: 2026-12-02
+
+<https://scan.netsecurity.ne.jp/article/2026/12/02/56947.html>
+
+自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
+
+- 取得結果: No direct official announcement link found / <https://scan.netsecurity.ne.jp/article/2026/12/02/56947.html>
+
+### 三菱UFJ eスマート証券がメンテナンス作業中に実際の取引と異なる「約定通知」「失効通知」を誤送信
+
+公式発表の発見待ち / 報道・公表日: 2026-12-02
+
+<https://scan.netsecurity.ne.jp/article/2026/12/02/56946.html>
+
+自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
+
+- 取得結果: No direct official announcement link found / <https://scan.netsecurity.ne.jp/article/2026/12/02/56946.html>
+
+### エポスカード利用者の個人情報が漏えい ～ 丸井グループが利用するマーケティング支援ツール「KARTE」に不正アクセス
+
+公式発表の発見待ち / 報道・公表日: 2026-12-02
+
+<https://scan.netsecurity.ne.jp/article/2026/12/02/56945.html>
+
+自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
+
+- 取得結果: No direct official announcement link found / <https://scan.netsecurity.ne.jp/article/2026/12/02/56945.html>
+
+### 病院Web予約システムに不正アクセス、患者の氏名や予約内容1万2428件漏えいか　富山赤十字病院など
+
+内容確認が必要 / 報道・公表日: 2026-12-02
+
+<https://www.itmedia.co.jp/news/article/2612/02/2000003619/>
+
+自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
+
+- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://medicalnote.co.jp/posts/klyniEA8>
+- 取得結果: ValueError: PDF metadata needs review: publisher=False, date=False, title=False / <https://www.city.atsugi.kanagawa.jp/material/files/group/3/byouinhuseiakusesu.pdf>
+- 取得結果: ValueError: PDF metadata needs review: publisher=False, date=False, title=True / <https://www.toyama-med.jrc.or.jp/wp/wp-content/uploads/20261201kozinjoho.pdf>
+
+### 「109シネマズ」不正アクセスのおそれ、チケットオンライン販売停止　劇場での当日販売のみに
+
+取得失敗 / 報道・公表日: 2026-12-02
+
+<https://www.itmedia.co.jp/news/article/2612/02/2000003613/>
+
+自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
+
+- 取得結果: HTTPError: HTTP Error 503: Service Unavailable / <https://109cinemas.net/>
 
 ### 複数のパスワードリセット通知を検知したことを契機に調査 ～ テリロジーサービスウェアの「CloudTriage」に不正アクセス
 
@@ -55,7 +137,7 @@
 
 - 取得結果: No direct official announcement link found / <https://scan.netsecurity.ne.jp/article/2026/12/01/56938.html>
 
-### \[ITmedia エンタープライズ\] 次に届く「漏えいのお知らせ」は本物？　メールのリンクを全て無視すべき理由
+### 次に届く「漏えいのお知らせ」は本物？　メールのリンクを全て無視すべき理由
 
 内容確認が必要 / 報道・公表日: 2026-12-01
 
@@ -655,8 +737,8 @@
 
 自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
 
-- 取得結果: HTTPError: HTTP Error 403: Forbidden / <https://www.ringbell.co.jp/?srsltid=AYCX9vLE8GqnNZn8B2SMGlWciYiBLL9fglloKBY5GW_cimMyvUMfGSDs>
 - 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.metro.tokyo.lg.jp/information/press/2026/11/2026112507>
+- 取得結果: HTTPError: HTTP Error 403: Forbidden / <https://www.ringbell.co.jp/?srsltid=AYCX9vLE8GqnNZn8B2SMGlWciYiBLL9fglloKBY5GW_cimMyvUMfGSDs>
 
 ### 九州電力送配電に不正アクセス、使用電力量や発電電力量が漏えいした可能性
 
@@ -1394,13 +1476,13 @@
 
 ### オープンロジのシステムに不正アクセス、出荷データの持ち出しを確認
 
-取得失敗 / 報道・公表日: 2026-11-18
+公式発表の発見待ち / 報道・公表日: 2026-11-18
 
 <https://scan.netsecurity.ne.jp/article/2026/11/18/56822.html>
 
 自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
 
-- 取得結果: HTTPError: HTTP Error 502: Gateway Error / <https://scan.netsecurity.ne.jp/article/2026/11/18/56822.html>
+- 取得結果: No direct official announcement link found / <https://scan.netsecurity.ne.jp/article/2026/11/18/56822.html>
 
 ### マッチングアプリ「Lili」に不正アクセス、本人確認書類の画像含む会員情報が流出した可能性
 
@@ -1480,8 +1562,8 @@
 
 自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
 
-- 取得結果: ValueError: PDF metadata needs review: publisher=False, date=True, title=True / <https://www.shimamura.gr.jp/assets-c/uploads/release20261117_Informationleak.pdf>
 - 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.rizapgroup.com/news/detail?topics_id=1573>
+- 取得結果: ValueError: PDF metadata needs review: publisher=False, date=True, title=True / <https://www.shimamura.gr.jp/assets-c/uploads/release20261117_Informationleak.pdf>
 
 ### 口座情報漏えいの楽天証券、「ワンタイムキー発行に時間がかかっている」　出金やログインパス変更に必要
 
@@ -2505,6 +2587,7 @@
 - 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://corp.raksul.com/news/press/261016raksul_studio/>
 - 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://corp.raksul.com/news/press/261109_unauthorized-access/>
 - 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://corp.raksul.com/news/press/261112_unauthorized-access2/>
+- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://corp.raksul.com/news/press/20261202_raksul_karte_notion/>
 
 ### 情報漏えい続出でフィッシングに変化？　“その人専用詐欺メール”登場の懸念
 
@@ -2766,13 +2849,13 @@
 
 ### 電力・ガス取引監視等委員会ウェブサイトに不正アクセス
 
-取得失敗 / 報道・公表日: 2026-11-09
+公式発表の発見待ち / 報道・公表日: 2026-11-09
 
 <https://scan.netsecurity.ne.jp/article/2026/11/09/56702.html>
 
 自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
 
-- 取得結果: HTTPError: HTTP Error 502: Gateway Error / <https://scan.netsecurity.ne.jp/article/2026/11/09/56702.html>
+- 取得結果: No direct official announcement link found / <https://scan.netsecurity.ne.jp/article/2026/11/09/56702.html>
 
 ### 花キューピットに不正アクセス、423万8,242件の会員情報が漏えい
 
@@ -3244,13 +3327,13 @@
 
 ### 日本郵政グループ労働組合に不正アクセス、4万件以上の組合員情報が漏えい
 
-取得失敗 / 報道・公表日: 2026-11-05
+公式発表の発見待ち / 報道・公表日: 2026-11-05
 
 <https://scan.netsecurity.ne.jp/article/2026/11/05/56677.html>
 
 自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
 
-- 取得結果: HTTPError: HTTP Error 502: Gateway Error / <https://scan.netsecurity.ne.jp/article/2026/11/05/56677.html>
+- 取得結果: No direct official announcement link found / <https://scan.netsecurity.ne.jp/article/2026/11/05/56677.html>
 
 ### 障害者支援アプリ運営委託事業者ミラボに不正アクセス、設計段階で想定していなかった不備
 
@@ -5322,6 +5405,26 @@
 
 - 取得結果: PDF metadata needs review: publisher=True, date=False, title=True / <https://www.release.tdnet.info/inbs/140120261023555394.pdf>
 
+### 第三者が運営するECプラットフォームで発生した不正アクセスによる当社連結子会社の個人情報漏えいの可能性に関するお知らせ
+
+内容確認が必要 / 報道・公表日: 2026-10-23
+
+<https://www.release.tdnet.info/inbs/140120261022554661.pdf>
+
+自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
+
+- 取得結果: HTTP Error 404: Not Found / <https://www.release.tdnet.info/inbs/140120261022554661.pdf>
+
+### 連結子会社の提供サービスへの不正アクセスに関するお知らせ
+
+内容確認が必要 / 報道・公表日: 2026-10-23
+
+<https://www.release.tdnet.info/inbs/140120261023555542.pdf>
+
+自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
+
+- 取得結果: HTTP Error 404: Not Found / <https://www.release.tdnet.info/inbs/140120261023555542.pdf>
+
 ### 「ブラストメール」への不正アクセスに伴う、情報漏えいの可能性に関するお知らせ
 
 内容確認が必要 / 報道・公表日: 2026-10-23
@@ -5330,7 +5433,7 @@
 
 自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
 
-- 取得結果: PDF metadata needs review: publisher=True, date=False, title=True / <https://www.release.tdnet.info/inbs/140120261023555550.pdf>
+- 取得結果: HTTP Error 404: Not Found / <https://www.release.tdnet.info/inbs/140120261023555550.pdf>
 
 ### 大阪大、学生など7.8万人の情報漏えい　NECが無断で協力会社とデータ共有
 
@@ -5496,6 +5599,26 @@
 - 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.ppc.go.jp/personalinfo/legal/leakAction?ref=toppanel>
 - 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.ppc.go.jp/legal/?ref=topslide>
 - 取得結果: Remaining official links deferred by the per-run/per-article limit / <https://innovatopia.jp/cyber-security/cyber-security-news/119314/>
+
+### 当社が利用するクラウドサービスへの不正アクセスによる個人情報漏えいの可能性に関するお知らせ（お詫び）【第２報】
+
+内容確認が必要 / 報道・公表日: 2026-10-22
+
+<https://www.release.tdnet.info/inbs/140120261022554492.pdf>
+
+自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
+
+- 取得結果: HTTP Error 404: Not Found / <https://www.release.tdnet.info/inbs/140120261022554492.pdf>
+
+### 不正アクセスによるお客様情報漏えいのお詫びとお知らせ
+
+内容確認が必要 / 報道・公表日: 2026-10-22
+
+<https://www.release.tdnet.info/inbs/140120261022554474.pdf>
+
+自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
+
+- 取得結果: HTTP Error 404: Not Found / <https://www.release.tdnet.info/inbs/140120261022554474.pdf>
 
 ### 日本経済新聞社への不正アクセス、日経ナショナル ジオグラフィックサービス利用者の情報も漏えいした可能性
 
@@ -6748,6 +6871,16 @@
 自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
 
 - 取得結果: HTTP Error 404: Not Found / <https://www.release.tdnet.info/inbs/140120261016552215.pdf>
+
+### 「バイトル」「バイトルNEXT」に不正アクセス、最大3,885,771件のメールアドレスが漏えい
+
+再確認が必要 / 報道・公表日: 2026-10-15
+
+<https://scan.netsecurity.ne.jp/article/2026/10/15/56464.html>
+
+記事の見出し・日付または確認済み資料の状態が変わったため、過去の判断を適用していません。
+
+- 取得結果: No direct official announcement link found / <https://scan.netsecurity.ne.jp/article/2026/10/15/56464.html>
 
 ### 第一ライフグループと第一生命保険の人事システムに不正アクセス、約12万名の従業員情報が流出した可能性
 
@@ -8104,17 +8237,6 @@
 自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
 
 - 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.masudaika.co.jp/information/__trashed/>
-
-### 消防本部で個人情報含む救急活動記録票を紛失 - 太田市
-
-内容確認が必要 / 報道・公表日: 2026-03-30
-
-<https://www.security-next.com/182709>
-
-自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
-
-- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.city.ota.gunma.jp/page/1066356.html>
-- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.city.ota.gunma.jp/site/kosodate/1066354.html>
 
 ### サーバがランサム感染、顧客情報流出の可能性 - ネクサスエナジー
 
@@ -12299,9 +12421,6 @@
 - 掲載対象外 / IPAが「不正アクセス特別相談窓口」設置、不正アクセス被害やその可能性を相談できる　 / IPAの相談窓口開設を紹介する記事であり、個別の漏えい事案ではありません。
   - 元記事: <https://internet.watch.impress.co.jp/docs/news/2148798.html>
   - 根拠: <https://internet.watch.impress.co.jp/docs/news/2148798.html>
-- 掲載済み / 「バイトル」「バイトルNEXT」に不正アクセス、最大3,885,771件のメールアドレスが漏えい / 対象事案の公式発表と確認済み要約を照合。掲載レコードに案内し、この記事を別の未掲載事故として数えません。
-  - 元記事: <https://scan.netsecurity.ne.jp/article/2026/10/15/56464.html>
-  - 根拠: <https://www.dip-net.co.jp/news/2192>
 - 掲載済み / レゴランド・ジャパン・ホテルが利用するオンライン予約プラットフォームに不正アクセス / 対象事案の公式発表と確認済み要約を照合。掲載レコードに案内し、この記事を別の未掲載事故として数えません。
   - 元記事: <https://scan.netsecurity.ne.jp/article/2026/10/15/56460.html>
   - 根拠: <https://www.legoland.jp/operation/news/news-release/news20260925/>
