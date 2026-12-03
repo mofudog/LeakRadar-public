@@ -1,19 +1,140 @@
 # 収集候補の確認状況
 
-確認日時: 2026-12-02T16:11:05+00:00
+確認日時: 2026-12-03T18:13:49+00:00
 
 記事単位の件数です。未掲載事故数・企業数ではありません。元の候補と理由は削除せず保存します。
 
 - 掲載済み: 7件
 - 同一事案の別記事: 2件
 - 掲載対象外: 9件
-- 取得失敗: 108件
-- 公式発表の発見待ち: 543件
-- 内容確認が必要: 533件
+- 取得失敗: 113件
+- 公式発表の発見待ち: 547件
+- 内容確認が必要: 537件
 - 未処理: 0件
 - 再確認が必要: 17件
 
 ## 確認待ち
+
+### 飲食チェーンの顧客や従業員の個人情報流出 - 安楽亭
+
+取得失敗 / 報道・公表日: 2026-12-03
+
+<https://www.security-next.com/193696>
+
+自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
+
+- 取得結果: HTTPError: HTTP Error 403: Forbidden / <https://www.anrakutei.co.jp/>
+
+### 「109シネマズ」で個人情報流出か - チケット販売にも影響
+
+内容確認が必要 / 報道・公表日: 2026-12-03
+
+<https://www.security-next.com/193709>
+
+自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
+
+- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.tokyu-rec.co.jp/news/6051/>
+
+### Dynabook「保守パック Web」に不正アクセス、契約企業など約23万件の担当者情報・パスワードが漏えいした可能性
+
+公式発表の発見待ち / 報道・公表日: 2026-12-03
+
+<https://scan.netsecurity.ne.jp/article/2026/12/03/56957.html>
+
+自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
+
+- 取得結果: No direct official announcement link found / <https://scan.netsecurity.ne.jp/article/2026/12/03/56957.html>
+
+### 「エコ・アクション・ポイント」に不正アクセス、最大9.8万人の会員情報が漏えいした可能性
+
+公式発表の発見待ち / 報道・公表日: 2026-12-03
+
+<https://scan.netsecurity.ne.jp/article/2026/12/03/56956.html>
+
+自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
+
+- 取得結果: No direct official announcement link found / <https://scan.netsecurity.ne.jp/article/2026/12/03/56956.html>
+
+### USEN NETWORKSでメール誤送信、顧客情報を含むファイルを添付（リンク送信）
+
+公式発表の発見待ち / 報道・公表日: 2026-12-03
+
+<https://scan.netsecurity.ne.jp/article/2026/12/03/56955.html>
+
+自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
+
+- 取得結果: No direct official announcement link found / <https://scan.netsecurity.ne.jp/article/2026/12/03/56955.html>
+
+### 大塚商会「たよれーる HENNGE One メールセキュリティ」提供開始、PPAP対策や誤送信対策を備え情報漏えいリスクを低減
+
+公式発表の発見待ち / 報道・公表日: 2026-12-03
+
+<https://scan.netsecurity.ne.jp/article/2026/12/03/56951.html>
+
+自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
+
+- 取得結果: No direct official announcement link found / <https://scan.netsecurity.ne.jp/article/2026/12/03/56951.html>
+
+### 「109シネマズ」に不正アクセス、個人情報9万件漏えいか　チケットWeb販売いまだ停止、窓口か券売機のみに
+
+取得失敗 / 報道・公表日: 2026-12-03
+
+<https://www.itmedia.co.jp/news/article/2612/03/2000003669/>
+
+自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
+
+- 取得結果: HTTPError: HTTP Error 503: Service Unavailable / <https://109cinemas.net/>
+
+### \[ITmedia エンタープライズ\] 機密情報・個人情報の漏えいは約1.6倍　シャドーITのトラブル経験率をLINE WORKSが発表
+
+内容確認が必要 / 報道・公表日: 2026-12-03
+
+<https://www.itmedia.co.jp/enterprise/articles/2612/02/news045.html>
+
+自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
+
+- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://line-works.com/pr/20261125/>
+
+### 不正ログイン対策サービスに不正アクセス　AOKIのネット通販で個人情報漏えいか
+
+取得失敗 / 報道・公表日: 2026-12-03
+
+<https://www.itmedia.co.jp/news/article/2612/03/2000003677/>
+
+自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
+
+- 取得結果: URLError: <urlopen error \[SSL: CERTIFICATE_VERIFY_FAILED\] certificate verify failed: unable to get local issue / <https://www.aoki-corporate.co.jp/news/assets/AOKI20261202.pdf>
+
+### 「トイザらス」公式アプリに不正アクセス、個人情報流出のおそれ　認証情報悪用されたか
+
+取得失敗 / 報道・公表日: 2026-12-03
+
+<https://www.itmedia.co.jp/news/article/2612/03/2000003672/>
+
+自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
+
+- 取得結果: HTTPError: HTTP Error 403: Forbidden / <https://www.toysrus.co.jp/on/demandware.static/-/Sites-ToysRUs_JP-Library/default/01-tru-jp/corporate/pressroom/pdf/news_261202_01.pdf>
+
+### 京都銀行、ローン申込者情報1万人分漏えい　免許証やマイナ画像26人分も　NTTデータのシステムに不正アクセス
+
+内容確認が必要 / 報道・公表日: 2026-12-03
+
+<https://www.itmedia.co.jp/news/article/2612/03/2000003658/>
+
+自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
+
+- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.nttdata.com/global/ja/news/release/2026/120200/>
+- 取得結果: ValueError: PDF metadata needs review: publisher=True, date=True, title=True / <https://www.kyotobank.co.jp/news/2026/1202_01.pdf>
+
+### 連結子会社が運営するチャネルマネージャーへの不正アクセスの発生及び個人情報漏えいに関するお詫びとお知らせ
+
+内容確認が必要 / 報道・公表日: 2026-12-03
+
+<https://www.release.tdnet.info/inbs/140120261203591509.pdf>
+
+自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
+
+- 取得結果: PDF metadata needs review: publisher=True, date=False, title=True / <https://www.release.tdnet.info/inbs/140120261203591509.pdf>
 
 ### 映像素材の受渡システムが侵害、個人情報流出か - MBS
 
@@ -432,9 +553,9 @@
 
 自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
 
-- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://yudetaro.jp/%e3%83%90%e3%83%bc%e3%82%b9%e3%83%87%e3%83%bc%e3%82%af%e3%83%a9%e3%83%96%e7%b5%82%e4%ba%86%e3%81%ae%e3%81%8a%e7%9f%a5%e3%82%89%e3%81%9b/>
 - 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.ppc.go.jp/personalinfo/legal/leakAction/>
 - 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://laws.e-gov.go.jp/law/415AC0000000057>
+- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://yudetaro.jp/%e3%83%90%e3%83%bc%e3%82%b9%e3%83%87%e3%83%bc%e3%82%af%e3%83%a9%e3%83%96%e7%b5%82%e4%ba%86%e3%81%ae%e3%81%8a%e7%9f%a5%e3%82%89%e3%81%9b/>
 
 ### NHK文化センターに不正アクセス、約121万人分の個人情報が漏えいか　口座・カード情報は含まれず
 
@@ -458,9 +579,11 @@
 
 自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
 
+- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.ppc.go.jp/personalinfo/legal/leakAction/>
+- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.risktaisaku.com/articles/-/117598>
+- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.fsa.go.jp/ordinary/chuui/chuui_phishing.html>
+- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.npa.go.jp/bureau/cyber/countermeasures/phishing.html>
 - 取得結果: HTTPError: HTTP Error 403: Forbidden / <https://minkabu.jp/announcement/1104>
-- 取得結果: HTTPError: HTTP Error 403: Forbidden / <https://minkabu.jp/announcement>
-- 取得結果: ValueError: PDF metadata needs review: publisher=False, date=True, title=True / <https://tdnet-pdf.kabutan.jp/20261127/140120261127587952.pdf>
 - 取得結果: Remaining official links deferred by the per-run/per-article limit / <https://innovatopia.jp/cyber-security/cyber-security-news/121788/>
 
 ### 今日もどこかで情報漏えい 第54回「2026年10月の情報漏えい」教育委員会職員の不正アクセスが発覚した理由
@@ -1613,8 +1736,8 @@
 
 自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
 
-- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.jpcert.or.jp/at/2026/at260030.html>
 - 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://corp.newspicks.com/info/20261118>
+- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.jpcert.or.jp/at/2026/at260030.html>
 
 ### 【解説】KARTEに不正アクセス、JINS最大約1,829万件・Francfranc最大約598万件に漏えいの可能性
 
@@ -3397,12 +3520,13 @@
 
 ### GMOインターネットの情報漏えい事案で総務省が業界団体に「ブロッキング要請」との報道　NTTは動いた？
 
-内容確認が必要 / 報道・公表日: 2026-11-05
+取得失敗 / 報道・公表日: 2026-11-05
 
 <https://www.itmedia.co.jp/mobile/articles/2611/05/news060.html>
 
 自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
 
+- 取得結果: URLError: <urlopen error timed out> / <https://www.netsafety.or.jp/index.html>
 - 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://group.ntt/jp/newsrelease/2026/11/04/261104a.html>
 - 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.soumu.go.jp/menu_news/kaiken/01koho01_02001587.html>
 - 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://laws.e-gov.go.jp/law/359AC0000000086>
@@ -3668,8 +3792,8 @@
 
 自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
 
-- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.gmo-pg.com/news/news/info/2026/1102.html>
 - 取得結果: HTTPError: HTTP Error 403: Forbidden / <https://vpc.lifecard.co.jp/vpreca_assets/pdf/important-notice3.pdf>
+- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.gmo-pg.com/news/news/info/2026/1102.html>
 
 ### アソビュー、会員情報1582万件流出　最終ログイン日や利用施設も　メール委託先・アララ不正アクセスで
 
@@ -3679,8 +3803,8 @@
 
 自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
 
-- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.asoview.co.jp/news/articles/dgdm5nT6>
 - 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.asoview.co.jp/news/articles/AyTdT_tX>
+- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.asoview.co.jp/news/articles/dgdm5nT6>
 
 ### セブン-イレブン「7NOW」の利用者情報16万件超漏えい　配達委託先に不正アクセス、出前館でも約800件
 
@@ -5404,6 +5528,16 @@
 自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
 
 - 取得結果: PDF metadata needs review: publisher=True, date=False, title=True / <https://www.release.tdnet.info/inbs/140120261023555394.pdf>
+
+### 当社連結子会社が提供するシステムへの不正アクセスに関するお知らせ
+
+内容確認が必要 / 報道・公表日: 2026-10-23
+
+<https://www.release.tdnet.info/inbs/140120261023555340.pdf>
+
+自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
+
+- 取得結果: HTTP Error 404: Not Found / <https://www.release.tdnet.info/inbs/140120261023555340.pdf>
 
 ### 第三者が運営するECプラットフォームで発生した不正アクセスによる当社連結子会社の個人情報漏えいの可能性に関するお知らせ
 
@@ -8276,7 +8410,6 @@
 
 自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
 
-- 取得結果: ValueError: Announcement date does not match the news time window / <https://www.medica.co.jp/news/information/3854/>
 - 取得結果: ValueError: Announcement date does not match the news time window / <https://www.medica.co.jp/news/information/3858/>
 
 ### 個人情報含むUSBメモリを紛失、教頭を戒告処分 - 新潟県
