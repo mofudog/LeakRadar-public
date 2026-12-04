@@ -1,13 +1,13 @@
 {
   "status": "partial",
-  "lastAttemptAt": "2026-12-04T09:43:52+00:00",
+  "lastAttemptAt": "2026-12-04T19:08:10+00:00",
   "lastSuccessAt": null,
-  "lastPartialSuccessAt": "2026-12-04T09:43:52+00:00",
-  "successfulFetches": 524,
-  "failedFetches": 90,
+  "lastPartialSuccessAt": "2026-12-04T19:08:10+00:00",
+  "successfulFetches": 525,
+  "failedFetches": 91,
   "changedReviewedSources": 117,
-  "automaticAnnouncements": 404,
-  "watchedDocumentCount": 560,
+  "automaticAnnouncements": 406,
+  "watchedDocumentCount": 562,
   "watchedIndexCount": 52,
   "schedule": "毎時（GitHub Actionsの遅延・停止があり得ます）",
   "errors": [
@@ -30,10 +30,6 @@
     {
       "url": "https://www2.mouse-jp.co.jp/ssl/user_support2/info.asp?N_ID=535",
       "error": "<urlopen error timed out>"
-    },
-    {
-      "url": "https://www.legoland.jp/operation/news/news-release/news20260925/",
-      "error": "HTTP Error 403: Forbidden"
     },
     {
       "url": "https://www.mitsuifudosan.co.jp/letter/260928/download/260928.pdf",
@@ -280,6 +276,14 @@
       "error": "HTTP Error 404: Not Found"
     },
     {
+      "url": "https://www.release.tdnet.info/inbs/140120261026556007.pdf",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://www.release.tdnet.info/inbs/140120261026556267.pdf",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
       "url": "https://www.sklg.co.jp/news/%e5%bd%93%e7%a4%be%e3%82%b5%e3%83%bc%e3%83%90%e3%83%bc%e3%81%b8%e3%81%ae%e4%b8%8d%e6%ad%a3%e3%82%a2%e3%82%af%e3%82%bb%e3%82%b9%e3%81%ab%e3%82%88%e3%82%8b%e3%81%8a%e7%9f%a5%e3%82%89%e3%81%9b%e3%81%a8/",
       "error": "Source body could not be read"
     },
@@ -375,18 +379,18 @@
   "fullyComprehensive": false,
   "summaryReviewedAt": "2026-10-25",
   "cloudRun": true,
-  "retentionStart": "2023-12-04",
+  "retentionStart": "2023-12-05",
   "newsDiscovery": {
-    "lastAttemptAt": "2026-12-04T09:43:52+00:00",
+    "lastAttemptAt": "2026-12-04T19:08:10+00:00",
     "feedCount": 9,
     "successfulFeeds": 9,
     "successfulArchivePages": 1,
-    "newsCandidates": 1941,
+    "newsCandidates": 1948,
     "newsArticlesChecked": 70,
     "deferredNewsArticles": 0,
-    "officialFetches": 64,
-    "confirmedOfficialAnnouncements": 474,
-    "pendingNewsArticles": 1187,
+    "officialFetches": 66,
+    "confirmedOfficialAnnouncements": 476,
+    "pendingNewsArticles": 1193,
     "skippedReviewedArticles": 25,
     "archiveCursors": {
       "Security NEXT 月別記事": [
@@ -429,30 +433,30 @@
       ]
     },
     "tdnet": {
-      "lastAttemptAt": "2026-12-04T09:45:39+00:00",
-      "listPagesChecked": 5,
+      "lastAttemptAt": "2026-12-04T19:10:11+00:00",
+      "listPagesChecked": 4,
       "documentsChecked": 20,
       "pendingListPages": 0,
-      "pendingDocuments": 56
+      "pendingDocuments": 57
     }
   },
   "automaticSummaries": {
     "ready": 87,
-    "partial": 198,
-    "pending": 163,
-    "fetchFailed": 65
+    "partial": 196,
+    "pending": 167,
+    "fetchFailed": 67
   },
   "aiSummary": {
     "status": "active",
     "model": "gemini-3.5-flash-lite",
     "requestsThisRun": 5,
     "requestsLast24Hours": 10,
-    "cachedSources": 140,
-    "acceptedSources": 2,
-    "noMatchingSources": 3,
-    "failedSources": 0,
-    "deferredSources": 144,
-    "lastError": null,
+    "cachedSources": 144,
+    "acceptedSources": 0,
+    "noMatchingSources": 1,
+    "failedSources": 4,
+    "deferredSources": 141,
+    "lastError": "ungrounded_output",
     "dailySafetyLimit": 100,
     "runSafetyLimit": 5
   },
@@ -476,10 +480,10 @@
     "reopened": 17,
     "fetch_failed": 114,
     "covered": 7,
-    "needs_review": 542,
+    "needs_review": 549,
     "duplicate": 2
   },
   "reviewBoard": "data/coverage-review.md",
-  "unresolvedNewsCandidates": 1225,
+  "unresolvedNewsCandidates": 1232,
   "deferredNewsCandidates": 0
 }
