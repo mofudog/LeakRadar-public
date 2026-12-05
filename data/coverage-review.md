@@ -1,6 +1,6 @@
 # 収集候補の確認状況
 
-確認日時: 2026-12-05T10:46:15+00:00
+確認日時: 2026-12-05T19:17:09+00:00
 
 記事単位の件数です。未掲載事故数・企業数ではありません。元の候補と理由は削除せず保存します。
 
@@ -8,8 +8,8 @@
 - 同一事案の別記事: 2件
 - 掲載対象外: 9件
 - 取得失敗: 113件
-- 公式発表の発見待ち: 552件
-- 内容確認が必要: 559件
+- 公式発表の発見待ち: 551件
+- 内容確認が必要: 563件
 - 未処理: 0件
 - 再確認が必要: 17件
 
@@ -1231,6 +1231,16 @@
 
 - 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://bestco.jp/news/74/>
 
+### 通販サイトに不正アクセス、会員情報改ざんや不正注文も - DHC
+
+取得失敗 / 報道・公表日: 2026-11-25
+
+<https://www.security-next.com/193316>
+
+自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
+
+- 取得結果: URLError: <urlopen error timed out> / <https://dhc-corporate.co.jp/>
+
 ### マネックス証券の口座開設システムに不正アクセス、本人確認書類画像データが漏えいした可能性
 
 公式発表の発見待ち / 報道・公表日: 2026-11-24
@@ -2159,9 +2169,9 @@
 
 自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
 
+- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://fugaku100kei.jp/fugaku/about>
 - 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.riken.jp/pr/news/2026/20260619_1/index.html>
 - 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.riken.jp/pr/news/2026/20261116_2/index.html>
-- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://fugaku100kei.jp/fugaku/about>
 
 ### モリサワや「mineo」など会員情報漏えい　マーケツール「KARTE」不正アクセス、外部サービス連携用シークレットキーなども
 
@@ -2182,23 +2192,23 @@
 
 自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
 
-- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.riken.jp/pr/news/2026/20261120_1/index.html>
+- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.r-ccs.riken.jp/outreach/topics/20261113-1/index.html>
+- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.riken.jp/pr/news/2025/20250822_1/index.html>
+- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.riken.jp/pr/news/2026/20261116_2/index.html>
 - 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.riken.jp/pr/news/2026/20261120_2/index.html>
-- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.r-ccs.riken.jp/fugaku/>
 - 取得結果: Remaining official links deferred by the per-run/per-article limit / <https://innovatopia.jp/cyber-security/cyber-security-news/120068/>
 
 ### 不正アクセス・情報漏えいの記録｜2026年11月
 
-取得失敗 / 報道・公表日: 2026-11-17
+内容確認が必要 / 報道・公表日: 2026-11-17
 
 <https://innovatopia.jp/cyber-security/cyber-security-news/119986/>
 
 自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
 
-- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://web.tvk.ne.jp/info/news/1505>
-- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.anabukitravel.jp/information/detail.php?id=71>
-- 取得結果: HTTPError: HTTP Error 403: Forbidden / <https://www.kintetsu-re.co.jp/r/pdf/261113.pdf>
-- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://dinii.jp/news/info/notion-ai-incident/>
+- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.city.eniwa.hokkaido.jp/soshikikarasagasu/kikakushinkoubu/kohoka/koho_kocho/mailservice/23821.html>
+- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.kankokuhiroba.jp/f/goqsystem20261117>
+- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://studist.jp/news/news_20261116>
 - 取得結果: Remaining official links deferred by the per-run/per-article limit / <https://innovatopia.jp/cyber-security/cyber-security-news/119986/>
 
 ### アクサ損害保険「MyAXA」に不正アクセス、約59万7千件の顧客情報が漏えいした可能性
@@ -2390,10 +2400,10 @@
 
 自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
 
-- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.ipa.go.jp/security/anshin/attention/2026/mgdayori20261026.html>
 - 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.ipa.go.jp/security/chocotto/>
 - 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://jp.daisonet.com/products/4549131894844>
 - 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.m2ri.jp/release/detail.html?id=741>
+- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.m2ri.jp/release/detail.html?id=746>
 - 取得結果: Remaining official links deferred by the per-run/per-article limit / <https://www.itmedia.co.jp/news/article/2611/14/2000003193/>
 
 ### おわびメール1通で、後は自己責任？　個人情報漏えい時代に欠けた「3つの仕組み」
@@ -5516,6 +5526,16 @@
 
 - 取得結果: HTTP Error 404: Not Found / <https://www.release.tdnet.info/inbs/140120261026556007.pdf>
 
+### 不正アクセスによるシステム障害発生のお詫びとお知らせ（第2報）
+
+内容確認が必要 / 報道・公表日: 2026-10-26
+
+<https://www.release.tdnet.info/inbs/140120261026556267.pdf>
+
+自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
+
+- 取得結果: HTTP Error 404: Not Found / <https://www.release.tdnet.info/inbs/140120261026556267.pdf>
+
 ### 当社連結子会社の一部システムへの不正アクセスに伴うeギフトの不正発行および特別損失計上見込みに関するお知らせ
 
 内容確認が必要 / 報道・公表日: 2026-10-26
@@ -5524,7 +5544,7 @@
 
 自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
 
-- 取得結果: PDF metadata needs review: publisher=True, date=True, title=False / <https://www.release.tdnet.info/inbs/140120261026556413.pdf>
+- 取得結果: HTTP Error 404: Not Found / <https://www.release.tdnet.info/inbs/140120261026556413.pdf>
 
 ### モスカード113万件の番号・PIN・残高が流出、委託先バリューデザインに不正アクセス
 
@@ -5776,6 +5796,16 @@
 
 - 取得結果: HTTP Error 404: Not Found / <https://www.release.tdnet.info/inbs/140120261023555340.pdf>
 
+### 不正アクセスに関する調査結果および今後の対応に関するお知らせ
+
+内容確認が必要 / 報道・公表日: 2026-10-23
+
+<https://www.release.tdnet.info/inbs/140120261023555158.pdf>
+
+自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
+
+- 取得結果: HTTP Error 404: Not Found / <https://www.release.tdnet.info/inbs/140120261023555158.pdf>
+
 ### 当社システムへの不正アクセスによる個人情報漏えいに関するお知らせ
 
 内容確認が必要 / 報道・公表日: 2026-10-23
@@ -5825,6 +5855,16 @@
 自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
 
 - 取得結果: HTTP Error 404: Not Found / <https://www.release.tdnet.info/inbs/140120261023555541.pdf>
+
+### 当社連結子会社における不正アクセスによる個人情報の外部流出に関するお知らせ （第２報）
+
+内容確認が必要 / 報道・公表日: 2026-10-23
+
+<https://www.release.tdnet.info/inbs/140120261023555364.pdf>
+
+自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
+
+- 取得結果: HTTP Error 404: Not Found / <https://www.release.tdnet.info/inbs/140120261023555364.pdf>
 
 ### 当社の提供サービスへの不正アクセスに関するお知らせ
 
@@ -12807,16 +12847,6 @@
 自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
 
 - 取得結果: No direct official announcement link found / <https://www.security-next.com/151498>
-
-### 医師の個人情報含むファイルをメールで誤送信 - 北海道
-
-公式発表の発見待ち / 報道・公表日: 2023-12-05
-
-<https://www.security-next.com/151659>
-
-自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
-
-- 取得結果: No direct official announcement link found / <https://www.security-next.com/151659>
 
 ## 判断を記録した候補
 
