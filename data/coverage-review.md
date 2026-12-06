@@ -1,15 +1,15 @@
 # 収集候補の確認状況
 
-確認日時: 2026-12-05T19:17:09+00:00
+確認日時: 2026-12-06T01:02:08+00:00
 
 記事単位の件数です。未掲載事故数・企業数ではありません。元の候補と理由は削除せず保存します。
 
 - 掲載済み: 7件
 - 同一事案の別記事: 2件
 - 掲載対象外: 9件
-- 取得失敗: 113件
+- 取得失敗: 112件
 - 公式発表の発見待ち: 551件
-- 内容確認が必要: 563件
+- 内容確認が必要: 565件
 - 未処理: 0件
 - 再確認が必要: 17件
 
@@ -402,9 +402,9 @@
 
 自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
 
+- 取得結果: ValueError: PDF metadata needs review: publisher=False, date=False, title=True / <https://www.toyama-med.jrc.or.jp/wp/wp-content/uploads/20261201kozinjoho.pdf>
 - 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://medicalnote.co.jp/posts/klyniEA8>
 - 取得結果: ValueError: PDF metadata needs review: publisher=False, date=False, title=False / <https://www.city.atsugi.kanagawa.jp/material/files/group/3/byouinhuseiakusesu.pdf>
-- 取得結果: ValueError: PDF metadata needs review: publisher=False, date=False, title=True / <https://www.toyama-med.jrc.or.jp/wp/wp-content/uploads/20261201kozinjoho.pdf>
 
 ### 「109シネマズ」不正アクセスのおそれ、チケットオンライン販売停止　劇場での当日販売のみに
 
@@ -1057,8 +1057,8 @@
 
 自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
 
-- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.metro.tokyo.lg.jp/information/press/2026/11/2026112507>
 - 取得結果: HTTPError: HTTP Error 403: Forbidden / <https://www.ringbell.co.jp/?srsltid=AYCX9vLE8GqnNZn8B2SMGlWciYiBLL9fglloKBY5GW_cimMyvUMfGSDs>
+- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.metro.tokyo.lg.jp/information/press/2026/11/2026112507>
 
 ### 九州電力送配電に不正アクセス、使用電力量や発電電力量が漏えいした可能性
 
@@ -3309,8 +3309,8 @@
 
 自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
 
-- 取得結果: HTTPError: HTTP Error 429: Too Many Requests / <https://www.ryohin-keikaku.jp/news/articles/2026_1109_01>
 - 取得結果: HTTPError: HTTP Error 429: Too Many Requests / <https://www.ryohin-keikaku.jp/news/articles/2026_1106_01>
+- 取得結果: HTTPError: HTTP Error 429: Too Many Requests / <https://www.ryohin-keikaku.jp/news/articles/2026_1109_01>
 
 ### \[ITmedia ビジネスオンライン\] ニトリ、最大3762万件の情報流出か　「ニトリネット」注文データなど不正アクセスの可能性
 
@@ -8883,16 +8883,6 @@
 
 - 取得結果: ValueError: Cross-domain redirect requires review / <https://www.adeccogroup.jp/>
 
-### 米国拠点でメルアカに不正アクセス - アダルトグッズメーカー
-
-取得失敗 / 報道・公表日: 2026-02-18
-
-<https://www.security-next.com/181173>
-
-自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
-
-- 取得結果: HTTPError: HTTP Error 503: Service Unavailable / <https://tenga-group.com/>
-
 ### 理工学部でSSD紛失、内部に調査で取得した個人情報 - 慶大
 
 公式発表の発見待ち / 報道・公表日: 2026-02-18
@@ -8902,6 +8892,16 @@
 自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
 
 - 取得結果: No direct official announcement link found / <https://www.security-next.com/180982>
+
+### 非常勤講師が個人情報含む私物PCを置き忘れて紛失 - 札幌医科大
+
+内容確認が必要 / 報道・公表日: 2026-02-17
+
+<https://www.security-next.com/180926>
+
+自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
+
+- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://web.sapmed.ac.jp/jp/news/topics/e0ni6t0000000wvk.html>
 
 ### 一部サーバでランサム感染、情報流出など調査 - ワシントンホテル
 
@@ -8922,6 +8922,16 @@
 自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
 
 - 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.nms.ac.jp/kosugi-h.html>
+
+### クラウドに不正アクセス、個人情報流出の可能性 - マイナビ
+
+内容確認が必要 / 報道・公表日: 2026-02-13
+
+<https://www.security-next.com/180975>
+
+自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
+
+- 取得結果: ValueError: Announcement date does not match the news time window / <https://www.mynavi.jp/topics/post_55321.html>
 
 ### リフト券システムがランサム被害、個人情報流出の可能性 - ガーラ湯沢
 
