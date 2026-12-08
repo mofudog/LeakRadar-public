@@ -1,6 +1,6 @@
 # 収集候補の確認状況
 
-確認日時: 2026-12-08T10:57:52+00:00
+確認日時: 2026-12-08T22:26:25+00:00
 
 記事単位の件数です。未掲載事故数・企業数ではありません。元の候補と理由は削除せず保存します。
 
@@ -8,8 +8,8 @@
 - 同一事案の別記事: 2件
 - 掲載対象外: 9件
 - 取得失敗: 118件
-- 公式発表の発見待ち: 562件
-- 内容確認が必要: 575件
+- 公式発表の発見待ち: 561件
+- 内容確認が必要: 578件
 - 未処理: 0件
 - 再確認が必要: 17件
 
@@ -75,7 +75,7 @@
 
 - 取得結果: No direct official announcement link found / <https://internet.watch.impress.co.jp/docs/news/ranking/2162422.html>
 
-### \[ITmedia エンタープライズ\] 漏えい報告の“あの定型句”は、ほぼ何も伝えていない　被害者が安心してはいけない理由
+### 漏えい報告の“あの定型句”は、ほぼ何も伝えていない　被害者が安心してはいけない理由
 
 内容確認が必要 / 報道・公表日: 2026-12-08
 
@@ -126,6 +126,52 @@
 自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
 
 - 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.palcloset.jp/display/article/detail/?acd=261208all_001>
+
+### 複数の臨床研究関連システムで侵害、個人情報流出の可能性 - 厚労省
+
+内容確認が必要 / 報道・公表日: 2026-12-08
+
+<https://www.security-next.com/193894>
+
+自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
+
+- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.mhlw.go.jp/>
+
+### 個人情報含むHDDが所在不明、緊急点検で判明 - 都水道局
+
+内容確認が必要 / 報道・公表日: 2026-12-08
+
+<https://www.security-next.com/193899>
+
+自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
+
+- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.metro.tokyo.lg.jp/information/press/2026/12/2026120803>
+- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.metro.tokyo.lg.jp/information/press/2026/12/2026120802>
+
+### PASMOカードからAndroid端末への移行機能が一時停止　「SEIBU PRINCE CLUB」の個人情報漏えいで
+
+内容確認が必要 / 報道・公表日: 2026-12-08
+
+<https://www.itmedia.co.jp/mobile/articles/2612/08/news091.html>
+
+自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
+
+- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.pasmo.co.jp/src/info/pressrelease/2007/0313000204.html>
+- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.pasmo.co.jp/src/info/news/2026/1208000260.html>
+
+### 厚労省の臨床研究システムに不正アクセス　PDF約5700個が漏えいのおそれ
+
+内容確認が必要 / 報道・公表日: 2026-12-08
+
+<https://innovatopia.jp/cyber-security/cyber-security-news/122682/>
+
+自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
+
+- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.mhlw.go.jp/stf/newpage_77887.html>
+- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000163417.html>
+- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.mhlw.go.jp/stf/newpage_77515.html>
+- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.mhlw.go.jp/stf/newpage_77767.html>
+- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.mhlw.go.jp/stf/kinkyu/20261030.html>
 
 ### ファイアウォールに第三者が作成したとみられる不審な設定 ～ MJS M&Aパートナーズに不正アクセス
 
@@ -2155,8 +2201,8 @@
 
 自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
 
-- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.rizapgroup.com/news/detail?topics_id=1573>
 - 取得結果: ValueError: PDF metadata needs review: publisher=False, date=True, title=True / <https://www.shimamura.gr.jp/assets-c/uploads/release20261117_Informationleak.pdf>
+- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.rizapgroup.com/news/detail?topics_id=1573>
 
 ### 口座情報漏えいの楽天証券、「ワンタイムキー発行に時間がかかっている」　出金やログインパス変更に必要
 
@@ -3562,8 +3608,8 @@
 
 自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
 
-- 取得結果: HTTPError: HTTP Error 429: Too Many Requests / <https://www.ryohin-keikaku.jp/news/articles/2026_1106_01>
 - 取得結果: HTTPError: HTTP Error 429: Too Many Requests / <https://www.ryohin-keikaku.jp/news/articles/2026_1109_01>
+- 取得結果: HTTPError: HTTP Error 429: Too Many Requests / <https://www.ryohin-keikaku.jp/news/articles/2026_1106_01>
 
 ### \[ITmedia ビジネスオンライン\] ニトリ、最大3762万件の情報流出か　「ニトリネット」注文データなど不正アクセスの可能性
 
@@ -9448,16 +9494,6 @@
 
 - 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.pref.osaka.lg.jp/>
 
-### 委託先でメール誤送信、講座受講者のメアド流出 - 神奈川県
-
-内容確認が必要 / 報道・公表日: 2025-12-23
-
-<https://www.security-next.com/178661>
-
-自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
-
-- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.pref.kanagawa.jp/docs/v6g/potalrenraku.html>
-
 ### 「n8n」に深刻なRCE脆弱性 - 乗っ取りや情報漏洩など広く影響
 
 内容確認が必要 / 報道・公表日: 2025-12-23
@@ -13119,16 +13155,6 @@
 自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
 
 - 取得結果: No direct official announcement link found / <https://www.security-next.com/151655>
-
-### ワイン通販サイトに不正アクセス - 個人情報流出の可能性
-
-公式発表の発見待ち / 報道・公表日: 2023-12-08
-
-<https://www.security-next.com/151774>
-
-自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
-
-- 取得結果: No direct official announcement link found / <https://www.security-next.com/151774>
 
 ## 判断を記録した候補
 
