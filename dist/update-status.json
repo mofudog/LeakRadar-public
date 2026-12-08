@@ -1,13 +1,13 @@
 {
   "status": "partial",
-  "lastAttemptAt": "2026-12-07T23:50:41+00:00",
+  "lastAttemptAt": "2026-12-08T10:57:52+00:00",
   "lastSuccessAt": null,
-  "lastPartialSuccessAt": "2026-12-07T23:50:41+00:00",
-  "successfulFetches": 525,
-  "failedFetches": 103,
-  "changedReviewedSources": 120,
-  "automaticAnnouncements": 417,
-  "watchedDocumentCount": 574,
+  "lastPartialSuccessAt": "2026-12-08T10:57:52+00:00",
+  "successfulFetches": 527,
+  "failedFetches": 109,
+  "changedReviewedSources": 117,
+  "automaticAnnouncements": 425,
+  "watchedDocumentCount": 582,
   "watchedIndexCount": 52,
   "schedule": "毎時（GitHub Actionsの遅延・停止があり得ます）",
   "errors": [
@@ -57,6 +57,22 @@
     },
     {
       "url": "https://support-qa.eplus.jp/hc/ja/articles/62711500727961-%E5%BC%8A%E7%A4%BE%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E3%81%AB%E5%AF%BE%E3%81%99%E3%82%8B%E4%B8%8D%E6%AD%A3%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9%E3%81%AE%E7%99%BA-%E3%81%8A%E3%82%88%E3%81%B3%E5%80%8B-%E6%83%85%E5%A0%B1-%E6%BC%8F%E3%81%88%E3%81%84%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E3%81%8A%E8%A9%AB%E3%81%B3%E3%81%A8%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://share.timescar.jp/news/2026/0925/1814.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://share.timescar.jp/news/2026/0928/1815.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://share.timescar.jp/news/2026/0929/1816.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://share.timescar.jp/news/2026/1016/1826.html",
       "error": "HTTP Error 403: Forbidden"
     },
     {
@@ -264,6 +280,10 @@
       "error": "HTTP Error 404: Not Found"
     },
     {
+      "url": "https://share.timescar.jp/news/2026/1023/1825.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
       "url": "https://www.release.tdnet.info/inbs/140120261023555542.pdf",
       "error": "HTTP Error 404: Not Found"
     },
@@ -334,6 +354,10 @@
     {
       "url": "https://www.release.tdnet.info/inbs/140120261029559851.pdf",
       "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://e-tenki.co.jp/news/reserve-system-incident/",
+      "error": "<urlopen error _ssl.c:1063: The handshake operation timed out>"
     },
     {
       "url": "https://www.kyushu-fg-sec.co.jp/article/data/info/files/a9f275749841d4f9ea6c35fa1b62a90f0b990bb0.pdf",
@@ -429,16 +453,16 @@
   "cloudRun": true,
   "retentionStart": "2023-12-08",
   "newsDiscovery": {
-    "lastAttemptAt": "2026-12-07T23:50:41+00:00",
+    "lastAttemptAt": "2026-12-08T10:57:52+00:00",
     "feedCount": 9,
     "successfulFeeds": 9,
-    "successfulArchivePages": 2,
-    "newsCandidates": 1970,
+    "successfulArchivePages": 1,
+    "newsCandidates": 1975,
     "newsArticlesChecked": 70,
     "deferredNewsArticles": 0,
-    "officialFetches": 76,
-    "confirmedOfficialAnnouncements": 488,
-    "pendingNewsArticles": 1211,
+    "officialFetches": 61,
+    "confirmedOfficialAnnouncements": 496,
+    "pendingNewsArticles": 1215,
     "skippedReviewedArticles": 25,
     "archiveCursors": {
       "Security NEXT 月別記事": [
@@ -481,35 +505,35 @@
       ]
     },
     "tdnet": {
-      "lastAttemptAt": "2026-12-07T23:53:39+00:00",
-      "listPagesChecked": 3,
+      "lastAttemptAt": "2026-12-08T11:00:27+00:00",
+      "listPagesChecked": 4,
       "documentsChecked": 20,
       "pendingListPages": 0,
-      "pendingDocuments": 73
+      "pendingDocuments": 75
     }
   },
   "automaticSummaries": {
-    "ready": 88,
-    "partial": 193,
-    "pending": 182,
-    "fetchFailed": 79
+    "ready": 84,
+    "partial": 197,
+    "pending": 190,
+    "fetchFailed": 85
   },
   "aiSummary": {
     "status": "active",
     "model": "gemini-3.5-flash-lite",
     "requestsThisRun": 5,
-    "requestsLast24Hours": 15,
-    "cachedSources": 142,
+    "requestsLast24Hours": 10,
+    "cachedSources": 141,
     "acceptedSources": 0,
     "noMatchingSources": 1,
     "failedSources": 4,
-    "deferredSources": 134,
-    "lastError": "irrelevant_count",
+    "deferredSources": 144,
+    "lastError": "ungrounded_output",
     "dailySafetyLimit": 100,
     "runSafetyLimit": 5
   },
   "sourceRecovery": {
-    "fetches": 6,
+    "fetches": 4,
     "linkedDocuments": 14,
     "matchedAlternatives": 0,
     "pending": 4,
@@ -524,14 +548,14 @@
   "coverageReport": "data/coverage-report.json",
   "candidateTriageCounts": {
     "out_of_scope": 9,
-    "needs_source_lookup": 559,
+    "needs_source_lookup": 562,
     "reopened": 17,
     "fetch_failed": 118,
     "covered": 7,
-    "needs_review": 572,
+    "needs_review": 575,
     "duplicate": 2
   },
   "reviewBoard": "data/coverage-review.md",
-  "unresolvedNewsCandidates": 1266,
+  "unresolvedNewsCandidates": 1272,
   "deferredNewsCandidates": 0
 }
