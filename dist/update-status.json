@@ -1,13 +1,13 @@
 {
   "status": "partial",
-  "lastAttemptAt": "2026-12-08T22:26:25+00:00",
+  "lastAttemptAt": "2026-12-09T07:42:15+00:00",
   "lastSuccessAt": null,
-  "lastPartialSuccessAt": "2026-12-08T22:26:25+00:00",
-  "successfulFetches": 527,
-  "failedFetches": 110,
+  "lastPartialSuccessAt": "2026-12-09T07:42:15+00:00",
+  "successfulFetches": 526,
+  "failedFetches": 113,
   "changedReviewedSources": 118,
-  "automaticAnnouncements": 426,
-  "watchedDocumentCount": 583,
+  "automaticAnnouncements": 428,
+  "watchedDocumentCount": 585,
   "watchedIndexCount": 52,
   "schedule": "毎時（GitHub Actionsの遅延・停止があり得ます）",
   "errors": [
@@ -22,6 +22,10 @@
     {
       "url": "https://support.rakuten-drive.com/hc/ja/articles/62934949147929",
       "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://www.yamaha.com/ja/news_release/files/news/26100901/pdf/2610090101.pdf",
+      "error": "Only public HTTPS sources are allowed"
     },
     {
       "url": "https://www2.sagawa-exp.co.jp/information/detail/430/",
@@ -154,6 +158,10 @@
     {
       "url": "https://www.release.tdnet.info/inbs/140120261006546782.pdf",
       "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://www.yamaha.com/ja/news_release/2026/26100901/",
+      "error": "Only public HTTPS sources are allowed"
     },
     {
       "url": "https://www.release.tdnet.info/inbs/140120260928541262.pdf",
@@ -424,6 +432,10 @@
       "error": "Source body could not be read"
     },
     {
+      "url": "https://www.yamaha.com/ja/news_release/",
+      "error": "Only public HTTPS sources are allowed"
+    },
+    {
       "url": "https://www2.sagawa-exp.co.jp/information/",
       "error": "HTTP Error 403: Forbidden"
     },
@@ -457,16 +469,16 @@
   "cloudRun": true,
   "retentionStart": "2023-12-09",
   "newsDiscovery": {
-    "lastAttemptAt": "2026-12-08T22:26:25+00:00",
+    "lastAttemptAt": "2026-12-09T07:42:15+00:00",
     "feedCount": 9,
     "successfulFeeds": 9,
     "successfulArchivePages": 1,
-    "newsCandidates": 1979,
+    "newsCandidates": 1988,
     "newsArticlesChecked": 70,
     "deferredNewsArticles": 0,
-    "officialFetches": 47,
-    "confirmedOfficialAnnouncements": 497,
-    "pendingNewsArticles": 1217,
+    "officialFetches": 61,
+    "confirmedOfficialAnnouncements": 499,
+    "pendingNewsArticles": 1224,
     "skippedReviewedArticles": 25,
     "archiveCursors": {
       "Security NEXT 月別記事": [
@@ -509,29 +521,29 @@
       ]
     },
     "tdnet": {
-      "lastAttemptAt": "2026-12-08T22:28:29+00:00",
-      "listPagesChecked": 3,
+      "lastAttemptAt": "2026-12-09T07:44:35+00:00",
+      "listPagesChecked": 4,
       "documentsChecked": 20,
       "pendingListPages": 0,
-      "pendingDocuments": 75
+      "pendingDocuments": 76
     }
   },
   "automaticSummaries": {
-    "ready": 85,
-    "partial": 196,
+    "ready": 86,
+    "partial": 198,
     "pending": 191,
-    "fetchFailed": 86
+    "fetchFailed": 87
   },
   "aiSummary": {
     "status": "active",
     "model": "gemini-3.5-flash-lite",
     "requestsThisRun": 5,
     "requestsLast24Hours": 15,
-    "cachedSources": 143,
+    "cachedSources": 141,
     "acceptedSources": 0,
     "noMatchingSources": 0,
     "failedSources": 5,
-    "deferredSources": 138,
+    "deferredSources": 140,
     "lastError": "ungrounded_output",
     "dailySafetyLimit": 100,
     "runSafetyLimit": 5
@@ -552,14 +564,14 @@
   "coverageReport": "data/coverage-report.json",
   "candidateTriageCounts": {
     "out_of_scope": 9,
-    "needs_source_lookup": 561,
+    "needs_source_lookup": 563,
     "reopened": 17,
-    "fetch_failed": 118,
+    "fetch_failed": 120,
     "covered": 7,
-    "needs_review": 578,
+    "needs_review": 582,
     "duplicate": 2
   },
   "reviewBoard": "data/coverage-review.md",
-  "unresolvedNewsCandidates": 1274,
+  "unresolvedNewsCandidates": 1282,
   "deferredNewsCandidates": 0
 }

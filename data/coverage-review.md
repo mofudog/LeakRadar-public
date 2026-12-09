@@ -1,19 +1,111 @@
 # 収集候補の確認状況
 
-確認日時: 2026-12-08T22:26:25+00:00
+確認日時: 2026-12-09T07:42:15+00:00
 
 記事単位の件数です。未掲載事故数・企業数ではありません。元の候補と理由は削除せず保存します。
 
 - 掲載済み: 7件
 - 同一事案の別記事: 2件
 - 掲載対象外: 9件
-- 取得失敗: 118件
-- 公式発表の発見待ち: 561件
-- 内容確認が必要: 578件
+- 取得失敗: 120件
+- 公式発表の発見待ち: 563件
+- 内容確認が必要: 582件
 - 未処理: 0件
 - 再確認が必要: 17件
 
 ## 確認待ち
+
+### 松井証券、楽天証券からの月間国内株移管額が6倍近くに　8割弱が漏えい発表以降に集中
+
+公式発表の発見待ち / 報道・公表日: 2026-12-09
+
+<https://www.itmedia.co.jp/news/article/2612/07/2000003763/>
+
+自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
+
+- 取得結果: No direct official announcement link found / <https://www.itmedia.co.jp/news/article/2612/07/2000003763/>
+
+### SBI証券、他社からの乗り換え急増　国内株の月間移管額が6.5倍に　楽天証券の漏えい影響か
+
+公式発表の発見待ち / 報道・公表日: 2026-12-09
+
+<https://www.itmedia.co.jp/news/article/2612/08/2000003832/>
+
+自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
+
+- 取得結果: No direct official announcement link found / <https://www.itmedia.co.jp/news/article/2612/08/2000003832/>
+
+### 沖縄総合事務局が利用する Microsoft365 に不正アクセス、6万8,091件のメールに含まれていた個人情報が漏えいした可能性
+
+公式発表の発見待ち / 報道・公表日: 2026-12-09
+
+<https://scan.netsecurity.ne.jp/article/2026/12/09/56998.html>
+
+自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
+
+- 取得結果: No direct official announcement link found / <https://scan.netsecurity.ne.jp/article/2026/12/09/56998.html>
+
+### メディカルノートに不正アクセス、すべてのサービスを一時停止
+
+公式発表の発見待ち / 報道・公表日: 2026-12-09
+
+<https://scan.netsecurity.ne.jp/article/2026/12/09/56997.html>
+
+自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
+
+- 取得結果: No direct official announcement link found / <https://scan.netsecurity.ne.jp/article/2026/12/09/56997.html>
+
+### \[ITmedia エンタープライズ\] 日経225企業の96％で認証情報の漏えいを確認　侵入後に被害を広げる「共通点」とは
+
+内容確認が必要 / 報道・公表日: 2026-12-09
+
+<https://www.itmedia.co.jp/enterprise/articles/2612/06/news004.html>
+
+自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
+
+- 取得結果: ValueError: Source exceeds discovery size limit / <https://www.verizon.com/business/resources/T343/reports/2026-dbir-data-breach-investigations-report.pdf>
+- 取得結果: ValueError: PDF metadata needs review: publisher=False, date=False, title=True / <https://www.cyber.go.jp/pdf/press/taiou.pdf>
+- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.josys.com/jp/resources/identity-security-whitepaper-2026>
+
+### 不正アクセスで休館の「109シネマズ」11日に全館再開　チケットは窓口と券売機で販売、オンラインは再開未定
+
+取得失敗 / 報道・公表日: 2026-12-09
+
+<https://www.itmedia.co.jp/news/article/2612/09/2000003871/>
+
+自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
+
+- 取得結果: HTTPError: HTTP Error 503: Service Unavailable / <https://109cinemas.net/>
+
+### 国民民主党に数万回のサイバー攻撃、最大924人の個人情報が漏えいか　新システムへの移行直後に被害
+
+内容確認が必要 / 報道・公表日: 2026-12-09
+
+<https://www.itmedia.co.jp/news/article/2612/09/2000003869/>
+
+自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
+
+- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://new-kokumin.jp/news/business/20261209_1>
+
+### 「ハンコヤドットコム」約18年分の顧客情報最大291万件漏えいか　退会者やゲスト購入者も
+
+内容確認が必要 / 報道・公表日: 2026-12-09
+
+<https://www.itmedia.co.jp/news/article/2612/09/2000003853/>
+
+自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
+
+- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.hankoya.org/contents/press/20261207.html>
+
+### モンベルの顧客情報のべ439万件漏えい　「iCloudストレージ容量不足を装う不審なメールが届いた」申告も
+
+取得失敗 / 報道・公表日: 2026-12-09
+
+<https://www.itmedia.co.jp/news/article/2612/09/2000003852/>
+
+自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
+
+- 取得結果: HTTPError: HTTP Error 503: Service Unavailable / <https://www.montbell.jp/>
 
 ### 「フコク生命お客さまマイページ」に不正アクセス、約52万人の顧客情報が漏えいした可能性
 
@@ -106,16 +198,6 @@
 自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
 
 - 取得結果: No direct official announcement link found / <https://www.itmedia.co.jp/news/article/2612/08/2000003822/>
-
-### SBI証券、他社からの乗り換え急増　国内株の月間移管額が6.5倍に　楽天証券の漏えい影響か
-
-公式発表の発見待ち / 報道・公表日: 2026-12-08
-
-<https://www.itmedia.co.jp/news/article/2612/08/2000003832/>
-
-自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
-
-- 取得結果: No direct official announcement link found / <https://www.itmedia.co.jp/news/article/2612/08/2000003832/>
 
 ### 「3COINS」などの公式通販「PAL CLOSET」に不正アクセス、退会者含む会員情報約960万件漏えい
 
@@ -252,16 +334,6 @@
 自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
 
 - 取得結果: No direct official announcement link found / <https://internet.watch.impress.co.jp/docs/news/2162426.html>
-
-### 松井証券、楽天証券からの月間国内株移管額が6倍近くに　8割弱が漏えい発表以降に集中
-
-公式発表の発見待ち / 報道・公表日: 2026-12-07
-
-<https://www.itmedia.co.jp/news/article/2612/07/2000003763/>
-
-自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
-
-- 取得結果: No direct official announcement link found / <https://www.itmedia.co.jp/news/article/2612/07/2000003763/>
 
 ### 家事代行のベアーズ、基幹システムに不正アクセス　18万人超の個人情報漏えい　口座や鍵管理情報も
 
@@ -621,8 +693,8 @@
 
 自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
 
-- 取得結果: ValueError: PDF metadata needs review: publisher=True, date=True, title=True / <https://www.kyotobank.co.jp/news/2026/1202_01.pdf>
 - 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.nttdata.com/global/ja/news/release/2026/120200/>
+- 取得結果: ValueError: PDF metadata needs review: publisher=True, date=True, title=True / <https://www.kyotobank.co.jp/news/2026/1202_01.pdf>
 
 ### 連結子会社が運営するチャネルマネージャーへの不正アクセスの発生及び個人情報漏えいに関するお詫びとお知らせ
 
@@ -1051,9 +1123,9 @@
 
 自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
 
-- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.ppc.go.jp/personalinfo/legal/leakAction/>
 - 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://laws.e-gov.go.jp/law/415AC0000000057>
 - 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://yudetaro.jp/%e3%83%90%e3%83%bc%e3%82%b9%e3%83%87%e3%83%bc%e3%82%af%e3%83%a9%e3%83%96%e7%b5%82%e4%ba%86%e3%81%ae%e3%81%8a%e7%9f%a5%e3%82%89%e3%81%9b/>
+- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.ppc.go.jp/personalinfo/legal/leakAction/>
 
 ### NHK文化センターに不正アクセス、約121万人分の個人情報が漏えいか　口座・カード情報は含まれず
 
@@ -1077,9 +1149,11 @@
 
 自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
 
+- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.risktaisaku.com/articles/-/117598>
+- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.fsa.go.jp/ordinary/chuui/chuui_phishing.html>
+- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.npa.go.jp/bureau/cyber/countermeasures/phishing.html>
+- 取得結果: HTTPError: HTTP Error 403: Forbidden / <https://minkabu.jp/announcement/1104>
 - 取得結果: HTTPError: HTTP Error 403: Forbidden / <https://minkabu.jp/announcement>
-- 取得結果: ValueError: PDF metadata needs review: publisher=False, date=True, title=True / <https://tdnet-pdf.kabutan.jp/20261127/140120261127587952.pdf>
-- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.ppc.go.jp/personalinfo/legal/leakAction/>
 - 取得結果: Remaining official links deferred by the per-run/per-article limit / <https://innovatopia.jp/cyber-security/cyber-security-news/121788/>
 
 ### 今日もどこかで情報漏えい 第54回「2026年10月の情報漏えい」教育委員会職員の不正アクセスが発覚した理由
@@ -2252,8 +2326,8 @@
 
 自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
 
-- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.jpcert.or.jp/at/2026/at260030.html>
 - 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://corp.newspicks.com/info/20261118>
+- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.jpcert.or.jp/at/2026/at260030.html>
 
 ### 【解説】KARTEに不正アクセス、JINS最大約1,829万件・Francfranc最大約598万件に漏えいの可能性
 
@@ -5462,6 +5536,16 @@
 自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
 
 - 取得結果: HTTP Error 404: Not Found / <https://www.release.tdnet.info/inbs/140120261028558254.pdf>
+
+### （開示事項の経過） 不正アクセスによるお客様情報の流出に関するお詫びとお知らせ（第3報）
+
+内容確認が必要 / 報道・公表日: 2026-10-28
+
+<https://www.release.tdnet.info/inbs/140120261027557101.pdf>
+
+自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
+
+- 取得結果: HTTP Error 404: Not Found / <https://www.release.tdnet.info/inbs/140120261027557101.pdf>
 
 ### 当社サーバーへの不正アクセスに関するお知らせ
 
