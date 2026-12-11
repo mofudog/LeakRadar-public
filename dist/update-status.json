@@ -1,13 +1,13 @@
 {
   "status": "partial",
-  "lastAttemptAt": "2026-12-10T14:31:10+00:00",
+  "lastAttemptAt": "2026-12-11T07:38:33+00:00",
   "lastSuccessAt": null,
-  "lastPartialSuccessAt": "2026-12-10T14:31:10+00:00",
-  "successfulFetches": 536,
-  "failedFetches": 111,
-  "changedReviewedSources": 119,
-  "automaticAnnouncements": 436,
-  "watchedDocumentCount": 593,
+  "lastPartialSuccessAt": "2026-12-11T07:38:33+00:00",
+  "successfulFetches": 539,
+  "failedFetches": 112,
+  "changedReviewedSources": 121,
+  "automaticAnnouncements": 440,
+  "watchedDocumentCount": 597,
   "watchedIndexCount": 52,
   "schedule": "毎時（GitHub Actionsの遅延・停止があり得ます）",
   "errors": [
@@ -81,7 +81,7 @@
     },
     {
       "url": "https://corp.benefit-one.co.jp/company/news/news/2026/20260930/20260930.pdf",
-      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1081)>"
+      "error": "HTTP Error 403: Forbidden"
     },
     {
       "url": "https://www.release.tdnet.info/inbs/140120261013549728.pdf",
@@ -220,10 +220,6 @@
       "error": "HTTP Error 404: Not Found"
     },
     {
-      "url": "https://www.spoonsports.jp/blog/?p=8274",
-      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1081)>"
-    },
-    {
       "url": "https://www.release.tdnet.info/inbs/140120261021554017.pdf",
       "error": "HTTP Error 404: Not Found"
     },
@@ -349,7 +345,7 @@
     },
     {
       "url": "https://corp.benefit-one.co.jp/company/news/news/2026/20261028/20261028.pdf",
-      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1081)>"
+      "error": "HTTP Error 403: Forbidden"
     },
     {
       "url": "https://www.release.tdnet.info/inbs/140120261029558411.pdf",
@@ -398,6 +394,14 @@
     {
       "url": "https://www.jetro.go.jp/news/releases/2026/a6deaac68f2dbe3b.html",
       "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://www.club-t.com/ct/news/2026/1117_1/",
+      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1081)>"
+    },
+    {
+      "url": "https://vitabrid.co.jp/contents/customer202611/",
+      "error": "HTTP Error 404: Not Found"
     },
     {
       "url": "https://corp.eplus.jp/press-release/1824/",
@@ -459,18 +463,18 @@
   "fullyComprehensive": false,
   "summaryReviewedAt": "2026-10-25",
   "cloudRun": true,
-  "retentionStart": "2023-12-10",
+  "retentionStart": "2023-12-11",
   "newsDiscovery": {
-    "lastAttemptAt": "2026-12-10T14:31:10+00:00",
+    "lastAttemptAt": "2026-12-11T07:38:33+00:00",
     "feedCount": 9,
     "successfulFeeds": 9,
     "successfulArchivePages": 1,
-    "newsCandidates": 2002,
+    "newsCandidates": 2016,
     "newsArticlesChecked": 70,
     "deferredNewsArticles": 0,
-    "officialFetches": 71,
-    "confirmedOfficialAnnouncements": 507,
-    "pendingNewsArticles": 1234,
+    "officialFetches": 59,
+    "confirmedOfficialAnnouncements": 511,
+    "pendingNewsArticles": 1246,
     "skippedReviewedArticles": 25,
     "archiveCursors": {
       "Security NEXT 月別記事": [
@@ -513,35 +517,35 @@
       ]
     },
     "tdnet": {
-      "lastAttemptAt": "2026-12-10T14:33:59+00:00",
-      "listPagesChecked": 5,
+      "lastAttemptAt": "2026-12-11T07:41:13+00:00",
+      "listPagesChecked": 6,
       "documentsChecked": 20,
       "pendingListPages": 0,
-      "pendingDocuments": 79
+      "pendingDocuments": 81
     }
   },
   "automaticSummaries": {
-    "ready": 89,
-    "partial": 202,
-    "pending": 192,
-    "fetchFailed": 87
+    "ready": 90,
+    "partial": 203,
+    "pending": 194,
+    "fetchFailed": 88
   },
   "aiSummary": {
     "status": "active",
     "model": "gemini-3.5-flash-lite",
     "requestsThisRun": 5,
     "requestsLast24Hours": 10,
-    "cachedSources": 141,
-    "acceptedSources": 0,
-    "noMatchingSources": 1,
-    "failedSources": 4,
-    "deferredSources": 150,
+    "cachedSources": 143,
+    "acceptedSources": 2,
+    "noMatchingSources": 0,
+    "failedSources": 3,
+    "deferredSources": 151,
     "lastError": "ungrounded_output",
     "dailySafetyLimit": 100,
     "runSafetyLimit": 5
   },
   "sourceRecovery": {
-    "fetches": 6,
+    "fetches": 4,
     "linkedDocuments": 14,
     "matchedAlternatives": 0,
     "pending": 4,
@@ -556,14 +560,14 @@
   "coverageReport": "data/coverage-report.json",
   "candidateTriageCounts": {
     "out_of_scope": 9,
-    "needs_source_lookup": 571,
+    "needs_source_lookup": 577,
     "reopened": 17,
-    "fetch_failed": 119,
+    "fetch_failed": 121,
     "covered": 7,
-    "needs_review": 588,
+    "needs_review": 594,
     "duplicate": 2
   },
   "reviewBoard": "data/coverage-review.md",
-  "unresolvedNewsCandidates": 1295,
+  "unresolvedNewsCandidates": 1309,
   "deferredNewsCandidates": 0
 }

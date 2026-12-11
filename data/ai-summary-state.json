@@ -2879,10 +2879,10 @@
       "version": "gemini-excerpts-v1",
       "model": "gemini-3.5-flash-lite",
       "source": "https://corp.voicy.jp/2026/10/19/11746/",
-      "attemptedAt": "2026-11-22T21:48:32+00:00",
+      "attemptedAt": "2026-12-11T07:38:33+00:00",
       "state": "failed",
       "error": "irrelevant_output",
-      "retryAfter": 1795470512.0
+      "retryAfter": 1797061113.0
     },
     "876b718035af7d85994529343255e5fe793fa05580253596a21379dd24f133d9": {
       "hash": "2507bf1640f2e249c45c67081bef50de8cf47449bcf91453c4a7c7f08d7a00f9",
@@ -3159,10 +3159,10 @@
       "version": "gemini-excerpts-v1",
       "model": "gemini-3.5-flash-lite",
       "source": "https://www.mizkan.co.jp/file.jsp?id=2021_Renewal/files/pdf/emg/news/oshirase15.pdf",
-      "attemptedAt": "2026-11-22T21:48:32+00:00",
+      "attemptedAt": "2026-12-11T07:38:33+00:00",
       "state": "failed",
       "error": "ungrounded_output",
-      "retryAfter": 1795470512.0
+      "retryAfter": 1797061113.0
     },
     "b6c26ffc82b46df21b21ec2e9338e49b6ee2bb41c8872a275bf9f6c25c224bcb": {
       "hash": "ffbc7434d53e2bedd2304e2651f311f8222e7488b2ce4bebd2e47a3e73166371",
@@ -4339,18 +4339,64 @@
       "state": "failed",
       "error": "ungrounded_output",
       "retryAfter": 1796999470.0
+    },
+    "1be8a5b3a86b4aad3ff98e795f8aeedb2b8b332777ddfab9bbfc19c38d9f1d4c": {
+      "hash": "34402176fdbfaf528f5cc8e82a65fdb3a7ee4baf03e3a1e5af86a14b290cda0d",
+      "version": "gemini-excerpts-v1",
+      "model": "gemini-3.5-flash-lite",
+      "source": "https://www.release.tdnet.info/inbs/140120261210594681.pdf",
+      "attemptedAt": "2026-12-11T07:38:33+00:00",
+      "state": "success",
+      "passages": [
+        {
+          "kind": "audience",
+          "quote": "(1)対象となるお客様 ゴールドウイン公式オンラインストアで購入実績のあるお客様(退会された方を含む)"
+        },
+        {
+          "kind": "items",
+          "quote": "(2)漏えいの可能性のあるお客様情報 Goldwin Members会員情報および配送先情報(氏名(フリガナを含む)、住所、電話番 号、メールアドレス、生年月日、性別、会員ID・ログインID、ハッシュ化されたパスワー ド、ご注文の日時と金額、一部のお客様のクレジットカード番号下4桁)"
+        }
+      ]
+    },
+    "024aa03385d46af68d0c047236ee99067088d59793a6d0db51ae5a0d20a5970f": {
+      "hash": "4c903c4687672d649348aef098609ebda7f91bb37a51ec3be59bef7ced6da826",
+      "version": "gemini-excerpts-v1",
+      "model": "gemini-3.5-flash-lite",
+      "source": "https://www.release.tdnet.info/inbs/140120261211595462.pdf",
+      "attemptedAt": "2026-12-11T07:38:33+00:00",
+      "state": "success",
+      "passages": [
+        {
+          "kind": "items",
+          "quote": "【漏洩データ項目】  医療従事者の氏名、所属医療機関、医療機関所在都道府県  予約時に医療従事者連絡先として入力された電話番号、メールアドレス  プラットフォームにユーザー登録された方の氏名  面談担当者の情報(氏名、メールアドレス)  予約・面談に関する情報(予約対象となった製品名・コンテンツ名、予約作成日時、面談日時、面 談ステータス、面談後アンケート、面談報告書)"
+        },
+        {
+          "kind": "scale",
+          "quote": "【個人情報漏洩件数】 13,130件(うち、メールアドレスなどの連絡先情報が含まれていた件数:2,261件)"
+        }
+      ]
+    },
+    "1639119678041358ba7f387c3271cdac55b940f5b08683b08d09f827b1f5be4b": {
+      "hash": "d19a8bb306afe4b2a958ff371d620b236ca7e718bc83181c1015676e587d566e",
+      "version": "gemini-excerpts-v1",
+      "model": "gemini-3.5-flash-lite",
+      "source": "https://www.release.tdnet.info/inbs/140120261211595517.pdf",
+      "attemptedAt": "2026-12-11T07:38:33+00:00",
+      "state": "failed",
+      "error": "ungrounded_output",
+      "retryAfter": 1797061113.0
     }
   },
   "requestTimes": [
-    1796858940.0,
-    1796858940.0,
-    1796858940.0,
-    1796858940.0,
-    1796858940.0,
     1796913070.0,
     1796913070.0,
     1796913070.0,
     1796913070.0,
-    1796913070.0
+    1796913070.0,
+    1796974713.0,
+    1796974713.0,
+    1796974713.0,
+    1796974713.0,
+    1796974713.0
   ]
 }
