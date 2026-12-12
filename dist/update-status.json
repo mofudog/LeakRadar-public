@@ -1,13 +1,13 @@
 {
   "status": "partial",
-  "lastAttemptAt": "2026-12-12T01:33:37+00:00",
+  "lastAttemptAt": "2026-12-12T16:56:22+00:00",
   "lastSuccessAt": null,
-  "lastPartialSuccessAt": "2026-12-12T01:33:37+00:00",
-  "successfulFetches": 537,
-  "failedFetches": 117,
-  "changedReviewedSources": 120,
-  "automaticAnnouncements": 443,
-  "watchedDocumentCount": 600,
+  "lastPartialSuccessAt": "2026-12-12T16:56:22+00:00",
+  "successfulFetches": 541,
+  "failedFetches": 115,
+  "changedReviewedSources": 122,
+  "automaticAnnouncements": 445,
+  "watchedDocumentCount": 602,
   "watchedIndexCount": 52,
   "schedule": "毎時（GitHub Actionsの遅延・停止があり得ます）",
   "errors": [
@@ -54,10 +54,6 @@
     {
       "url": "https://newspicks.com/news/17665641/body/",
       "error": "Source body could not be read"
-    },
-    {
-      "url": "https://www.dai-ichi-life.co.jp/information/pdf/index_192.pdf",
-      "error": "Only public HTTPS sources are allowed"
     },
     {
       "url": "https://support-qa.eplus.jp/hc/ja/articles/62711500727961-%E5%BC%8A%E7%A4%BE%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E3%81%AB%E5%AF%BE%E3%81%99%E3%82%8B%E4%B8%8D%E6%AD%A3%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9%E3%81%AE%E7%99%BA-%E3%81%8A%E3%82%88%E3%81%B3%E5%80%8B-%E6%83%85%E5%A0%B1-%E6%BC%8F%E3%81%88%E3%81%84%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E3%81%8A%E8%A9%AB%E3%81%B3%E3%81%A8%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B",
@@ -324,10 +320,6 @@
       "error": "HTTP Error 404: Not Found"
     },
     {
-      "url": "https://www.dai-ichi-life.co.jp/company/news/pdf/2026_024.pdf",
-      "error": "Only public HTTPS sources are allowed"
-    },
-    {
       "url": "https://www.release.tdnet.info/inbs/140120261027557045.pdf",
       "error": "HTTP Error 404: Not Found"
     },
@@ -421,7 +413,7 @@
     },
     {
       "url": "https://vitabrid.co.jp/contents/customer202611/",
-      "error": "HTTP Error 503: Service Unavailable"
+      "error": "HTTP Error 410: Gone"
     },
     {
       "url": "https://corp.eplus.jp/press-release/1824/",
@@ -483,18 +475,18 @@
   "fullyComprehensive": false,
   "summaryReviewedAt": "2026-10-25",
   "cloudRun": true,
-  "retentionStart": "2023-12-12",
+  "retentionStart": "2023-12-13",
   "newsDiscovery": {
-    "lastAttemptAt": "2026-12-12T01:33:37+00:00",
+    "lastAttemptAt": "2026-12-12T16:56:22+00:00",
     "feedCount": 9,
     "successfulFeeds": 9,
     "successfulArchivePages": 1,
-    "newsCandidates": 2020,
+    "newsCandidates": 2019,
     "newsArticlesChecked": 70,
     "deferredNewsArticles": 0,
-    "officialFetches": 64,
-    "confirmedOfficialAnnouncements": 514,
-    "pendingNewsArticles": 1247,
+    "officialFetches": 72,
+    "confirmedOfficialAnnouncements": 516,
+    "pendingNewsArticles": 1245,
     "skippedReviewedArticles": 25,
     "archiveCursors": {
       "Security NEXT 月別記事": [
@@ -537,35 +529,35 @@
       ]
     },
     "tdnet": {
-      "lastAttemptAt": "2026-12-12T01:36:13+00:00",
-      "listPagesChecked": 5,
+      "lastAttemptAt": "2026-12-12T16:59:29+00:00",
+      "listPagesChecked": 2,
       "documentsChecked": 20,
       "pendingListPages": 0,
-      "pendingDocuments": 82
+      "pendingDocuments": 83
     }
   },
   "automaticSummaries": {
-    "ready": 91,
-    "partial": 202,
-    "pending": 197,
-    "fetchFailed": 92
+    "ready": 92,
+    "partial": 205,
+    "pending": 195,
+    "fetchFailed": 90
   },
   "aiSummary": {
     "status": "active",
     "model": "gemini-3.5-flash-lite",
     "requestsThisRun": 5,
     "requestsLast24Hours": 10,
-    "cachedSources": 144,
+    "cachedSources": 146,
     "acceptedSources": 0,
-    "noMatchingSources": 2,
-    "failedSources": 3,
-    "deferredSources": 149,
+    "noMatchingSources": 0,
+    "failedSources": 5,
+    "deferredSources": 151,
     "lastError": "irrelevant_count",
     "dailySafetyLimit": 100,
     "runSafetyLimit": 5
   },
   "sourceRecovery": {
-    "fetches": 5,
+    "fetches": 6,
     "linkedDocuments": 14,
     "matchedAlternatives": 0,
     "pending": 4,
@@ -580,14 +572,14 @@
   "coverageReport": "data/coverage-report.json",
   "candidateTriageCounts": {
     "out_of_scope": 9,
-    "needs_source_lookup": 578,
+    "needs_source_lookup": 577,
     "reopened": 17,
-    "fetch_failed": 122,
+    "fetch_failed": 121,
     "covered": 7,
-    "needs_review": 594,
+    "needs_review": 595,
     "duplicate": 2
   },
   "reviewBoard": "data/coverage-review.md",
-  "unresolvedNewsCandidates": 1311,
+  "unresolvedNewsCandidates": 1310,
   "deferredNewsCandidates": 0
 }
