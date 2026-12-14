@@ -1,15 +1,15 @@
 # 収集候補の確認状況
 
-確認日時: 2026-12-13T22:54:04+00:00
+確認日時: 2026-12-14T10:47:34+00:00
 
 記事単位の件数です。未掲載事故数・企業数ではありません。元の候補と理由は削除せず保存します。
 
 - 掲載済み: 7件
 - 同一事案の別記事: 2件
 - 掲載対象外: 9件
-- 取得失敗: 121件
-- 公式発表の発見待ち: 580件
-- 内容確認が必要: 600件
+- 取得失敗: 122件
+- 公式発表の発見待ち: 591件
+- 内容確認が必要: 607件
 - 未処理: 0件
 - 再確認が必要: 17件
 
@@ -54,6 +54,203 @@
 自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
 
 - 取得結果: No direct official announcement link found / <https://www.itmedia.co.jp/news/article/2612/14/2000003985/>
+
+### 東芝テック製複合機に原稿が漏洩するおそれ - 初期設定から変更を
+
+内容確認が必要 / 報道・公表日: 2026-12-14
+
+<https://www.security-next.com/194128>
+
+自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
+
+- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.toshibatec.co.jp/news/info/20261211-01.html>
+
+### イードが運営する2媒体の会員情報漏えい、業務システムの脆弱性を悪用
+
+公式発表の発見待ち / 報道・公表日: 2026-12-14
+
+<https://scan.netsecurity.ne.jp/article/2026/12/14/57039.html>
+
+自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
+
+- 取得結果: No direct official announcement link found / <https://scan.netsecurity.ne.jp/article/2026/12/14/57039.html>
+
+### 楽天証券の情報漏えい、検証環境で「未加工の本番データ」を規定違反で利用 WAFの設定不備と重なり侵入許す
+
+公式発表の発見待ち / 報道・公表日: 2026-12-14
+
+<https://scan.netsecurity.ne.jp/article/2026/12/14/57036.html>
+
+自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
+
+- 取得結果: No direct official announcement link found / <https://scan.netsecurity.ne.jp/article/2026/12/14/57036.html>
+
+### 西武「SEIBU PRINCE CLUB」会員約286万人の個人情報が漏えい、アプリ向けの照会機能に第三者が直接アクセス
+
+公式発表の発見待ち / 報道・公表日: 2026-12-14
+
+<https://scan.netsecurity.ne.jp/article/2026/12/14/57034.html>
+
+自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
+
+- 取得結果: No direct official announcement link found / <https://scan.netsecurity.ne.jp/article/2026/12/14/57034.html>
+
+### PASMOがカードからAndroidへの移行機能を停止 ～ 西武「SEIBU PRINCE CLUB」会員情報漏えいを受け
+
+公式発表の発見待ち / 報道・公表日: 2026-12-14
+
+<https://scan.netsecurity.ne.jp/article/2026/12/14/57033.html>
+
+自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
+
+- 取得結果: No direct official announcement link found / <https://scan.netsecurity.ne.jp/article/2026/12/14/57033.html>
+
+### 「モンベル・ウェブサイト」に不正アクセス、のべ約439万件の個人情報漏えい
+
+公式発表の発見待ち / 報道・公表日: 2026-12-14
+
+<https://scan.netsecurity.ne.jp/article/2026/12/14/57032.html>
+
+自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
+
+- 取得結果: No direct official announcement link found / <https://scan.netsecurity.ne.jp/article/2026/12/14/57032.html>
+
+### 関西のデジタル乗車券「スルッとQRtto」基盤に不正アクセス
+
+公式発表の発見待ち / 報道・公表日: 2026-12-14
+
+<https://scan.netsecurity.ne.jp/article/2026/12/14/57031.html>
+
+自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
+
+- 取得結果: No direct official announcement link found / <https://scan.netsecurity.ne.jp/article/2026/12/14/57031.html>
+
+### 森ビルホスピタリティ、アークヒルズクラブ会員専用ページへの不正アクセスで最大1,200名の情報漏えい懸念
+
+公式発表の発見待ち / 報道・公表日: 2026-12-14
+
+<https://scan.netsecurity.ne.jp/article/2026/12/14/57030.html>
+
+自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
+
+- 取得結果: No direct official announcement link found / <https://scan.netsecurity.ne.jp/article/2026/12/14/57030.html>
+
+### ビックカメラの一部システムに不正アクセス、配送に関する情報と取引先情報が漏えいした可能性
+
+公式発表の発見待ち / 報道・公表日: 2026-12-14
+
+<https://scan.netsecurity.ne.jp/article/2026/12/14/57029.html>
+
+自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
+
+- 取得結果: No direct official announcement link found / <https://scan.netsecurity.ne.jp/article/2026/12/14/57029.html>
+
+### ヨドバシカメラ、顧客のメールアドレス約1043万件が流出。外部サービスとの連携に使用するシステムに不正アクセス　
+
+公式発表の発見待ち / 報道・公表日: 2026-12-14
+
+<https://internet.watch.impress.co.jp/docs/news/2164597.html>
+
+自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
+
+- 取得結果: No direct official announcement link found / <https://internet.watch.impress.co.jp/docs/news/2164597.html>
+
+### GMOインターネット、不正アクセス調査のため「お名前.comレンタルサーバー」「ConoHa」を停止　
+
+公式発表の発見待ち / 報道・公表日: 2026-12-14
+
+<https://internet.watch.impress.co.jp/docs/news/2164487.html>
+
+自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
+
+- 取得結果: No direct official announcement link found / <https://internet.watch.impress.co.jp/docs/news/2164487.html>
+
+### ウォンテッドリー、不正アクセスを受け全サービス停止。約5500件のユーザー氏名などの情報流出確認　
+
+公式発表の発見待ち / 報道・公表日: 2026-12-14
+
+<https://internet.watch.impress.co.jp/docs/news/2164410.html>
+
+自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
+
+- 取得結果: No direct official announcement link found / <https://internet.watch.impress.co.jp/docs/news/2164410.html>
+
+### ヨドバシカメラに不正アクセス、顧客のメールアドレス約1043万件が流出　外部連携システムが標的に
+
+内容確認が必要 / 報道・公表日: 2026-12-14
+
+<https://www.itmedia.co.jp/mobile/articles/2612/14/news073.html>
+
+自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
+
+- 取得結果: ValueError: Only public HTTPS sources are allowed / <https://www.yodobashi.co.jp/>
+- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://global.yodobashi/announcement/2382/>
+
+### ANAへの不正アクセスで、会員サービス一時停止　ANA Payや特典航空券も一部利用不可
+
+取得失敗 / 報道・公表日: 2026-12-14
+
+<https://www.itmedia.co.jp/mobile/articles/2612/14/news066.html>
+
+自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
+
+- 取得結果: HTTPError: HTTP Error 404: Not Found / <https://www.ana.co.jp/ja/jp/special-notice/001661.html>
+
+### ヨドバシ、顧客のメアド1043万件流出　外部サービス連携システムに不正アクセス
+
+取得失敗 / 報道・公表日: 2026-12-14
+
+<https://www.itmedia.co.jp/news/article/2612/14/2000003999/>
+
+自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
+
+- 取得結果: HTTPError: HTTP Error 404: Not Found / <https://global.yodobashi/announcement/2382/hl=ja>
+
+### GMO系「お名前.com レンタルサーバー」全サーバ停止　サイト表示できず……不正アクセスの可能性
+
+取得失敗 / 報道・公表日: 2026-12-14
+
+<https://www.itmedia.co.jp/news/article/2612/14/2000003995/>
+
+自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
+
+- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.onamae.com/news/article/11706/>
+- 取得結果: HTTPError: HTTP Error 403: Forbidden / <https://www.conoha.jp/wing/news/>
+
+### 当社システムへの不正アクセスに関するお知らせ（第二報）
+
+内容確認が必要 / 報道・公表日: 2026-12-14
+
+<https://www.release.tdnet.info/inbs/140120261212595638.pdf>
+
+自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
+
+- 取得結果: PDF metadata needs review: publisher=True, date=False, title=False / <https://www.release.tdnet.info/inbs/140120261212595638.pdf>
+
+### 不正アクセスによる個人情報の漏えいに関するお詫びとお知らせ（第３報）及び第２報の一部訂正について
+
+内容確認が必要 / 報道・公表日: 2026-12-14
+
+<https://www.release.tdnet.info/inbs/140120261214595693.pdf>
+
+自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
+
+- 取得結果: PDF metadata needs review: publisher=True, date=False, title=False / <https://www.release.tdnet.info/inbs/140120261214595693.pdf>
+
+### ANA、不正アクセスの試みで会員向けサービス停止　予約・ANA Pay・国内貨物に影響
+
+内容確認が必要 / 報道・公表日: 2026-12-13
+
+<https://innovatopia.jp/cyber-security/cyber-security-news/123043/>
+
+自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
+
+- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.ana.co.jp/ja/jp/special-notice/001661.html?p1=top&p2=ja&p3=global>
+- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.anacargo.jp/ja/news/ana_fly_cargo_227235.html>
+- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.ana.co.jp/ja/jp/guide/amc/flightmile/>
+- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.ana.co.jp/ja/jp/guide/attention/phishing/notice/>
+- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.ana.co.jp/ja/jp/guide/attention/security/webpasswords/>
+- 取得結果: Remaining official links deferred by the per-run/per-article limit / <https://innovatopia.jp/cyber-security/cyber-security-news/123043/>
 
 ### 学研「Gakken ID」に不正アクセス、最大262万件超が漏えい　テレビ朝日も流出の可能性
 
@@ -345,8 +542,8 @@
 
 自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
 
-- 取得結果: HTTPError: HTTP Error 403: Forbidden / <https://nhn-techorus-support.zendesk.com/hc/ja/articles/65139309710105--%E7%AC%AC3%E5%A0%B1-MMDS-%E4%B8%8D%E6%AD%A3%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9%E3%81%AB%E4%BC%B4%E3%81%86%E5%80%8B%E4%BA%BA%E6%83%85%E5%A0%B1%E6%BC%8F%E6%B4%A9%E3%81%AE%E5%8F%AF%E8%83%BD%E6%80%A7%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6>
 - 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://news.fighters.co.jp/news/105/>
+- 取得結果: HTTPError: HTTP Error 403: Forbidden / <https://nhn-techorus-support.zendesk.com/hc/ja/articles/65139309710105--%E7%AC%AC3%E5%A0%B1-MMDS-%E4%B8%8D%E6%AD%A3%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9%E3%81%AB%E4%BC%B4%E3%81%86%E5%80%8B%E4%BA%BA%E6%83%85%E5%A0%B1%E6%BC%8F%E6%B4%A9%E3%81%AE%E5%8F%AF%E8%83%BD%E6%80%A7%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6>
 
 ### SaaS管理「applog」で261社分漏えい　APIキーなど認証情報495件　8社の連携先で不正アクセスの可能性
 
@@ -795,10 +992,9 @@
 
 自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
 
-- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.soumu.go.jp/main_sosiki/cybersecurity/kokumin/security/business/staff/06/>
-- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.watch.impress.co.jp/docs/news/2162284.html>
-- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.ipa.go.jp/security/anshin/attention/2016/mgdayori20160803.html>
-- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.npa.go.jp/bureau/cyber/countermeasures/phishing.html>
+- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.tokyu-rec.co.jp/news/6106/>
+- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.tokyu-rec.co.jp/news>
+- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://109cinemas.net/news/10233.html>
 - 取得結果: Remaining official links deferred by the per-run/per-article limit / <https://innovatopia.jp/cyber-security/cyber-security-news/122610/>
 
 ### 楽天証券の情報漏えい、原因は「ステージ環境の脆弱性」と「申請の不備」　補償についても検討へ
@@ -2121,14 +2317,14 @@
 
 ### 解約して1年以上の筆者にも届いた漏えい通知　「資産を持っている」「通院している」がひも付く日
 
-取得失敗 / 報道・公表日: 2026-11-24
+内容確認が必要 / 報道・公表日: 2026-11-24
 
 <https://www.itmedia.co.jp/enterprise/articles/2611/24/news022.html>
 
 自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
 
-- 取得結果: HTTPError: HTTP Error 403: Forbidden / <https://sbc-holdings.com/ja/news/605>
 - 取得結果: ValueError: Article encoding could not be read reliably / <https://www.rakuten-sec.co.jp/web/info/info20261117-02.html>
+- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://sbc-holdings.com/ja/news/605>
 
 ### インフォキュリオンの電子決済プラットフォーム「Wallet Station」に不正アクセス、最大約25万件の個人情報が流出　鹿児島銀行の「Payどん」で流出、サービス停止中
 
@@ -2543,13 +2739,13 @@
 
 ### JETROの一部サイトに不正アクセス - 個人情報が流出
 
-取得失敗 / 報道・公表日: 2026-11-19
+内容確認が必要 / 報道・公表日: 2026-11-19
 
 <https://www.security-next.com/192759>
 
 自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
 
-- 取得結果: HTTPError: HTTP Error 403: Forbidden / <https://www.jetro.go.jp/>
+- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.jetro.go.jp/news/announcement/2026/3e7313960ca231e7.html>
 
 ### セブン銀行に不正アクセス、最大150件程度の在留カードの券面情報が漏えいした可能性
 
@@ -2731,6 +2927,7 @@
 
 自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
 
+- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.nikkei.co.jp/nikkeiinfo/news/information/1574.html>
 - 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://plaid.co.jp/news/20261113/>
 - 取得結果: Remaining official links deferred by the per-run/per-article limit / <https://innovatopia.jp/cyber-security/cyber-security-news/120149/>
 
@@ -2742,10 +2939,10 @@
 
 自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
 
+- 取得結果: ValueError: Article encoding could not be read reliably / <https://www.rakuten-sec.co.jp/web/info/info20261031-01.html>
 - 取得結果: HTTPError: HTTP Error 404: Not Found / <https://news.infoseek.co.jp/article/jiji_2026111701254/>
 - 取得結果: ValueError: Article encoding could not be read reliably / <https://www.rakuten-sec.co.jp/web/info/info20261117-02.html>
 - 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.rakuten-sec.co.jp/web/security/account_lock/>
-- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.rakuten-sec.co.jp/web/security/measures/>
 - 取得結果: Remaining official links deferred by the per-run/per-article limit / <https://innovatopia.jp/cyber-security/cyber-security-news/120147/>
 
 ### 年収や資産情報など個人情報流出の可能性 - 楽天証券
@@ -10243,7 +10440,6 @@
 
 自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
 
-- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.pref.shiga.lg.jp/ha33/press-release/34961.html>
 - 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.pref.shiga.lg.jp/cd00/34498.html>
 
 ### 「Spring Cloud Gateway Server Webflux」に情報漏洩の脆弱性
