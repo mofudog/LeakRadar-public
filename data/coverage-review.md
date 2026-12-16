@@ -1,15 +1,15 @@
 # 収集候補の確認状況
 
-確認日時: 2026-12-16T04:21:43+00:00
+確認日時: 2026-12-16T15:59:58+00:00
 
 記事単位の件数です。未掲載事故数・企業数ではありません。元の候補と理由は削除せず保存します。
 
 - 掲載済み: 7件
 - 同一事案の別記事: 2件
 - 掲載対象外: 9件
-- 取得失敗: 129件
-- 公式発表の発見待ち: 599件
-- 内容確認が必要: 624件
+- 取得失敗: 128件
+- 公式発表の発見待ち: 600件
+- 内容確認が必要: 627件
 - 未処理: 0件
 - 再確認が必要: 17件
 
@@ -114,6 +114,37 @@
 自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
 
 - 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.trendmicro.com/ja_jp/about/announce/announces-20261215-01.html>
+
+### 中古ゴルフ用品通販サイトに不正アクセス - 個人情報流出
+
+内容確認が必要 / 報道・公表日: 2026-12-16
+
+<https://www.security-next.com/194275>
+
+自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
+
+- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.golfdo.co.jp/corporate/c_news/other/20261215-826/>
+
+### 伊藤忠テクノソリューションズ「StageCrew」、不正アクセスにより一部の認証情報が漏えい　
+
+公式発表の発見待ち / 報道・公表日: 2026-12-16
+
+<https://internet.watch.impress.co.jp/docs/news/2165460.html>
+
+自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
+
+- 取得結果: No direct official announcement link found / <https://internet.watch.impress.co.jp/docs/news/2165460.html>
+
+### \[ITmedia エンタープライズ\] トレンドマイクロ情報漏えい、副社長「われわれでさえ」侵害受けた　5万台超の対策を1台がすり抜ける
+
+内容確認が必要 / 報道・公表日: 2026-12-16
+
+<https://www.itmedia.co.jp/enterprise/articles/2612/16/news086.html>
+
+自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
+
+- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.trendmicro.com/ja_jp/about/announce/announces-20261215-01.html>
+- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerabilities-impacting-aspnet-and-net-framework-require-immediate-patching>
 
 ### 国内の情報漏えい11月末で約6億6600万件 前年通年の約13.4倍 ～ ＭＭ総研調査
 
@@ -1085,9 +1116,9 @@
 
 自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
 
+- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.soumu.go.jp/menu_news/s-news/01cyber01_02000001_00160.html>
 - 取得結果: HTTPError: HTTP Error 403: Forbidden / <https://share.timescar.jp/news/2026/1128/1831.html>
 - 取得結果: ValueError: Source exceeds discovery size limit / <https://www.soumu.go.jp/main_content/000867112.pdf>
-- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.soumu.go.jp/menu_news/s-news/01cyber01_02000001_00160.html>
 
 ### 3COINSなどの運営元の通販サイト「PAL CLOSET」に不正アクセス、会員情報約960万件が流出　
 
@@ -1273,8 +1304,8 @@
 
 自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
 
-- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.oro.com/ja/pressrelease/2026/20261207.html>
 - 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.applog.ai/posts/peuNOA18>
+- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.oro.com/ja/pressrelease/2026/20261207.html>
 
 ### 109シネマズ、会員情報約170万件が漏えいの可能性　パスワードも含み12月9日まで休館
 
@@ -1965,9 +1996,9 @@
 
 自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
 
-- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.npa.go.jp/bureau/cyber/countermeasures/phishing.html>
 - 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.iij.ad.jp/news/pressrelease/2026/1130.html>
 - 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.ipa.go.jp/security/anshin/index.html>
+- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.npa.go.jp/bureau/cyber/countermeasures/phishing.html>
 
 ### ZOZOTOWN開発環境に不正アクセス、過去の本番データ最大約594万人分が漏えいのおそれ
 
@@ -1977,10 +2008,10 @@
 
 自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
 
-- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://corp.zozo.com/information/20261120-482917/>
 - 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://corp.zozo.com/information/20261127-029115/>
 - 取得結果: ValueError: Only public HTTPS sources are allowed / <https://corp.zozo.com/news/>
 - 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.ppc.go.jp/news/careful_information/261007_alert?ref=topnews>
+- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.ppc.go.jp/legal/rouei?ref=toppanel>
 - 取得結果: Remaining official links deferred by the per-run/per-article limit / <https://innovatopia.jp/cyber-security/cyber-security-news/121856/>
 
 ### JERA、不正アクセスで情報428件が流出　第一報時点で電力供給に影響なし
@@ -1991,11 +2022,11 @@
 
 自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
 
+- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.npa.go.jp/bureau/cyber/countermeasures/phishing.html>
+- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.jera.co.jp/news/notice/20261130_2616>
 - 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.jera.co.jp/news/notice/20261129_2615>
 - 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.jera.co.jp/news/notice>
 - 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.jera.co.jp/corporate/about/com_outline>
-- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.ipa.go.jp/security/bec/>
-- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://therecord.media/japan-jera-cyberattack-energy>
 - 取得結果: Remaining official links deferred by the per-run/per-article limit / <https://innovatopia.jp/cyber-security/cyber-security-news/121855/>
 
 ### \[ITmedia PC USER\] 「Google Chrome 158」に初のセキュリティアップデート　深刻度最高の脆弱性を修正／「1Password」が不正アクセスを受けデータ流出
@@ -2435,7 +2466,7 @@
 
 自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
 
-- 取得結果: HTTPError: HTTP Error 404: Not Found / <https://www.rokkatei.co.jp/news/info/20261118-25760/>
+- 取得結果: HTTPError: HTTP Error 404: Not Found / <https://www.rokkatei.co.jp/news/info/20261121-25796/>
 
 ### 楽天証券、金融資産情報など約441万件の漏えい確認　ログインIDなど約1198万口座分も
 
@@ -2445,8 +2476,8 @@
 
 自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
 
-- 取得結果: ValueError: Article encoding could not be read reliably / <https://www.rakuten-sec.co.jp/web/info/info20261117-02.html>
 - 取得結果: ValueError: Article encoding could not be read reliably / <https://www.rakuten-sec.co.jp/web/info/info20261124-04.html>
+- 取得結果: ValueError: Article encoding could not be read reliably / <https://www.rakuten-sec.co.jp/web/info/info20261117-02.html>
 
 ### JAXAの衛星データ提供システムに不正アクセス　コマンドインジェクション脆弱性悪用、アカウント情報流出
 
@@ -2480,13 +2511,13 @@
 
 ### タイムズカー免許画像漏えいの見舞金、「現金かカーシェアeチケット3000円分」　12月1日から案内
 
-取得失敗 / 報道・公表日: 2026-11-25
+内容確認が必要 / 報道・公表日: 2026-11-25
 
 <https://www.itmedia.co.jp/news/article/2611/25/2000003443/>
 
 自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
 
-- 取得結果: HTTPError: HTTP Error 403: Forbidden / <https://www.park24.co.jp/news/2026/11/20261125-1.html>
+- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.park24.co.jp/news/2026/11/20261125-1.html>
 
 ### 子どもの成績や月謝、口座番号など最大5万件漏えいか　学習塾「ベスト個別」運営元に不正アクセス
 
@@ -5689,6 +5720,16 @@
 - 取得結果: ValueError: PDF metadata needs review: publisher=False, date=False, title=False / <https://www.ppc.go.jp/files/pdf/261028_sankoushiryou-2.pdf>
 - 取得結果: ValueError: Encrypted/large PDF requires editorial review / <https://www.j-credit.or.jp/security/pdf/Creditcardsecurityguidelines_6.1_published.pdf>
 - 取得結果: Remaining official links deferred by the per-run/per-article limit / <https://innovatopia.jp/cyber-security/cyber-security-news/119684/>
+
+### 当社連結子会社が提供する「アララメッセ－ジ」への不正アクセスによる情報流出およびサービス停止について（第２報）
+
+内容確認が必要 / 報道・公表日: 2026-11-02
+
+<https://www.release.tdnet.info/inbs/140120261102562067.pdf>
+
+自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
+
+- 取得結果: HTTP Error 404: Not Found / <https://www.release.tdnet.info/inbs/140120261102562067.pdf>
 
 ### 連結子会社における不正アクセスに関する調査完了のお知らせ（最終報）
 
@@ -10866,25 +10907,15 @@
 
 - 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.pref.mie.lg.jp/DIGITAL/HP/0002701950003.htm>
 
-### 会員管理システムより情報流出の可能性 - 福利厚生センター
-
-取得失敗 / 報道・公表日: 2025-10-01
-
-<https://www.security-next.com/175085>
-
-自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
-
-- 取得結果: URLError: <urlopen error \[SSL: CERTIFICATE_VERIFY_FAILED\] certificate verify failed: unable to get local issue / <https://www.sowel.or.jp/>
-
 ### 島根県内の宿泊兼複合施設サイトで顧客情報流出の可能性
 
-内容確認が必要 / 報道・公表日: 2025-09-30
+取得失敗 / 報道・公表日: 2025-09-30
 
 <https://www.security-next.com/175003>
 
 自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
 
-- 取得結果: gaierror: \[Errno -3\] Temporary failure in name resolution / <https://otogikan-ansin.com/>
+- 取得結果: URLError: <urlopen error \[SSL: CERTIFICATE_VERIFY_FAILED\] certificate verify failed: unable to get local issue / <https://otogikan-ansin.com/>
 
 ### 「Rancher Manager」に脆弱性 - フィッシング悪用や情報漏洩のおそれ
 
@@ -10914,7 +10945,7 @@
 
 自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
 
-- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.metro.tokyo.lg.jp/information/press/2026/11/2026111323>
+- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.metro.tokyo.lg.jp/information/press/2026/12/2026121416>
 
 ### SonicWallのクラウドバックアップに攻撃 - FW情報が漏洩
 
@@ -10924,8 +10955,8 @@
 
 自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
 
+- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.sonicwall.com/japan/>
 - 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.sonicwall.com/support/knowledge-base/mysonicwall-cloud-backup-file-incident/250915160910330>
-- 取得結果: Remaining official links deferred by the per-run/per-article limit / <https://www.security-next.com/174819>
 
 ### システムに不正アクセス、予約者にフィッシングメール - 沼津リバーサイドホテル
 
