@@ -1,6 +1,6 @@
 # 公式資料の取得・再確認
 
-最終実行：2026-12-16T15:59:58+00:00
+最終実行：2026-12-16T23:05:24+00:00
 
 候補リンクは同じ事故と確認済みではありません。候補の件数は未掲載事故数ではありません。
 自動差し替えは、直接リンクされた公式PDF、同じ公式サイトの見出し・公表日が一致する資料、または事前確認した同一発表の公式掲載先に限定します。
@@ -8,119 +8,163 @@
 ## アルカディア
 
 * 状態：公式資料を確認し、要約の根拠に採用
-* この資料の確認日時：2026-12-16T15:59:58+00:00
+* この資料の確認日時：2026-12-16T23:05:24+00:00
 * 元の出典：https://raiden.site.ktaiwork.jp/archives/4597
 * 要約に使った公式資料：https://raiden.site.ktaiwork.jp/wp-content/uploads/sites/2/2026/10/【説明資料】不正アクセスによる個⼈情報漏えいの可能性に関して20261023.pdf
 
 ## アフラック生命保険
 
 * 状態：公式資料を確認し、要約の根拠に採用
-* この資料の確認日時：2026-12-16T15:59:58+00:00
+* この資料の確認日時：2026-12-16T23:05:24+00:00
 * 元の出典：https://www.aflac.co.jp/info/yorisou_faq.html
 * 要約に使った公式資料：https://www.aflac.co.jp/static/corp/profile/news/2026/2026073100.pdf
 
 ## ホテリエ
 
 * 状態：公式資料を確認し、要約の根拠に採用
-* この資料の確認日時：2026-12-16T15:59:58+00:00
+* この資料の確認日時：2026-12-16T23:05:24+00:00
 * 元の出典：https://hotel.inc/news/information/20261013_01/
 * 要約に使った公式資料：https://hotel.inc/wp-content/uploads/2026/10/20261007_apology_ja.pdf
+
+## 株式会社イープラス
+
+* 状態：公式資料を確認し、要約の根拠に採用
+* この資料の確認日時：2026-12-16T23:05:24+00:00
+* 元の出典：https://support-qa.eplus.jp/hc/ja/articles/62711500727961-%E5%BC%8A%E7%A4%BE%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E3%81%AB%E5%AF%BE%E3%81%99%E3%82%8B%E4%B8%8D%E6%AD%A3%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9%E3%81%AE%E7%99%BA-%E3%81%8A%E3%82%88%E3%81%B3%E5%80%8B-%E6%83%85%E5%A0%B1-%E6%BC%8F%E3%81%88%E3%81%84%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E3%81%8A%E8%A9%AB%E3%81%B3%E3%81%A8%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B
+* 要約に使った公式資料：https://corp.eplus.jp/press-release/1824/
+* 要確認の公式候補：https://corp.eplus.jp/press-release/1824/（リンク先本文を取得できませんでした）
 
 ## 佐嘉平川屋
 
 * 状態：公式資料を確認し、要約の根拠に採用
-* この資料の確認日時：2026-12-16T15:59:58+00:00
+* この資料の確認日時：2026-12-16T23:05:24+00:00
 * 元の出典：https://www.saga-hirakawaya.jp/security-notice/
 * 要約に使った公式資料：https://www.saga-hirakawaya.jp/documents/pdf/202606-public-notice.pdf
 
 ## サクラ工業株式会社
 
 * 状態：公式資料を確認し、要約の根拠に採用
-* この資料の確認日時：2026-12-16T15:59:58+00:00
+* この資料の確認日時：2026-12-16T23:05:24+00:00
 * 元の出典：https://www.sakura-kogyo.co.jp/%e4%b8%8d%e6%ad%a3%e3%82%a2%e3%82%af%e3%82%bb%e3%82%b9%e3%81%ab%e3%82%88%e3%82%8b%e5%80%8b%e4%ba%ba%e6%83%85%e5%a0%b1%e7%ad%89%e3%81%ae%e6%bc%8f%e3%81%88%e3%81%84%e3%81%ae%e3%81%8a%e3%81%9d%e3%82%8c/
 * 要約に使った公式資料：https://www.sakura-kogyo.co.jp/wp-content/uploads/2026/03/公表文1.pdf
 
 ## 東北電力フロンティア株式会社
 
 * 状態：公式資料を確認し、要約の根拠に採用
-* この資料の確認日時：2026-12-16T15:59:58+00:00
+* この資料の確認日時：2026-12-16T23:05:24+00:00
 * 元の出典：https://www.tohoku-frontier.co.jp/news/1947/
 * 要約に使った公式資料：https://www.tohoku-frontier.co.jp/cms/wp-content/uploads/261017_news1.pdf
 
 ## 株式会社メディア4u
 
 * 状態：公式資料を確認し、要約の根拠に採用
-* この資料の確認日時：2026-12-16T15:59:58+00:00
+* この資料の確認日時：2026-12-16T23:05:24+00:00
 * 元の出典：https://www.media4u.co.jp/news/3351
 * 要約に使った公式資料：https://ssl4.eir-parts.net/doc/4193/tdnet/2851745/00.pdf
 
 ## 損保ジャパン
 
 * 状態：公式資料を確認し、要約の根拠に採用
-* この資料の確認日時：2026-12-16T15:59:58+00:00
+* この資料の確認日時：2026-12-16T23:05:24+00:00
 * 元の出典：https://www.sompo-japan.co.jp/announce/2025/202504_01/
 * 要約に使った公式資料：https://www.sompo-japan.co.jp/-/media/SJNK/files/news/2025/20250613_2.pdf?la=ja-JP
 
 ## 株式会社ラクスライトクラウド
 
 * 状態：公式資料を確認し、要約の根拠に採用
-* この資料の確認日時：2026-12-16T15:59:58+00:00
+* この資料の確認日時：2026-12-16T23:05:24+00:00
 * 元の出典：https://www.tohoku-frontier.co.jp/news/1960/
 * 要約に使った公式資料：https://www.tohoku-frontier.co.jp/cms/wp-content/uploads/261022_news.pdf
 
 ## キッセイ薬品工業株式会社
 
 * 状態：公式資料を確認し、要約の根拠に採用
-* この資料の確認日時：2026-12-16T15:59:58+00:00
+* この資料の確認日時：2026-12-16T23:05:24+00:00
 * 元の出典：https://www.kissei.co.jp/news/2026/20261009-5205.html
 * 要約に使った公式資料：https://www.kissei.co.jp/news/uploaded/8799a42c0104c787a0519f1fabd3b2a5.pdf
 
-## アイリスオーヤマ
+## 株式会社リクルート
 
 * 状態：公式資料を確認し、要約の根拠に採用
-* この資料の確認日時：2026-12-16T15:59:58+00:00
-* 元の出典：https://www.irisohyama.co.jp/news/2026/?date=1105
-* 要約に使った公式資料：https://www.irisohyama.co.jp/news/2026/1105.pdf
+* この資料の確認日時：2026-12-16T23:05:24+00:00
+* 元の出典：https://www.recruit.co.jp/newsroom/pressrelease/2026/1021_149447.html
+* 要約に使った公式資料：https://www.recruit.co.jp/wp-content/uploads/2026/10/20261021_eZ84iR_01.pdf
 
 ## 株式会社ノジマ
 
 * 状態：公式資料を確認し、要約の根拠に採用
-* この資料の確認日時：2026-12-16T15:59:58+00:00
+* この資料の確認日時：2026-12-16T23:05:24+00:00
 * 元の出典：https://www.nojima.co.jp/news/category/press/746679/
 * 要約に使った公式資料：https://www.nojima.co.jp/wp-content/uploads/2026/11/20261118-2_press_information-1.pdf
 
 ## の決済システムを委託している株式会社
 
 * 状態：公式資料を確認し、要約の根拠に採用
-* この資料の確認日時：2026-12-16T15:59:58+00:00
+* この資料の確認日時：2026-12-16T23:05:24+00:00
 * 元の出典：https://paydon.jp/2026/11/24/newsrelease20261120
 * 要約に使った公式資料：https://paydon.jp/wp-content/uploads/2026/11/faq_20261124.pdf
 
-## Ｇ－モイ
+## 株式会社千葉銀行
 
 * 状態：資料の照合・確認が必要
-* この資料の確認日時：2026-12-16T15:59:58+00:00
-* 元の出典：https://www.release.tdnet.info/inbs/140120261105565350.pdf
+* この資料の確認日時：2026-12-16T23:05:24+00:00
+* 元の出典：https://www.chibabank.co.jp/news/news20260917_01
 
-## コナカ
+## エレコム株式会社
 
 * 状態：資料の照合・確認が必要
-* この資料の確認日時：2026-12-16T15:59:58+00:00
-* 元の出典：https://www.release.tdnet.info/inbs/140120261105565832.pdf
+* この資料の確認日時：2026-12-16T23:05:24+00:00
+* 元の出典：https://www.elecom.co.jp/news/important/20261207-01/
+
+## 島根スサノオマジック
+
+* 状態：資料の照合・確認が必要
+* この資料の確認日時：2026-12-16T23:05:24+00:00
+* 元の出典：https://www.susanoo-m.com/news/detail/id=21277
+* 要確認の公式候補：https://www.susanoo-m.com/files/user/gameschedule2627/n_schedule2627_26111302.pdf（リンク先本文を取得できませんでした）
 
 ## 株式会社トレードワークス
 
 * 状態：資料の照合・確認が必要
-* この資料の確認日時：2026-12-16T15:59:58+00:00
+* この資料の確認日時：2026-12-16T23:05:24+00:00
 * 元の出典：https://www.iwaicosmo.co.jp/news/2026/10161410.html
 * 要確認の公式候補：https://www.iwaicosmo.co.jp/news/pdf/64f680003862eee42041a9663f2f12f970716818.pdf（リンク先本文を取得できませんでした）
 
-##  ZonExpert株式会社
+## PeachAviation株式会社
 
-* 状態：資料の照合・確認が必要
-* この資料の確認日時：2026-12-16T15:59:58+00:00
-* 元の出典：https://www.zonexpert.co.jp/news/298/
-* 要確認の公式候補：https://www.zonexpert.co.jp/wp/wp-content/uploads/2026/09/store-information.pdf（リンク先本文を取得できませんでした）
+* 状態：次回以降に確認
+* この資料の確認日時：未実行
+* 元の出典：https://www.flypeach.com/application/files/3617/9568/1472/20261126_INFO_JP.pdf
+
+## 株式会社プレイドは
+
+* 状態：次回以降に確認
+* この資料の確認日時：未実行
+* 元の出典：https://www.jins.com/jp/topics_detail.html?info_id=1284
+
+## JR東日本
+
+* 状態：次回以降に確認
+* この資料の確認日時：未実行
+* 元の出典：https://www.jreast.co.jp/card/news/pdf/20261015.pdf
+
+## JR東日本
+
+* 状態：次回以降に確認
+* この資料の確認日時：未実行
+* 元の出典：https://www.jreast.co.jp/press/2026/20261009_ho02.pdf
+
+## 日本マクドナルド株式会社
+
+* 状態：次回以降に確認
+* この資料の確認日時：未実行
+* 元の出典：https://www.mcdonalds.co.jp/company/info/261120a/
+
+## 株式会社みずほ銀行
+
+* 状態：次回以降に確認
+* この資料の確認日時：未実行
+* 元の出典：https://www.mizuhobank.co.jp/release/pdf/20261126release_jp.pdf
 
 ## はせがわ
 
@@ -146,11 +190,35 @@
 * この資料の確認日時：未実行
 * 元の出典：https://www.release.tdnet.info/inbs/140120261106568195.pdf
 
+## 株式会社りそな銀行
+
+* 状態：次回以降に確認
+* この資料の確認日時：未実行
+* 元の出典：https://www.resona-gr.co.jp/holdings/news/newsrelease_c/2026/files/20260928_1t.pdf
+
 ## 株式会社六花亭から情報流出の通知を受けたため
 
 * 状態：次回以降に確認
 * この資料の確認日時：未実行
 * 元の出典：https://www.rokkatei.co.jp/news/info/20261121-25796/
+
+## 住友重機械工業株式会社
+
+* 状態：次回以降に確認
+* この資料の確認日時：未実行
+* 元の出典：https://www.shi.co.jp/info/2026/6kgpsq000000ohdk.html
+
+## 三井住友信託銀行株式会社
+
+* 状態：次回以降に確認
+* この資料の確認日時：未実行
+* 元の出典：https://www.smtb.jp/-/media/tb/important/pdf/20251217.pdf
+
+## 株式会社SUBARU
+
+* 状態：次回以降に確認
+* この資料の確認日時：未実行
+* 元の出典：https://www.subaru.co.jp/pdf/info/2026_1106_2026-11-06-135049.pdf
 
 ## のタイムズモビリティ株式会社
 
@@ -168,17 +236,17 @@
 * 要確認の公式候補：https://share.timescar.jp/news/2026/0929/1816.html（同じ事案か照合が必要）
 * 要確認の公式候補：https://share.timescar.jp/news/2026/0928/1815.html（同じ事案か照合が必要）
 
-## アクリル運動部
-
-* 状態：資料の照合・確認が必要
-* この資料の確認日時：2026-11-07T09:57:51+00:00
-* 元の出典：https://acrylic-undoubu.com/incident20250516/
-
 ## ブックオフＧＨＤ
 
 * 状態：資料の照合・確認が必要
 * この資料の確認日時：2026-11-12T16:17:26+00:00
 * 元の出典：https://www.release.tdnet.info/inbs/140120261106567372.pdf
+
+## ハンズホールディングス株式会社
+
+* 状態：資料の照合・確認が必要
+* この資料の確認日時：2026-11-14T13:07:38+00:00
+* 元の出典：https://www.hands-holdings.co.jp/news/news20260825/
 
 ## Ｇ－ＧＭＯ－ＰＰ
 
@@ -342,12 +410,6 @@
 * この資料の確認日時：2026-11-26T19:38:21+00:00
 * 元の出典：https://www.sklg.co.jp/news/%e5%bd%93%e7%a4%be%e3%82%b5%e3%83%bc%e3%83%90%e3%83%bc%e3%81%b8%e3%81%ae%e4%b8%8d%e6%ad%a3%e3%82%a2%e3%82%af%e3%82%bb%e3%82%b9%e3%81%ab%e3%82%88%e3%82%8b%e3%81%8a%e7%9f%a5%e3%82%89%e3%81%9b%e3%81%a8/
 * 要確認の公式候補：https://www.sklg.co.jp/news/%e5%bd%93%e7%a4%be%e3%82%b5%e3%83%bc%e3%83%90%e3%83%bc%e3%81%b8%e3%81%ae%e4%b8%8d%e6%ad%a3%e3%82%a2%e3%82%af%e3%82%bb%e3%82%b9%e3%81%ab%e3%82%88%e3%82%8b%e3%81%8a%e7%9f%a5%e3%82%89%e3%81%9b/（同じ事案か照合が必要）
-
-## ソニーネットワークコミュニケーションズ株式会社
-
-* 状態：資料の照合・確認が必要
-* この資料の確認日時：2026-11-27T02:52:16+00:00
-* 元の出典：https://www.sonynetwork.co.jp/corporation/release/2026/v5e5u00000000zwj-att/20261027.pdf
 
 ## 三井不動産
 
@@ -735,21 +797,6 @@
 * この資料の確認日時：2026-12-15T08:42:10+00:00
 * 元の出典：https://www.release.tdnet.info/inbs/140120261104564546.pdf
 
-## 株式会社イープラス
-
-* 状態：公式資料を確認し、要約の根拠に採用
-* この資料の確認日時：2026-12-16T04:21:43+00:00
-* 元の出典：https://support-qa.eplus.jp/hc/ja/articles/62711500727961-%E5%BC%8A%E7%A4%BE%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E3%81%AB%E5%AF%BE%E3%81%99%E3%82%8B%E4%B8%8D%E6%AD%A3%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9%E3%81%AE%E7%99%BA-%E3%81%8A%E3%82%88%E3%81%B3%E5%80%8B-%E6%83%85%E5%A0%B1-%E6%BC%8F%E3%81%88%E3%81%84%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E3%81%8A%E8%A9%AB%E3%81%B3%E3%81%A8%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B
-* 要約に使った公式資料：https://corp.eplus.jp/press-release/1824/
-* 要確認の公式候補：https://corp.eplus.jp/press-release/1824/（リンク先本文を取得できませんでした）
-
-## 株式会社リクルート
-
-* 状態：公式資料を確認し、要約の根拠に採用
-* この資料の確認日時：2026-12-16T04:21:43+00:00
-* 元の出典：https://www.recruit.co.jp/newsroom/pressrelease/2026/1021_149447.html
-* 要約に使った公式資料：https://www.recruit.co.jp/wp-content/uploads/2026/10/20261021_eZ84iR_01.pdf
-
 ## Ｇ－ウェルネスＣ
 
 * 状態：資料の照合・確認が必要
@@ -761,4 +808,30 @@
 * 状態：資料の照合・確認が必要
 * この資料の確認日時：2026-12-16T04:21:43+00:00
 * 元の出典：https://www.release.tdnet.info/inbs/140120261105565152.pdf
+
+## アイリスオーヤマ
+
+* 状態：公式資料を確認し、要約の根拠に採用
+* この資料の確認日時：2026-12-16T15:59:58+00:00
+* 元の出典：https://www.irisohyama.co.jp/news/2026/?date=1105
+* 要約に使った公式資料：https://www.irisohyama.co.jp/news/2026/1105.pdf
+
+## Ｇ－モイ
+
+* 状態：資料の照合・確認が必要
+* この資料の確認日時：2026-12-16T15:59:58+00:00
+* 元の出典：https://www.release.tdnet.info/inbs/140120261105565350.pdf
+
+## コナカ
+
+* 状態：資料の照合・確認が必要
+* この資料の確認日時：2026-12-16T15:59:58+00:00
+* 元の出典：https://www.release.tdnet.info/inbs/140120261105565832.pdf
+
+##  ZonExpert株式会社
+
+* 状態：資料の照合・確認が必要
+* この資料の確認日時：2026-12-16T15:59:58+00:00
+* 元の出典：https://www.zonexpert.co.jp/news/298/
+* 要確認の公式候補：https://www.zonexpert.co.jp/wp/wp-content/uploads/2026/09/store-information.pdf（リンク先本文を取得できませんでした）
 
