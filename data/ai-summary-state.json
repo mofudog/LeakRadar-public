@@ -608,14 +608,14 @@
       "retryAfter": 1794243115.0
     },
     "e82fd2c9826a26fb6d50009e5a174a661b14596b5ea9ed0278179e2b82615525": {
-      "hash": "836f82365ab989981b710aa3aa5c340cba6e8a3f9a63d63ce2353c61764ae54c",
+      "hash": "4a4585a0243ca1946f01aefedc7a8560faf3b11e2862896f1c8183290ef75dea",
       "version": "gemini-excerpts-v1",
       "model": "gemini-3.5-flash-lite",
       "source": "https://www.lbm.co.jp/news/2026/260109/",
-      "attemptedAt": "2026-11-26T00:23:30+00:00",
+      "attemptedAt": "2026-12-17T10:06:17+00:00",
       "state": "failed",
-      "error": "ungrounded_output",
-      "retryAfter": 1795739010.0
+      "error": "irrelevant_output",
+      "retryAfter": 1797588377.0
     },
     "026820664a8455d7133afaa3762e425735877873b7e867a59d38548d4e5bb08c": {
       "hash": "062f886d232022382140e0be605ea6cbb0c5261819b312c1b8635d2a4cbbd1e9",
@@ -3642,10 +3642,10 @@
       "version": "gemini-excerpts-v1",
       "model": "gemini-3.5-flash-lite",
       "source": "https://dhc-corporate.co.jp/cms_dH8vjpRq/wp-content/uploads/2026/11/2d7a589cb5008fbc262624582782444f.pdf",
-      "attemptedAt": "2026-11-26T00:23:30+00:00",
+      "attemptedAt": "2026-12-17T10:06:17+00:00",
       "state": "failed",
-      "error": "ungrounded_output",
-      "retryAfter": 1795739010.0
+      "error": "api_http_503",
+      "retryAfter": 1797588377.0
     },
     "56a5cd8d507175c43c22b23a7c927ecbc440be97e875eec42f6665062f14c4a3": {
       "hash": "c86d3b31b3a9a471a718ea561f823ff4bfc7bb11337e5376815c40a5744a36d7",
@@ -4640,14 +4640,43 @@
       "attemptedAt": "2026-12-17T03:16:46+00:00",
       "state": "success",
       "passages": []
+    },
+    "0aeab50618ae69e139972f965195f9d8b9102b77428febe236df8c1cef4deb15": {
+      "hash": "11744b8dc666d689739851aa78f86fecb5ed641fdc27b931e48bd116260bf7a5",
+      "version": "gemini-excerpts-v1",
+      "model": "gemini-3.5-flash-lite",
+      "source": "https://www.release.tdnet.info/inbs/140120261217598515.pdf",
+      "attemptedAt": "2026-12-17T10:06:17+00:00",
+      "state": "failed",
+      "error": "irrelevant_output",
+      "retryAfter": 1797588377.0
+    },
+    "3a89799fccde86cd1bb2c7d61e76f02965bc8dfb9a5ebb85c06ed5c0450f50f1": {
+      "hash": "2f254ca0a120f19775e76eb8dcd4c918c6584b16c75aa43fa86bc40986689aa9",
+      "version": "gemini-excerpts-v1",
+      "model": "gemini-3.5-flash-lite",
+      "source": "https://www.release.tdnet.info/inbs/140120261217598520.pdf",
+      "attemptedAt": "2026-12-17T10:06:17+00:00",
+      "state": "failed",
+      "error": "api_http_503",
+      "retryAfter": 1797588377.0
+    },
+    "8268838e6e4e96125c0fa335613caf3f48e186180f374faae7c4938363f2a399": {
+      "hash": "3efcac84faad8233464d23fe8c16dd737bd9de8d844e18b47cb5bede1bfcfe6d",
+      "version": "gemini-excerpts-v1",
+      "model": "gemini-3.5-flash-lite",
+      "source": "https://www.release.tdnet.info/inbs/140120261217598578.pdf",
+      "attemptedAt": "2026-12-17T10:06:17+00:00",
+      "state": "success",
+      "passages": [
+        {
+          "kind": "items",
+          "quote": "一方、お問い 合わせフォームのエラーログにメールアドレスが含まれており、不正なプログラムを通じた 操作の一部はログに記録されないことから、当該情報が閲覧または外部に持ち出された可能 性は否定できない状況です。"
+        }
+      ]
     }
   },
   "requestTimes": [
-    1797394903.0,
-    1797394903.0,
-    1797394903.0,
-    1797394903.0,
-    1797394903.0,
     1797436798.0,
     1797436798.0,
     1797436798.0,
@@ -4662,6 +4691,11 @@
     1797477406.0,
     1797477406.0,
     1797477406.0,
-    1797477406.0
+    1797477406.0,
+    1797501977.0,
+    1797501977.0,
+    1797501977.0,
+    1797501977.0,
+    1797501977.0
   ]
 }
