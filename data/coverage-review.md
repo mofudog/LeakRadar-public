@@ -1,15 +1,15 @@
 # 収集候補の確認状況
 
-確認日時: 2026-12-17T16:38:24+00:00
+確認日時: 2026-12-17T21:17:14+00:00
 
 記事単位の件数です。未掲載事故数・企業数ではありません。元の候補と理由は削除せず保存します。
 
 - 掲載済み: 7件
 - 同一事案の別記事: 2件
 - 掲載対象外: 9件
-- 取得失敗: 133件
+- 取得失敗: 132件
 - 公式発表の発見待ち: 607件
-- 内容確認が必要: 633件
+- 内容確認が必要: 640件
 - 未処理: 0件
 - 再確認が必要: 17件
 
@@ -135,6 +135,16 @@
 
 - 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://sonybank.jp/info/2026/1217-02.html>
 
+### ECサイト「Just MyShop」で個人情報流出の可能性 - ジャストシステム
+
+内容確認が必要 / 報道・公表日: 2026-12-17
+
+<https://www.security-next.com/194213>
+
+自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
+
+- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.justsystems.com/jp/>
+
 ### 当社グループサービスへの不正アクセスに関するお知らせ（第一報）
 
 内容確認が必要 / 報道・公表日: 2026-12-17
@@ -173,7 +183,7 @@
 
 自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
 
-- 取得結果: HTTPError: HTTP Error 503: Service Temporarily Unavailable / <https://tower.jp/information>
+- 取得結果: HTTPError: HTTP Error 403: Forbidden / <https://tower.jp/information>
 
 ### 漏えい公表55件の最多侵入口はWeb脆弱性だが企業の懸念では6位 ～ MM総研調査
 
@@ -341,14 +351,14 @@
 
 ### HashiCorp、社内の開発システムとクラウドサービスへの不正アクセス検知　ユーザーに設定や監視の強化呼びかけ
 
-内容確認が必要 / 報道・公表日: 2026-12-15
+取得失敗 / 報道・公表日: 2026-12-15
 
 <https://www.itmedia.co.jp/news/article/2612/15/2000004033/>
 
 自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
 
+- 取得結果: HTTPError: HTTP Error 403: Forbidden / <https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-11-2026/78844>
 - 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.publickey1.jp/blog/26/hashicorp_1.html>
-- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-11-2026/78844>
 
 ### 1Passwordに不正アクセス　18年使う筆者が「乗り換えない」理由と、本当に怖い点
 
@@ -368,8 +378,8 @@
 
 自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
 
-- 取得結果: ValueError: Article encoding could not be read reliably / <https://www.rakuten-sec.co.jp/web/info/info20261124-04.html>
 - 取得結果: ValueError: Article encoding could not be read reliably / <https://www.rakuten-sec.co.jp/web/info/info20261204-02.html>
+- 取得結果: ValueError: Article encoding could not be read reliably / <https://www.rakuten-sec.co.jp/web/info/info20261124-04.html>
 
 ### ANA会員サービス再開、初回はキャッシュクリア必要　不正アクセス検知で12日から停止
 
@@ -413,14 +423,14 @@
 
 ### Wantedly不正アクセス第3報、盗まれた認証情報はGitHubにも　じゃらんnet・NTT西・国税庁の現在地
 
-取得失敗 / 報道・公表日: 2026-12-15
+内容確認が必要 / 報道・公表日: 2026-12-15
 
 <https://innovatopia.jp/cyber-security/cyber-security-news/123074/>
 
 自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
 
-- 取得結果: HTTPError: HTTP Error 403: Forbidden / <https://www.nta.go.jp/files/000047321.pdf>
-- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.npa.go.jp/bureau/cyber/countermeasures/phishing.html>
+- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://times.abema.tv/articles/-/10297314>
+- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://dsk.ne.jp/news/jalan_data_breach_20271214.html>
 - 取得結果: Remaining official links deferred by the per-run/per-article limit / <https://innovatopia.jp/cyber-security/cyber-security-news/123074/>
 
 ### トレンドマイクロ、「.NET Framework」の脆弱性「NemesIIS」を悪用した攻撃でパートナーポータルの情報一部漏えいを発表　
@@ -451,10 +461,10 @@
 
 自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
 
-- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.hitomile.co.jp/topics/20261214_notice.html>
 - 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.justmyshop.com/top/info/info_2026121401.html>
 - 取得結果: HTTPError: HTTP Error 403: Forbidden / <https://www.kakuyasu.co.jp/corporate/20261214_information/index.html>
 - 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.m2ri.jp/release/detail.html?id=751>
+- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.hitomile.co.jp/topics/20261214_notice.html>
 
 ### トレンドマイクロもNemesIISで情報漏えい　自己増殖するワーム「Autohunt」も出現
 
@@ -1051,7 +1061,7 @@
 
 自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
 
-- 取得結果: HTTPError: HTTP Error 503: Service Unavailable / <https://www.montbell.jp/>
+- 取得結果: URLError: <urlopen error timed out> / <https://www.montbell.jp/>
 
 ### 看護部の問い合わせフォームで個人情報が流出 - 広南病院
 
@@ -2131,14 +2141,14 @@
 
 ### 「ZOZOTOWN」開発環境に不正アクセス、本番からコピーした過去データ漏えい　最大約594万人分の注文情報など
 
-取得失敗 / 報道・公表日: 2026-11-30
+内容確認が必要 / 報道・公表日: 2026-11-30
 
 <https://www.itmedia.co.jp/news/article/2611/30/2000003547/>
 
 自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
 
+- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://zozo.jp/news/article/501/>
 - 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://corp.zozo.com/information/20261127-029115/>
-- 取得結果: HTTPError: HTTP Error 403: Forbidden / <https://zozo.jp/news/article/501/>
 
 ### 楽天証券の情報漏えい、パスワード流出なしでも警戒すべき理由と「今すぐやるべき4つの対策」
 
@@ -2148,8 +2158,8 @@
 
 自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
 
-- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.antiphishing.jp/news/alert/sec_20261117.html>
 - 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.rakuten-sec.co.jp/web/security/account_lock/>
+- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.antiphishing.jp/news/alert/sec_20261117.html>
 
 ### NHK文化センター、受講者約121万人分の個人情報漏えい　不正アクセスでサイト停止
 
@@ -5076,6 +5086,26 @@
 
 - 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.yakult.co.jp/>
 
+### 不正アクセスによる個人情報漏えいに関するお詫びとお知らせ（第3報）
+
+内容確認が必要 / 報道・公表日: 2026-11-06
+
+<https://www.release.tdnet.info/inbs/140120261106567372.pdf>
+
+自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
+
+- 取得結果: HTTP Error 404: Not Found / <https://www.release.tdnet.info/inbs/140120261106567372.pdf>
+
+### 当社グループの業務システムへの不正アクセスによる個人情報漏えいに関するお知らせとお詫び（第２報）
+
+内容確認が必要 / 報道・公表日: 2026-11-06
+
+<https://www.release.tdnet.info/inbs/140120261106566814.pdf>
+
+自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
+
+- 取得結果: HTTP Error 404: Not Found / <https://www.release.tdnet.info/inbs/140120261106566814.pdf>
+
 ### （訂正）当社連結子会社が提供する「アララメッセージ」への不正アクセスによる情報流出およびサービス停止について（第３報）の一部訂正について
 
 内容確認が必要 / 報道・公表日: 2026-11-06
@@ -5337,6 +5367,36 @@
 自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
 
 - 取得結果: HTTP Error 404: Not Found / <https://www.release.tdnet.info/inbs/140120261105565152.pdf>
+
+### （経過報告）当社サーバーへの不正アクセスに関するお知らせ（第３報）およびサービスの再開について
+
+内容確認が必要 / 報道・公表日: 2026-11-05
+
+<https://www.release.tdnet.info/inbs/140120261105565350.pdf>
+
+自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
+
+- 取得結果: HTTP Error 404: Not Found / <https://www.release.tdnet.info/inbs/140120261105565350.pdf>
+
+### 連結子会社のメール配信サービス提供元への不正アクセスによるメールアドレスの漏えいに関するお知らせ
+
+内容確認が必要 / 報道・公表日: 2026-11-05
+
+<https://www.release.tdnet.info/inbs/140120261105565832.pdf>
+
+自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
+
+- 取得結果: HTTP Error 404: Not Found / <https://www.release.tdnet.info/inbs/140120261105565832.pdf>
+
+### 当社委託先のメール配信サービスへの不正アクセスによる個人情報漏えいに関するお知らせ（第２報）
+
+内容確認が必要 / 報道・公表日: 2026-11-05
+
+<https://www.release.tdnet.info/inbs/140120261105566324.pdf>
+
+自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
+
+- 取得結果: HTTP Error 404: Not Found / <https://www.release.tdnet.info/inbs/140120261105566324.pdf>
 
 ### ロードサービス向け業務システムを手がけるプレステージ・コアソリューション、不正アクセスで最大550万件の情報漏えい　ソニー損保、ENEOSカーリースなどの事業者に影響
 
