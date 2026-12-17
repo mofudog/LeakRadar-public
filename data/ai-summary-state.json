@@ -94,20 +94,20 @@
       "retryAfter": 1795772019.0
     },
     "0ebf3280292ae21f2fd6dbcd28c63164d26abc79e3eaa22662dfb434971f3b42": {
-      "hash": "88bccf2ac6dc56de53aa490e09b2735e1247cf724bfbc93383d23b85f8b710a7",
+      "hash": "d0b45108fe048779e183f6a7dfaec8faeaef7fcac87dec39b0d0a2de49cb8272",
       "version": "gemini-excerpts-v1",
       "model": "gemini-3.5-flash-lite",
       "source": "https://coconala.com/news/1391",
-      "attemptedAt": "2026-11-26T00:23:30+00:00",
+      "attemptedAt": "2026-12-17T03:16:46+00:00",
       "state": "success",
       "passages": [
         {
           "kind": "audience",
-          "quote": "「ココナラスキルマーケット」に履歴書・職務経歴書を登録された会員様の一部"
+          "quote": "(1) 対象者:「ココナラスキルマーケット」に履歴書・職務経歴書を登録された会員様の一部 ※なお、エージェント事業をはじめとして、本件Webサイト以外の当社が運営するサービス・サイトへの影響はございません。"
         },
         {
           "kind": "scale",
-          "quote": "件数:履歴書449件、職務経歴書関連書類1,845件"
+          "quote": "(2) 件数:履歴書449件、職務経歴書関連書類1,845件 ※クレジットカード情報、各種パスワードをはじめとする上記以外の情報については、今回の不正アクセスの対象とはなっていないことを確認しております。"
         }
       ]
     },
@@ -2715,10 +2715,10 @@
       "version": "gemini-excerpts-v1",
       "model": "gemini-3.5-flash-lite",
       "source": "https://www.tkc.jp/news/2026/20261102_2/",
-      "attemptedAt": "2026-11-25T15:38:58+00:00",
+      "attemptedAt": "2026-12-17T03:16:46+00:00",
       "state": "failed",
       "error": "api_http_503",
-      "retryAfter": 1795707538.0
+      "retryAfter": 1797563806.0
     },
     "c064f98d2ae56c2ae691635d607d57bf2b2bb1492d8846b818c3a296a4036e22": {
       "hash": "08544c8a72aa7b3d9a16e5a02601d21466e38f0793d239a6fbd2662280fdfa84",
@@ -2772,10 +2772,18 @@
       "version": "gemini-excerpts-v1",
       "model": "gemini-3.5-flash-lite",
       "source": "https://www.tkc.jp/news/2026/20261104/",
-      "attemptedAt": "2026-11-25T15:38:58+00:00",
-      "state": "failed",
-      "error": "api_http_503",
-      "retryAfter": 1795707538.0
+      "attemptedAt": "2026-12-17T03:16:46+00:00",
+      "state": "success",
+      "passages": [
+        {
+          "kind": "items",
+          "quote": "その後のアララ株式会社の調査により、漏えいしたのはメールアドレスのみであり、メール本文、マイナンバー、市町村への申請情報等のその他の情報は漏えいしていないことが確認されました。"
+        },
+        {
+          "kind": "scale",
+          "quote": "同社から当社のシステムを利用するお客さまのメールアドレスが最大223万812件外部に漏えいしたとの報告を受けています。"
+        }
+      ]
     },
     "82ef2a75cbc352eab97c781e3c87871fa5563ac4a226c5ff83257d80505b7680": {
       "hash": "b51a884ff4d645c2c3a35665a81616100f035da87c437745ef1efdf9b3f0d832",
@@ -3598,10 +3606,18 @@
       "version": "gemini-excerpts-v1",
       "model": "gemini-3.5-flash-lite",
       "source": "https://www.release.tdnet.info/inbs/140120261124585501.pdf",
-      "attemptedAt": "2026-11-25T15:38:58+00:00",
-      "state": "failed",
-      "error": "api_http_503",
-      "retryAfter": 1795707538.0
+      "attemptedAt": "2026-12-17T03:16:46+00:00",
+      "state": "success",
+      "passages": [
+        {
+          "kind": "items",
+          "quote": "(1)ご利用者様の情報 人数:58,510人 項目:氏名、電話番号、メールアドレス、住所、生年月日、性別 (これらのうち、いずれかを含む情報)"
+        },
+        {
+          "kind": "scale",
+          "quote": "(1)ご利用者様の情報 人数:58,510人 項目:氏名、電話番号、メールアドレス、住所、生年月日、性別 (これらのうち、いずれかを含む情報) (2)LINE公式アカウントの友だち情報 人数:116,518人"
+        }
+      ]
     },
     "29e90c0bc28e5b8dec030e41f28f3880aa2d5c3550a76f24c4c57a1e98ace243": {
       "hash": "8eb1a7ad929339928d6cddbf09d1e2b9b221a64946f024a3701ccbe860fc74ec",
@@ -4615,6 +4631,15 @@
       "state": "failed",
       "error": "irrelevant_output",
       "retryAfter": 1797548724.0
+    },
+    "f7b9750dd9faaf21019c75b9d5930f90cfd588853c4bf581ee4f512b9ae7ccd2": {
+      "hash": "26218d0ab906a81f6738abf1e8eca047e9588fc1f6926d9310a953ef916b818c",
+      "version": "gemini-excerpts-v1",
+      "model": "gemini-3.5-flash-lite",
+      "source": "https://www.ctc-g.co.jp/news/release/20261216-02206.html",
+      "attemptedAt": "2026-12-17T03:16:46+00:00",
+      "state": "success",
+      "passages": []
     }
   },
   "requestTimes": [
@@ -4632,6 +4657,11 @@
     1797462324.0,
     1797462324.0,
     1797462324.0,
-    1797462324.0
+    1797462324.0,
+    1797477406.0,
+    1797477406.0,
+    1797477406.0,
+    1797477406.0,
+    1797477406.0
   ]
 }
