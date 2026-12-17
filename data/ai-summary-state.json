@@ -88,10 +88,10 @@
       "version": "gemini-excerpts-v1",
       "model": "gemini-3.5-flash-lite",
       "source": "https://central-con.co.jp/news/%e5%bd%93%e7%a4%be%e3%82%b3%e3%83%bc%e3%83%9d%e3%83%ac%e3%83%bc%e3%83%88%e3%82%b5%e3%82%a4%e3%83%88%e3%81%b8%e3%81%ae%e4%b8%8d%e6%ad%a3%e3%82%a2%e3%82%af%e3%82%bb%e3%82%b9%e3%81%ab%e9%96%a2%e3%81%99/",
-      "attemptedAt": "2026-11-26T09:33:39+00:00",
+      "attemptedAt": "2026-12-17T16:38:24+00:00",
       "state": "failed",
-      "error": "api_http_503",
-      "retryAfter": 1795772019.0
+      "error": "irrelevant_output",
+      "retryAfter": 1797611904.0
     },
     "0ebf3280292ae21f2fd6dbcd28c63164d26abc79e3eaa22662dfb434971f3b42": {
       "hash": "d0b45108fe048779e183f6a7dfaec8faeaef7fcac87dec39b0d0a2de49cb8272",
@@ -116,10 +116,10 @@
       "version": "gemini-excerpts-v1",
       "model": "gemini-3.5-flash-lite",
       "source": "https://contents.xj-storage.jp/xcontents/AS00463/e2f21951/695f/4a06/9479/dab1be29f32e/20260806085229423s.pdf",
-      "attemptedAt": "2026-11-26T09:33:39+00:00",
+      "attemptedAt": "2026-12-17T16:38:24+00:00",
       "state": "failed",
       "error": "ungrounded_output",
-      "retryAfter": 1795772019.0
+      "retryAfter": 1797611904.0
     },
     "3d6a7d4f54e6fd3d1d82084c0b41b071e0dce868ff754b8e37717146d9e38e78": {
       "hash": "6e9fb210921c44298299f1770137a5f561d7421594d69801068529a5b56cf060",
@@ -1424,10 +1424,10 @@
       "version": "gemini-excerpts-v1",
       "model": "gemini-3.5-flash-lite",
       "source": "https://www.seicomart.co.jp/images/top/pdf/202610051430.pdf",
-      "attemptedAt": "2026-11-26T00:23:30+00:00",
+      "attemptedAt": "2026-12-17T16:38:24+00:00",
       "state": "failed",
-      "error": "ungrounded_output",
-      "retryAfter": 1795739010.0
+      "error": "irrelevant_count",
+      "retryAfter": 1797611904.0
     },
     "ef8640329ed184827a45e3e2f2ff15f15b6898b6f60c51c8fad07ac941124995": {
       "hash": "dba820355ffeada2c9d57fd0ace5498c7bc32716927e5d59c3339df2feb81d12",
@@ -4674,14 +4674,27 @@
           "quote": "一方、お問い 合わせフォームのエラーログにメールアドレスが含まれており、不正なプログラムを通じた 操作の一部はログに記録されないことから、当該情報が閲覧または外部に持ち出された可能 性は否定できない状況です。"
         }
       ]
+    },
+    "44f2036293809a4efb6df25b854ed6057ac361aa526e39a160fef4c23e2aef5d": {
+      "hash": "28b552f1798fabb522f045e9dc0463ee9e4afe8c7541c2350a08769358c43460",
+      "version": "gemini-excerpts-v1",
+      "model": "gemini-3.5-flash-lite",
+      "source": "https://koseholdings.co.jp/ja/kose/",
+      "attemptedAt": "2026-12-17T16:38:24+00:00",
+      "state": "success",
+      "passages": []
+    },
+    "6a91e4384725431dddfaf63a551a1e60cb6ff945aee5898a33b3fcce8fd26148": {
+      "hash": "0a3afc19517ca0761d89ca7f8d1f14bc78807e52e13a2ba7025779f1fd99e06a",
+      "version": "gemini-excerpts-v1",
+      "model": "gemini-3.5-flash-lite",
+      "source": "https://wantedlyinc.com/notice/4.html",
+      "attemptedAt": "2026-12-17T16:38:24+00:00",
+      "state": "success",
+      "passages": []
     }
   },
   "requestTimes": [
-    1797436798.0,
-    1797436798.0,
-    1797436798.0,
-    1797436798.0,
-    1797436798.0,
     1797462324.0,
     1797462324.0,
     1797462324.0,
@@ -4696,6 +4709,11 @@
     1797501977.0,
     1797501977.0,
     1797501977.0,
-    1797501977.0
+    1797501977.0,
+    1797525504.0,
+    1797525504.0,
+    1797525504.0,
+    1797525504.0,
+    1797525504.0
   ]
 }
