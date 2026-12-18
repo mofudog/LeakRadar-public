@@ -1,13 +1,13 @@
 {
   "status": "partial",
-  "lastAttemptAt": "2026-12-18T06:39:40+00:00",
+  "lastAttemptAt": "2026-12-18T13:56:08+00:00",
   "lastSuccessAt": null,
-  "lastPartialSuccessAt": "2026-12-18T06:39:40+00:00",
-  "successfulFetches": 563,
-  "failedFetches": 137,
-  "changedReviewedSources": 134,
-  "automaticAnnouncements": 488,
-  "watchedDocumentCount": 646,
+  "lastPartialSuccessAt": "2026-12-18T13:56:08+00:00",
+  "successfulFetches": 571,
+  "failedFetches": 136,
+  "changedReviewedSources": 135,
+  "automaticAnnouncements": 493,
+  "watchedDocumentCount": 653,
   "watchedIndexCount": 52,
   "schedule": "毎時（GitHub Actionsの遅延・停止があり得ます）",
   "errors": [
@@ -222,6 +222,10 @@
     {
       "url": "https://www.release.tdnet.info/inbs/140120261020553707.pdf",
       "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://www.anatc.com/pressroom/20260904_01/",
+      "error": "<urlopen error timed out>"
     },
     {
       "url": "https://www.release.tdnet.info/inbs/140120261021554017.pdf",
@@ -484,10 +488,6 @@
       "error": "HTTP Error 404: Not Found"
     },
     {
-      "url": "https://meitetsu-pm.co.jp/news/1542/",
-      "error": "HTTP Error 503: Service Unavailable"
-    },
-    {
       "url": "https://minkabu.co.jp/20261106_4174/",
       "error": "HTTP Error 403: Forbidden"
     },
@@ -497,10 +497,6 @@
     },
     {
       "url": "https://www.daiki-suisan.co.jp/files/optionallink/00000175_file.pdf",
-      "error": "HTTP Error 404: Not Found"
-    },
-    {
-      "url": "https://www.tochigibank.co.jp/showimage/pdf?fileNo=3672",
       "error": "HTTP Error 404: Not Found"
     },
     {
@@ -565,16 +561,16 @@
   "cloudRun": true,
   "retentionStart": "2023-12-18",
   "newsDiscovery": {
-    "lastAttemptAt": "2026-12-18T06:39:40+00:00",
+    "lastAttemptAt": "2026-12-18T13:56:08+00:00",
     "feedCount": 9,
     "successfulFeeds": 9,
-    "successfulArchivePages": 2,
-    "newsCandidates": 2096,
+    "successfulArchivePages": 1,
+    "newsCandidates": 2099,
     "newsArticlesChecked": 70,
     "deferredNewsArticles": 0,
-    "officialFetches": 100,
-    "confirmedOfficialAnnouncements": 559,
-    "pendingNewsArticles": 1320,
+    "officialFetches": 79,
+    "confirmedOfficialAnnouncements": 566,
+    "pendingNewsArticles": 1314,
     "skippedReviewedArticles": 25,
     "archiveCursors": {
       "Security NEXT 月別記事": [
@@ -617,35 +613,35 @@
       ]
     },
     "tdnet": {
-      "lastAttemptAt": "2026-12-18T06:42:34+00:00",
-      "listPagesChecked": 5,
+      "lastAttemptAt": "2026-12-18T13:59:08+00:00",
+      "listPagesChecked": 6,
       "documentsChecked": 20,
       "pendingListPages": 0,
-      "pendingDocuments": 109
+      "pendingDocuments": 111
     }
   },
   "automaticSummaries": {
-    "ready": 95,
-    "partial": 219,
-    "pending": 221,
-    "fetchFailed": 108
+    "ready": 96,
+    "partial": 222,
+    "pending": 222,
+    "fetchFailed": 107
   },
   "aiSummary": {
     "status": "active",
     "model": "gemini-3.5-flash-lite",
     "requestsThisRun": 5,
     "requestsLast24Hours": 25,
-    "cachedSources": 157,
-    "acceptedSources": 2,
-    "noMatchingSources": 0,
-    "failedSources": 3,
-    "deferredSources": 143,
+    "cachedSources": 159,
+    "acceptedSources": 0,
+    "noMatchingSources": 3,
+    "failedSources": 2,
+    "deferredSources": 147,
     "lastError": "ungrounded_output",
     "dailySafetyLimit": 100,
     "runSafetyLimit": 5
   },
   "sourceRecovery": {
-    "fetches": 6,
+    "fetches": 5,
     "linkedDocuments": 14,
     "matchedAlternatives": 0,
     "pending": 4,
@@ -660,14 +656,14 @@
   "coverageReport": "data/coverage-report.json",
   "candidateTriageCounts": {
     "out_of_scope": 9,
-    "needs_source_lookup": 611,
+    "needs_source_lookup": 613,
     "reopened": 17,
-    "fetch_failed": 132,
+    "fetch_failed": 131,
     "covered": 7,
-    "needs_review": 651,
+    "needs_review": 646,
     "duplicate": 2
   },
   "reviewBoard": "data/coverage-review.md",
-  "unresolvedNewsCandidates": 1411,
+  "unresolvedNewsCandidates": 1407,
   "deferredNewsCandidates": 0
 }
