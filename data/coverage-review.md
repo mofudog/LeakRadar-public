@@ -1,19 +1,69 @@
 # 収集候補の確認状況
 
-確認日時: 2026-12-17T21:17:14+00:00
+確認日時: 2026-12-18T00:46:47+00:00
 
 記事単位の件数です。未掲載事故数・企業数ではありません。元の候補と理由は削除せず保存します。
 
 - 掲載済み: 7件
 - 同一事案の別記事: 2件
 - 掲載対象外: 9件
-- 取得失敗: 132件
-- 公式発表の発見待ち: 607件
-- 内容確認が必要: 640件
+- 取得失敗: 139件
+- 公式発表の発見待ち: 611件
+- 内容確認が必要: 639件
 - 未処理: 0件
 - 再確認が必要: 17件
 
 ## 確認待ち
+
+### NHK文化センターに不正アクセス、受講者 約121万人の情報が漏えい
+
+公式発表の発見待ち / 報道・公表日: 2026-12-18
+
+<https://scan.netsecurity.ne.jp/article/2026/12/18/57096.html>
+
+自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
+
+- 取得結果: No direct official announcement link found / <https://scan.netsecurity.ne.jp/article/2026/12/18/57096.html>
+
+### 日本漢字能力検定協会「団体向けWeb書籍注文サイト」委託先に不正アクセス、サービスを一時停止
+
+公式発表の発見待ち / 報道・公表日: 2026-12-18
+
+<https://scan.netsecurity.ne.jp/article/2026/12/18/57095.html>
+
+自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
+
+- 取得結果: No direct official announcement link found / <https://scan.netsecurity.ne.jp/article/2026/12/18/57095.html>
+
+### 東京都建設局第六建設事務所で事業に関する問い合わせの回答を誤送信
+
+公式発表の発見待ち / 報道・公表日: 2026-12-18
+
+<https://scan.netsecurity.ne.jp/article/2026/12/18/57094.html>
+
+自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
+
+- 取得結果: No direct official announcement link found / <https://scan.netsecurity.ne.jp/article/2026/12/18/57094.html>
+
+### コンタクトレンズ注文サービス「ClickMiru」に不正アクセス、一部顧客の情報が漏えいした可能性
+
+公式発表の発見待ち / 報道・公表日: 2026-12-18
+
+<https://scan.netsecurity.ne.jp/article/2026/12/18/57093.html>
+
+自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
+
+- 取得結果: No direct official announcement link found / <https://scan.netsecurity.ne.jp/article/2026/12/18/57093.html>
+
+### 当社グループサービスへの不正アクセスに関するお知らせ（第二報）
+
+内容確認が必要 / 報道・公表日: 2026-12-18
+
+<https://www.release.tdnet.info/inbs/140120261217598881.pdf>
+
+自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
+
+- 取得結果: PDF metadata needs review: publisher=True, date=False, title=True / <https://www.release.tdnet.info/inbs/140120261217598881.pdf>
 
 ### 名鉄観光サービスに不正アクセス、パスポート番号など最大約400万件が漏えいの可能性
 
@@ -65,7 +115,7 @@
 
 - 取得結果: No direct official announcement link found / <https://scan.netsecurity.ne.jp/article/2026/12/17/57075.html>
 
-### \[ITmedia エンタープライズ\] 情報漏えい多発でECサイトの「退会手続き」は増えたのか　32社のデータで検証
+### 情報漏えい多発でECサイトの「退会手続き」は増えたのか　32社のデータで検証
 
 内容確認が必要 / 報道・公表日: 2026-12-17
 
@@ -293,8 +343,8 @@
 
 自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
 
-- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.trendmicro.com/ja_jp/about/announce/announces-20261215-01.html>
 - 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerabilities-impacting-aspnet-and-net-framework-require-immediate-patching>
+- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.trendmicro.com/ja_jp/about/announce/announces-20261215-01.html>
 
 ### コロプラ、ジョーシスの認証情報悪用でファイル名146件流出　StageCrewも別システムに不正アクセス
 
@@ -468,17 +518,13 @@
 
 ### トレンドマイクロもNemesIISで情報漏えい　自己増殖するワーム「Autohunt」も出現
 
-内容確認が必要 / 報道・公表日: 2026-12-15
+取得失敗 / 報道・公表日: 2026-12-15
 
 <https://innovatopia.jp/cyber-security/cyber-security-news/123109/>
 
 自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
 
-- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.trendmicro.com/ja_jp/about/announce/announces-20261215-01.html>
-- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.trendmicro.com/ja_jp/business.html>
-- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.eset.com/jp/>
-- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://msrc.microsoft.com/update-guide>
-- 取得結果: Remaining official links deferred by the per-run/per-article limit / <https://innovatopia.jp/cyber-security/cyber-security-news/123109/>
+- 取得結果: HTTPError: HTTP Error 415: Unsupported Media Type / <https://innovatopia.jp/cyber-security/cyber-security-news/123109/>
 
 ### 多発する企業への不正アクセス、だが約6割は自社の対策が不十分と感じる～トビラシステムズ調査　
 
@@ -1954,8 +2000,8 @@
 
 自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
 
+- 取得結果: HTTPError: HTTP Error 404: Not Found / <https://www.rokkatei.co.jp/news/info/20261121-25796/>
 - 取得結果: ValueError: Article encoding could not be read reliably / <https://www.rakuten-sec.co.jp/web/info/info20261124-04.html>
-- 取得結果: TimeoutError: The read operation timed out / <https://www.rokkatei.co.jp/news/info/20261121-25796/>
 
 ### IIJ、ISP向けメールシステムに不正アクセス　メアドとパスワード最大30万件超漏えいか
 
@@ -1975,8 +2021,8 @@
 
 自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
 
-- 取得結果: HTTPError: HTTP Error 403: Forbidden / <https://www.cybersecuritydive.com/>
 - 取得結果: HTTPError: HTTP Error 403: Forbidden / <https://www.cybersecuritydive.com/news/sap-investigates-attack-source-code/875820/>
+- 取得結果: HTTPError: HTTP Error 403: Forbidden / <https://www.cybersecuritydive.com/>
 
 ### コミュニティサイトで登録情報の改ざんや情報流出 - ミツカン
 
@@ -2173,14 +2219,23 @@
 
 ### ニューバランスジャパン、KARTE経由で顧客情報最大約374万件が漏えい　メールアドレスは約12万件
 
-内容確認が必要 / 報道・公表日: 2026-11-30
+取得失敗 / 報道・公表日: 2026-11-30
 
 <https://innovatopia.jp/cyber-security/cyber-security-news/121835/>
 
 自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
 
-- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://plaid.co.jp/notice/202611-faq/>
-- 取得結果: Remaining official links deferred by the per-run/per-article limit / <https://innovatopia.jp/cyber-security/cyber-security-news/121835/>
+- 取得結果: HTTPError: HTTP Error 415: Unsupported Media Type / <https://innovatopia.jp/cyber-security/cyber-security-news/121835/>
+
+### 15件のMS 365アカウントに不正アクセス - 内閣府
+
+取得失敗 / 報道・公表日: 2026-11-30
+
+<https://www.security-next.com/193490>
+
+自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
+
+- 取得結果: URLError: <urlopen error \[SSL: CERTIFICATE_VERIFY_FAILED\] certificate verify failed: unable to get local issue / <https://www.ogb.go.jp/>
 
 ### IIJのISP向けメール基盤に不正アクセス、メールアドレスとパスワード最大約31万件が漏えいの可能性
 
@@ -2387,15 +2442,13 @@
 
 ### みずほ銀行、KARTE経由で顧客管理番号最大33,224件が漏えい　3メガバンクすべてが公表
 
-内容確認が必要 / 報道・公表日: 2026-11-27
+取得失敗 / 報道・公表日: 2026-11-27
 
 <https://innovatopia.jp/cyber-security/cyber-security-news/121675/>
 
 自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
 
-- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.mizuhobank.co.jp/release/index.html>
-- 取得結果: ValueError: PDF metadata needs review: publisher=True, date=False, title=True / <https://www.smbc.co.jp/news/pdf/j20261120_01.pdf>
-- 取得結果: Remaining official links deferred by the per-run/per-article limit / <https://innovatopia.jp/cyber-security/cyber-security-news/121675/>
+- 取得結果: HTTPError: HTTP Error 415: Unsupported Media Type / <https://innovatopia.jp/cyber-security/cyber-security-news/121675/>
 
 ### 化粧品通販サイトに不正アクセス - 個人情報流出の可能性
 
@@ -2409,28 +2462,23 @@
 
 ### KARTE、契約を終えた企業のデータも漏えい　Peach最大約944万件、アテニアは利用終了から約7年半
 
-内容確認が必要 / 報道・公表日: 2026-11-27
+取得失敗 / 報道・公表日: 2026-11-27
 
 <https://innovatopia.jp/cyber-security/cyber-security-news/121698/>
 
 自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
 
-- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://offers.jp/notice_karte_incident>
-- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.ppc.go.jp/personalinfo/legal/guidelines_tsusoku/>
-- 取得結果: Remaining official links deferred by the per-run/per-article limit / <https://innovatopia.jp/cyber-security/cyber-security-news/121698/>
+- 取得結果: HTTPError: HTTP Error 415: Unsupported Media Type / <https://innovatopia.jp/cyber-security/cyber-security-news/121698/>
 
 ### GMOペパボ「ロリポップ！」に不正アクセス、顧客情報516,564件が漏えい　平文保存のパスワードも
 
-内容確認が必要 / 報道・公表日: 2026-11-27
+取得失敗 / 報道・公表日: 2026-11-27
 
 <https://innovatopia.jp/cyber-security/cyber-security-news/121696/>
 
 自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
 
-- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://muumuu-domain.com/information/news/5974>
-- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.soumu.go.jp/main_sosiki/cybersecurity/kokumin/security/business/staff/06/>
-- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://cheatsheetseries.owasp.org/cheatsheets/Password_Storage_Cheat_Sheet.html>
-- 取得結果: Remaining official links deferred by the per-run/per-article limit / <https://innovatopia.jp/cyber-security/cyber-security-news/121696/>
+- 取得結果: HTTPError: HTTP Error 415: Unsupported Media Type / <https://innovatopia.jp/cyber-security/cyber-security-news/121696/>
 
 ### 窃取した認証情報を用いたアカウント乗っ取りも ～「KARTE」不正アクセス調査結果
 
@@ -2877,18 +2925,13 @@
 
 ### 【解説】楽天証券、個人情報約441万件が漏えい　京王電鉄は約1,063万人に可能性、旅券の写し約160万件も
 
-内容確認が必要 / 報道・公表日: 2026-11-24
+取得失敗 / 報道・公表日: 2026-11-24
 
 <https://innovatopia.jp/cyber-security/cyber-security-news/121574/>
 
 自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
 
-- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://news.web.nhk/newsweb/na/nd-20261119de78725>
-- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.nikkei.com/article/DGXZQOUC247GC0U6A121C2000000/>
-- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.watch.impress.co.jp/docs/news/2158909.html>
-- 取得結果: ValueError: Article encoding could not be read reliably / <https://www.rakuten-sec.co.jp/web/info/info20261124-04.html>
-- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.rakuten-sec.co.jp/web/security/account_lock/>
-- 取得結果: Remaining official links deferred by the per-run/per-article limit / <https://innovatopia.jp/cyber-security/cyber-security-news/121574/>
+- 取得結果: HTTPError: HTTP Error 415: Unsupported Media Type / <https://innovatopia.jp/cyber-security/cyber-security-news/121574/>
 
 ### 当社子会社が運用するinfoCMSへの不正アクセスおよびお客様Webサイトの一時停止に関するお知らせ（第1報）
 
@@ -5096,6 +5139,16 @@
 
 - 取得結果: HTTP Error 404: Not Found / <https://www.release.tdnet.info/inbs/140120261106567372.pdf>
 
+### 当社連結子会社が提供する「アララメッセージ」への不正アクセスによる情報流出およびサービス停止について（第３報）
+
+内容確認が必要 / 報道・公表日: 2026-11-06
+
+<https://www.release.tdnet.info/inbs/140120261106568143.pdf>
+
+自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
+
+- 取得結果: HTTP Error 404: Not Found / <https://www.release.tdnet.info/inbs/140120261106568143.pdf>
+
 ### 当社グループの業務システムへの不正アクセスによる個人情報漏えいに関するお知らせとお詫び（第２報）
 
 内容確認が必要 / 報道・公表日: 2026-11-06
@@ -5105,6 +5158,26 @@
 自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
 
 - 取得結果: HTTP Error 404: Not Found / <https://www.release.tdnet.info/inbs/140120261106566814.pdf>
+
+### 当社が提供するサービスにおける不正アクセスに関する補償の対応状況に関するお知らせ
+
+内容確認が必要 / 報道・公表日: 2026-11-06
+
+<https://www.release.tdnet.info/inbs/140120261106567874.pdf>
+
+自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
+
+- 取得結果: HTTP Error 404: Not Found / <https://www.release.tdnet.info/inbs/140120261106567874.pdf>
+
+### 連結子会社GMOインターネット株式会社における不正アクセスに関する補償の対応状況に関するお知らせ
+
+内容確認が必要 / 報道・公表日: 2026-11-06
+
+<https://www.release.tdnet.info/inbs/140120261106568195.pdf>
+
+自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
+
+- 取得結果: HTTP Error 404: Not Found / <https://www.release.tdnet.info/inbs/140120261106568195.pdf>
 
 ### （訂正）当社連結子会社が提供する「アララメッセージ」への不正アクセスによる情報流出およびサービス停止について（第３報）の一部訂正について
 
@@ -11373,8 +11446,17 @@
 
 自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
 
-- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.city.sakai.lg.jp/shisei/koho/hodo/hodoteikyoshiryo/kakohodo/r8/r811/081113_05.html>
 - 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.city.sakai.lg.jp/kurashi/shohi/access_fusei.html>
+
+### メール誤送信、交流会参加学生のメアド流出 - 下関市
+
+内容確認が必要 / 報道・公表日: 2025-07-22
+
+<https://www.security-next.com/172416>
+
+自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
+
+- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.city.shimonoseki.lg.jp/site/kisya/167376.html>
 
 ### 企業担当者向けメールで誤送信、急いで確認表示を無視 - 鳥取ハローワーク
 
