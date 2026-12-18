@@ -2309,14 +2309,14 @@
       "retryAfter": 1797288844.0
     },
     "cbd24c258afb364639941a670e9e1484d89a83f83a9fc29027fd1eee8c54b3bc": {
-      "hash": "80cda9473cd378a5d65e28f34a2b767543d367450df50f20e306397affe2cc2f",
+      "hash": "fc2f99373382b67e9318c84d2f19fc9e3b13dd6505ecc18604899e59136f57eb",
       "version": "gemini-excerpts-v1",
       "model": "gemini-3.5-flash-lite",
       "source": "https://www.tsr-net.co.jp/data/detail/1203305_1527.html",
-      "attemptedAt": "2026-11-27T02:52:16+00:00",
+      "attemptedAt": "2026-12-18T06:39:40+00:00",
       "state": "failed",
       "error": "irrelevant_output",
-      "retryAfter": 1795834336.0
+      "retryAfter": 1797662380.0
     },
     "b84205a23c754bdbeeffd7ffba37c7e6736dbfd649461ad5693c422fe53179a8": {
       "hash": "465b89fbbf1f4da88016d0f7f1fa030a6117ceaaf89f7b19edea1d116754d028",
@@ -2836,16 +2836,16 @@
       "passages": []
     },
     "40ef841a4209f33e3f26c704c2d0d459f2613dff48624842a23c763a98df9286": {
-      "hash": "65b05fb6899d56b6c25cb1ffc282df4610a1eea408d8471182a52882d7104c43",
+      "hash": "41188b0ecda95ebda5d90bde30501eb746fe212122162775bf2f176705b38c9d",
       "version": "gemini-excerpts-v1",
       "model": "gemini-3.5-flash-lite",
       "source": "https://www.rohto.co.jp/news/whatsnew/2026/1106_01",
-      "attemptedAt": "2026-11-06T11:16:51+00:00",
+      "attemptedAt": "2026-12-18T06:39:40+00:00",
       "state": "success",
       "passages": [
         {
           "kind": "items",
-          "quote": "氏名 住所 電話番号 ※対象となる方やデータの内容により、含まれる情報項目は異なります。お客様によっては、上記のうち一部の項目のみに限られる場合があります。"
+          "quote": "(1)顧客管理システムの情報 氏名 住所 電話番号 ※対象となる方やデータの内容により、含まれる情報項目は異なります。お客様によっては、上記のうち一部の項目のみに限られる場合があります。"
         },
         {
           "kind": "scale",
@@ -3705,10 +3705,18 @@
       "version": "gemini-excerpts-v1",
       "model": "gemini-3.5-flash-lite",
       "source": "https://www.attenir.co.jp/news/pdf/news_20261126.pdf",
-      "attemptedAt": "2026-11-27T12:27:08+00:00",
-      "state": "failed",
-      "error": "ungrounded_output",
-      "retryAfter": 1795868828.0
+      "attemptedAt": "2026-12-18T06:39:40+00:00",
+      "state": "success",
+      "passages": [
+        {
+          "kind": "items",
+          "quote": "対象となった情報:  シーケンスID (サイト・アプリ上に表示はなく、当社側がお客様情報管理のために使用している IDで、他者が当該IDのみで個人を識別できるものではありません)  性別  生年月日"
+        },
+        {
+          "kind": "scale",
+          "quote": "対象となるデータ件数: 最大663,481件"
+        }
+      ]
     },
     "6a9102c6bf5a8d47091ff5e909954daed1faf9b8e34e5a0fcbf46170cb034cbe": {
       "hash": "f2b7e3772fe7ac2fdb4fca2b50e86aa07fad931968b7887e65b5986b54d5b296",
@@ -3729,10 +3737,10 @@
       "version": "gemini-excerpts-v1",
       "model": "gemini-3.5-flash-lite",
       "source": "https://www.release.tdnet.info/inbs/140120261127587337.pdf",
-      "attemptedAt": "2026-11-27T12:27:08+00:00",
+      "attemptedAt": "2026-12-18T06:39:40+00:00",
       "state": "failed",
       "error": "ungrounded_output",
-      "retryAfter": 1795868828.0
+      "retryAfter": 1797662380.0
     },
     "109a42947050e47a62e2603c20b5ba0264677cdf4092d724c94daea46527ae0f": {
       "hash": "b76a5d51cb42bf11192bef2b25ab38e9fc240fb819b244c180c7d26e32c0759b",
@@ -4705,14 +4713,19 @@
           "quote": "情報の項目 (現時点で確認されている項目) 氏名、性別、生年月日、メールアドレス、口座番号、一部の振込先情報、取引先メモ"
         }
       ]
+    },
+    "0c35e0fc26c4d27808ef6be464b1b385ef3ce59f2b1d259214e97604be86ea9e": {
+      "hash": "0547ecba7cc31d2b4ad0cbf8dd45f90ce1b79f3156e769741438713a5bd6de01",
+      "version": "gemini-excerpts-v1",
+      "model": "gemini-3.5-flash-lite",
+      "source": "https://www.release.tdnet.info/inbs/140120261218599246.pdf",
+      "attemptedAt": "2026-12-18T06:39:40+00:00",
+      "state": "failed",
+      "error": "irrelevant_count",
+      "retryAfter": 1797662380.0
     }
   },
   "requestTimes": [
-    1797477406.0,
-    1797477406.0,
-    1797477406.0,
-    1797477406.0,
-    1797477406.0,
     1797501977.0,
     1797501977.0,
     1797501977.0,
@@ -4732,6 +4745,11 @@
     1797554807.0,
     1797554807.0,
     1797554807.0,
-    1797554807.0
+    1797554807.0,
+    1797575980.0,
+    1797575980.0,
+    1797575980.0,
+    1797575980.0,
+    1797575980.0
   ]
 }
