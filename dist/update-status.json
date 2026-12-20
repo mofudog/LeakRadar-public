@@ -1,10 +1,10 @@
 {
   "status": "partial",
-  "lastAttemptAt": "2026-12-20T01:02:03+00:00",
+  "lastAttemptAt": "2026-12-20T06:25:00+00:00",
   "lastSuccessAt": null,
-  "lastPartialSuccessAt": "2026-12-20T01:02:03+00:00",
+  "lastPartialSuccessAt": "2026-12-20T06:25:00+00:00",
   "successfulFetches": 563,
-  "failedFetches": 148,
+  "failedFetches": 152,
   "changedReviewedSources": 133,
   "automaticAnnouncements": 496,
   "watchedDocumentCount": 656,
@@ -13,6 +13,22 @@
   "errors": [
     {
       "url": "https://innovatopia.jp/feed/",
+      "error": "HTTPError: HTTP Error 415: Unsupported Media Type"
+    },
+    {
+      "url": "https://innovatopia.jp/cyber-security/cyber-security-news/123269/",
+      "error": "HTTPError: HTTP Error 415: Unsupported Media Type"
+    },
+    {
+      "url": "https://innovatopia.jp/cyber-security/cyber-security-news/123268/",
+      "error": "HTTPError: HTTP Error 415: Unsupported Media Type"
+    },
+    {
+      "url": "https://innovatopia.jp/cyber-security/cyber-security-news/123074/",
+      "error": "HTTPError: HTTP Error 415: Unsupported Media Type"
+    },
+    {
+      "url": "https://innovatopia.jp/cyber-security/cyber-security-news/121788/",
       "error": "HTTPError: HTTP Error 415: Unsupported Media Type"
     },
     {
@@ -609,14 +625,14 @@
   "cloudRun": true,
   "retentionStart": "2023-12-20",
   "newsDiscovery": {
-    "lastAttemptAt": "2026-12-20T01:02:03+00:00",
+    "lastAttemptAt": "2026-12-20T06:25:00+00:00",
     "feedCount": 9,
     "successfulFeeds": 8,
     "successfulArchivePages": 1,
     "newsCandidates": 2104,
-    "newsArticlesChecked": 70,
+    "newsArticlesChecked": 66,
     "deferredNewsArticles": 0,
-    "officialFetches": 63,
+    "officialFetches": 49,
     "confirmedOfficialAnnouncements": 569,
     "pendingNewsArticles": 1319,
     "skippedReviewedArticles": 25,
@@ -661,7 +677,7 @@
       ]
     },
     "tdnet": {
-      "lastAttemptAt": "2026-12-20T01:04:09+00:00",
+      "lastAttemptAt": "2026-12-20T06:27:02+00:00",
       "listPagesChecked": 2,
       "documentsChecked": 20,
       "pendingListPages": 0,
@@ -679,17 +695,17 @@
     "model": "gemini-3.5-flash-lite",
     "requestsThisRun": 5,
     "requestsLast24Hours": 30,
-    "cachedSources": 163,
+    "cachedSources": 165,
     "acceptedSources": 0,
-    "noMatchingSources": 2,
-    "failedSources": 3,
-    "deferredSources": 134,
-    "lastError": "irrelevant_count",
+    "noMatchingSources": 0,
+    "failedSources": 5,
+    "deferredSources": 130,
+    "lastError": "api_http_503",
     "dailySafetyLimit": 100,
     "runSafetyLimit": 5
   },
   "sourceRecovery": {
-    "fetches": 4,
+    "fetches": 5,
     "linkedDocuments": 15,
     "matchedAlternatives": 1,
     "pending": 4,
@@ -706,9 +722,9 @@
     "out_of_scope": 9,
     "needs_source_lookup": 612,
     "reopened": 17,
-    "fetch_failed": 135,
+    "fetch_failed": 138,
     "covered": 7,
-    "needs_review": 653,
+    "needs_review": 650,
     "duplicate": 2
   },
   "reviewBoard": "data/coverage-review.md",
