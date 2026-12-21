@@ -1,15 +1,15 @@
 # 収集候補の確認状況
 
-確認日時: 2026-12-21T08:59:07+00:00
+確認日時: 2026-12-21T19:01:16+00:00
 
 記事単位の件数です。未掲載事故数・企業数ではありません。元の候補と理由は削除せず保存します。
 
 - 掲載済み: 7件
 - 同一事案の別記事: 2件
 - 掲載対象外: 9件
-- 取得失敗: 138件
-- 公式発表の発見待ち: 615件
-- 内容確認が必要: 658件
+- 取得失敗: 137件
+- 公式発表の発見待ち: 612件
+- 内容確認が必要: 662件
 - 未処理: 0件
 - 再確認が必要: 17件
 
@@ -119,6 +119,26 @@
 - 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.kitakyushubank.co.jp/portal/information/archive/016831.html>
 - 取得結果: Remaining official links deferred by the per-run/per-article limit / <https://www.itmedia.co.jp/news/article/2612/21/2000004225/>
 
+### 通販サイトで個人情報流出、大半は2013年以前のデータ - ラコステ
+
+内容確認が必要 / 報道・公表日: 2026-12-21
+
+<https://www.security-next.com/194208>
+
+自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
+
+- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.lacoste.jp/important-annoucement>
+
+### JR東の通販サイト「JRE MALL」、最大約15万人分の会員情報漏えい　購入商品や配送先も
+
+内容確認が必要 / 報道・公表日: 2026-12-21
+
+<https://www.itmedia.co.jp/news/article/2612/21/2000004252/>
+
+自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
+
+- 取得結果: ValueError: PDF metadata needs review: publisher=True, date=False, title=True / <https://www.jreast.co.jp/press/2026/20261221_ho02.pdf>
+
 ### えきねっとに不正アクセス、「JRE ID」1万3336人分漏えい　ロッカー予約サイトからも1694人分
 
 内容確認が必要 / 報道・公表日: 2026-12-19
@@ -127,8 +147,8 @@
 
 自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
 
-- 取得結果: ValueError: PDF metadata needs review: publisher=True, date=True, title=True / <https://www.jreast.co.jp/press/2026/20261218_ho02.pdf#_gl=1%2A53e1u9%2A_ga%2AMjA1MzY1MzE0Mi4xNzk3NjU2MDIz%2A_ga_ZDNCJLPMZL%2AczE3OTc2NTYwMjIkbzEkZzEkdDE3OTc2NTYwNTQkajI4JGwwJGgw>
 - 取得結果: ValueError: PDF metadata needs review: publisher=True, date=True, title=True / <https://www.jreast.co.jp/press/2026/20261218_ho01.pdf>
+- 取得結果: ValueError: PDF metadata needs review: publisher=True, date=True, title=True / <https://www.jreast.co.jp/press/2026/20261218_ho02.pdf#_gl=1%2A53e1u9%2A_ga%2AMjA1MzY1MzE0Mi4xNzk3NjU2MDIz%2A_ga_ZDNCJLPMZL%2AczE3OTc2NTYwMjIkbzEkZzEkdDE3OTc2NTYwNTQkajI4JGwwJGgw>
 
 ### インプレスグループで不正アクセス、「CLUB Impress」などの会員情報漏えいの可能性　インプレス、山と渓谷社、リットーミュージックの会員サービスが影響
 
@@ -169,9 +189,10 @@
 
 自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
 
+- 取得結果: ValueError: PDF metadata needs review: publisher=False, date=True, title=True / <https://www.impressholdings.com/pdf.php?neid=950>
+- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.gamebusiness.jp/article/2026/12/18/29225.html>
 - 取得結果: HTTPError: HTTP Error 403: Forbidden / <https://www.ppih.co.jp/pdf/20261218_release.pdf>
 - 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.konami.com/games/corporate/ja/news/notice/20261217/>
-- 取得結果: ValueError: PDF metadata needs review: publisher=False, date=False, title=True / <https://www.nojima.co.jp/wp-content/uploads/2026/12/f18edc97d7e138b81e170d5d83077e63.pdf>
 - 取得結果: Remaining official links deferred by the per-run/per-article limit / <https://innovatopia.jp/cyber-security/cyber-security-news/123326/>
 
 ### NHK文化センターに不正アクセス、受講者 約121万人の情報が漏えい
@@ -632,8 +653,8 @@
 
 自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
 
-- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-11-2026/78844>
 - 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.publickey1.jp/blog/26/hashicorp_1.html>
+- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-11-2026/78844>
 
 ### 1Passwordに不正アクセス　18年使う筆者が「乗り換えない」理由と、本当に怖い点
 
@@ -688,13 +709,13 @@
 
 ### 「カクヤス」通販サイトに不正アクセス、129万件分の個人情報漏えい　「7月のセキュリティテストで発見されなかった不備」突かれ
 
-取得失敗 / 報道・公表日: 2026-12-15
+内容確認が必要 / 報道・公表日: 2026-12-15
 
 <https://www.itmedia.co.jp/news/article/2612/15/2000004023/>
 
 自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
 
-- 取得結果: URLError: <urlopen error timed out> / <https://www.hitomile.co.jp/topics/20261214_notice.html>
+- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.hitomile.co.jp/topics/20261214_notice.html>
 
 ### Wantedly不正アクセス第3報、盗まれた認証情報はGitHubにも　じゃらんnet・NTT西・国税庁の現在地
 
@@ -736,10 +757,10 @@
 
 自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
 
-- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.m2ri.jp/release/detail.html?id=751>
-- 取得結果: URLError: <urlopen error timed out> / <https://www.hitomile.co.jp/topics/20261214_notice.html>
+- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.hitomile.co.jp/topics/20261214_notice.html>
 - 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.justmyshop.com/top/info/info_2026121401.html>
 - 取得結果: HTTPError: HTTP Error 403: Forbidden / <https://www.kakuyasu.co.jp/corporate/20261214_information/index.html>
+- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.m2ri.jp/release/detail.html?id=751>
 
 ### トレンドマイクロもNemesIISで情報漏えい　自己増殖するワーム「Autohunt」も出現
 
@@ -2614,7 +2635,7 @@
 
 自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
 
-- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://sirok.jp/1503>
+- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://offers.jp/notice_karte_incident>
 - 取得結果: Remaining official links deferred by the per-run/per-article limit / <https://www.itmedia.co.jp/news/article/2611/27/2000003517/>
 
 ### みずほ銀行、KARTE経由で顧客管理番号最大33,224件が漏えい　3メガバンクすべてが公表
@@ -12251,6 +12272,16 @@
 - 取得結果: ValueError: PDF metadata needs review: publisher=False, date=True, title=True / <https://www.omltd.co.jp/kanri/output.php?file=news.113.1.pdf&org=>
 - 取得結果: ValueError: PDF metadata needs review: publisher=False, date=True, title=True / <https://www.omltd.co.jp/kanri/output.php?file=news.114.1.pdf&org=>
 
+### DTSグループのSIerにサイバー攻撃 - 情報漏洩の可能性
+
+内容確認が必要 / 報道・公表日: 2025-02-27
+
+<https://www.security-next.com/167680>
+
+自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
+
+- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.dtc.co.jp/zoho_webinar_20261209>
+
 ### 個人情報含むウェブフォームの管理者用URLを誤送信 - 宇都宮大
 
 公式発表の発見待ち / 報道・公表日: 2025-02-27
@@ -14734,36 +14765,6 @@
 自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
 
 - 取得結果: No direct official announcement link found / <https://www.security-next.com/152181>
-
-### 幼稚園教諭がサポート詐欺被害 - ファイルが消失、漏洩した可能性
-
-公式発表の発見待ち / 報道・公表日: 2023-12-21
-
-<https://www.security-next.com/152016>
-
-自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
-
-- 取得結果: No direct official announcement link found / <https://www.security-next.com/152016>
-
-### 千葉県青少年自然の家に不正アクセス - 2021年の脆弱性が未修正
-
-公式発表の発見待ち / 報道・公表日: 2023-12-21
-
-<https://www.security-next.com/152102>
-
-自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
-
-- 取得結果: No direct official announcement link found / <https://www.security-next.com/152102>
-
-### ミニストップ通販サイトで個人情報流出 - データ加工ミスで
-
-公式発表の発見待ち / 報道・公表日: 2023-12-21
-
-<https://www.security-next.com/152141>
-
-自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
-
-- 取得結果: No direct official announcement link found / <https://www.security-next.com/152141>
 
 ## 判断を記録した候補
 
