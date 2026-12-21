@@ -1,13 +1,13 @@
 {
   "status": "partial",
-  "lastAttemptAt": "2026-12-20T22:26:49+00:00",
+  "lastAttemptAt": "2026-12-21T02:10:36+00:00",
   "lastSuccessAt": null,
-  "lastPartialSuccessAt": "2026-12-20T22:26:49+00:00",
-  "successfulFetches": 565,
-  "failedFetches": 145,
+  "lastPartialSuccessAt": "2026-12-21T02:10:36+00:00",
+  "successfulFetches": 564,
+  "failedFetches": 147,
   "changedReviewedSources": 135,
-  "automaticAnnouncements": 497,
-  "watchedDocumentCount": 657,
+  "automaticAnnouncements": 498,
+  "watchedDocumentCount": 658,
   "watchedIndexCount": 52,
   "schedule": "毎時（GitHub Actionsの遅延・停止があり得ます）",
   "errors": [
@@ -182,6 +182,10 @@
     {
       "url": "https://www.rakuten-booksnetwork.co.jp/2026/08/21/unauthorized-access-notice/index.html",
       "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://www.nihon-kotsu.co.jp/news/20260819-3385/",
+      "error": "HTTP Error 503: Service Temporarily Unavailable"
     },
     {
       "url": "https://2nd-rtl.com/news/82023",
@@ -520,6 +524,10 @@
       "error": "HTTP Error 404: Not Found"
     },
     {
+      "url": "https://www.nihon-kotsu.co.jp/news/20261030-3479/",
+      "error": "HTTP Error 503: Service Temporarily Unavailable"
+    },
+    {
       "url": "https://www.rokkatei.co.jp/news/info/20261121-25796/",
       "error": "HTTP Error 404: Not Found"
     },
@@ -597,16 +605,16 @@
   "cloudRun": true,
   "retentionStart": "2023-12-21",
   "newsDiscovery": {
-    "lastAttemptAt": "2026-12-20T22:26:49+00:00",
+    "lastAttemptAt": "2026-12-21T02:10:36+00:00",
     "feedCount": 9,
     "successfulFeeds": 9,
     "successfulArchivePages": 1,
-    "newsCandidates": 2104,
+    "newsCandidates": 2114,
     "newsArticlesChecked": 70,
     "deferredNewsArticles": 0,
-    "officialFetches": 85,
-    "confirmedOfficialAnnouncements": 570,
-    "pendingNewsArticles": 1318,
+    "officialFetches": 72,
+    "confirmedOfficialAnnouncements": 571,
+    "pendingNewsArticles": 1326,
     "skippedReviewedArticles": 25,
     "archiveCursors": {
       "Security NEXT 月別記事": [
@@ -649,35 +657,35 @@
       ]
     },
     "tdnet": {
-      "lastAttemptAt": "2026-12-20T22:29:44+00:00",
+      "lastAttemptAt": "2026-12-21T02:13:19+00:00",
       "listPagesChecked": 2,
       "documentsChecked": 20,
       "pendingListPages": 0,
-      "pendingDocuments": 117
+      "pendingDocuments": 120
     }
   },
   "automaticSummaries": {
     "ready": 95,
     "partial": 219,
-    "pending": 230,
-    "fetchFailed": 115
+    "pending": 231,
+    "fetchFailed": 117
   },
   "aiSummary": {
     "status": "active",
     "model": "gemini-3.5-flash-lite",
     "requestsThisRun": 5,
     "requestsLast24Hours": 25,
-    "cachedSources": 168,
+    "cachedSources": 167,
     "acceptedSources": 0,
     "noMatchingSources": 0,
     "failedSources": 5,
-    "deferredSources": 132,
-    "lastError": "irrelevant_count",
+    "deferredSources": 131,
+    "lastError": "ungrounded_output",
     "dailySafetyLimit": 100,
     "runSafetyLimit": 5
   },
   "sourceRecovery": {
-    "fetches": 6,
+    "fetches": 4,
     "linkedDocuments": 14,
     "matchedAlternatives": 0,
     "pending": 4,
@@ -692,14 +700,14 @@
   "coverageReport": "data/coverage-report.json",
   "candidateTriageCounts": {
     "out_of_scope": 9,
-    "needs_source_lookup": 611,
+    "needs_source_lookup": 618,
     "reopened": 17,
-    "fetch_failed": 134,
+    "fetch_failed": 135,
     "covered": 7,
-    "needs_review": 655,
+    "needs_review": 658,
     "duplicate": 2
   },
   "reviewBoard": "data/coverage-review.md",
-  "unresolvedNewsCandidates": 1417,
+  "unresolvedNewsCandidates": 1428,
   "deferredNewsCandidates": 0
 }
