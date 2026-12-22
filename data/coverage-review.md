@@ -1,15 +1,15 @@
 # 収集候補の確認状況
 
-確認日時: 2026-12-22T08:58:20+00:00
+確認日時: 2026-12-22T16:50:46+00:00
 
 記事単位の件数です。未掲載事故数・企業数ではありません。元の候補と理由は削除せず保存します。
 
 - 掲載済み: 7件
 - 同一事案の別記事: 2件
 - 掲載対象外: 9件
-- 取得失敗: 138件
-- 公式発表の発見待ち: 619件
-- 内容確認が必要: 666件
+- 取得失敗: 139件
+- 公式発表の発見待ち: 617件
+- 内容確認が必要: 665件
 - 未処理: 0件
 - 再確認が必要: 17件
 
@@ -712,9 +712,9 @@
 
 自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
 
-- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.josys.com/jp/news/news-20261208-service-resumption>
-- 取得結果: HTTPError: HTTP Error 503: Service Unavailable / <https://stagecrew.ai/status/>
-- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.colopl.co.jp/news/other/2026121502.php>
+- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://colopl.co.jp/news/other/2026121502.php>
+- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.josys.com/jp>
+- 取得結果: HTTPError: HTTP Error 503: Service Unavailable / <https://stagecrew.ai/>
 - 取得結果: Remaining official links deferred by the per-run/per-article limit / <https://innovatopia.jp/cyber-security/cyber-security-news/123163/>
 
 ### 国内の情報漏えい11月末で約6億6600万件 前年通年の約13.4倍 ～ ＭＭ総研調査
@@ -1543,9 +1543,9 @@
 
 自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
 
+- 取得結果: ValueError: Source exceeds discovery size limit / <https://www.verizon.com/business/resources/T343/reports/2026-dbir-data-breach-investigations-report.pdf>
 - 取得結果: ValueError: PDF metadata needs review: publisher=False, date=False, title=True / <https://www.cyber.go.jp/pdf/press/taiou.pdf>
 - 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.josys.com/jp/resources/identity-security-whitepaper-2026>
-- 取得結果: ValueError: Source exceeds discovery size limit / <https://www.verizon.com/business/resources/T343/reports/2026-dbir-data-breach-investigations-report.pdf>
 
 ### 不正アクセスで休館の「109シネマズ」11日に全館再開　チケットは窓口と券売機で販売、オンラインは再開未定
 
@@ -1555,6 +1555,7 @@
 
 自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
 
+- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://109cinemas.net/news/10233.html>
 - 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://109cinemas.net/news/10236.html>
 
 ### 国民民主党に数万回のサイバー攻撃、最大924人の個人情報が漏えいか　新システムへの移行直後に被害
@@ -1579,14 +1580,13 @@
 
 ### モンベルの顧客情報のべ439万件漏えい　「iCloudストレージ容量不足を装う不審なメールが届いた」申告も
 
-内容確認が必要 / 報道・公表日: 2026-12-09
+取得失敗 / 報道・公表日: 2026-12-09
 
 <https://www.itmedia.co.jp/news/article/2612/09/2000003852/>
 
 自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
 
-- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.montbell.jp/generalpage/disp.php?id=1018>
-- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.montbell.jp/generalpage/disp.php?id=1019>
+- 取得結果: URLError: <urlopen error timed out> / <https://www.montbell.jp/>
 
 ### 商品取寄システムに不正アクセス、個人情報が流出 - ダイソー
 
@@ -2563,9 +2563,9 @@
 
 自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
 
-- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.iij.ad.jp/news/pressrelease/2026/1130.html>
 - 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.ipa.go.jp/security/anshin/index.html>
 - 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.npa.go.jp/bureau/cyber/countermeasures/phishing.html>
+- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.iij.ad.jp/news/pressrelease/2026/1130.html>
 
 ### ZOZOTOWN開発環境に不正アクセス、過去の本番データ最大約594万人分が漏えいのおそれ
 
@@ -2575,10 +2575,10 @@
 
 自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
 
-- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://corp.zozo.com/information/20261127-029115/>
 - 取得結果: ValueError: Only public HTTPS sources are allowed / <https://corp.zozo.com/news/>
 - 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.ppc.go.jp/news/careful_information/261007_alert?ref=topnews>
 - 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.ppc.go.jp/legal/rouei?ref=toppanel>
+- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.ppc.go.jp/personalinfo/legal/leakAction?ref=toppanel>
 - 取得結果: Remaining official links deferred by the per-run/per-article limit / <https://innovatopia.jp/cyber-security/cyber-security-news/121856/>
 
 ### JERA、不正アクセスで情報428件が流出　第一報時点で電力供給に影響なし
@@ -2589,11 +2589,11 @@
 
 自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
 
+- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.jera.co.jp/corporate/about/com_outline>
+- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.ipa.go.jp/security/bec/>
 - 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://therecord.media/japan-jera-cyberattack-energy>
 - 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.npa.go.jp/bureau/cyber/countermeasures/phishing.html>
 - 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.jera.co.jp/news/notice/20261130_2616>
-- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.jera.co.jp/news/notice/20261129_2615>
-- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.jera.co.jp/news/notice>
 - 取得結果: Remaining official links deferred by the per-run/per-article limit / <https://innovatopia.jp/cyber-security/cyber-security-news/121855/>
 
 ### \[ITmedia PC USER\] 「Google Chrome 158」に初のセキュリティアップデート　深刻度最高の脆弱性を修正／「1Password」が不正アクセスを受けデータ流出
@@ -14873,26 +14873,6 @@
 自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
 
 - 取得結果: No direct official announcement link found / <https://www.security-next.com/152192>
-
-### 児童クラブ職員が個人情報含む書類を一時紛失 - 稲沢市
-
-公式発表の発見待ち / 報道・公表日: 2023-12-22
-
-<https://www.security-next.com/152149>
-
-自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
-
-- 取得結果: No direct official announcement link found / <https://www.security-next.com/152149>
-
-### 中学校生徒の個人情報含む修学旅行しおりを紛失 - 福岡市
-
-公式発表の発見待ち / 報道・公表日: 2023-12-22
-
-<https://www.security-next.com/152181>
-
-自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
-
-- 取得結果: No direct official announcement link found / <https://www.security-next.com/152181>
 
 ## 判断を記録した候補
 

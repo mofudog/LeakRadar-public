@@ -1,13 +1,13 @@
 {
   "status": "partial",
-  "lastAttemptAt": "2026-12-22T08:58:20+00:00",
+  "lastAttemptAt": "2026-12-22T16:50:46+00:00",
   "lastSuccessAt": null,
-  "lastPartialSuccessAt": "2026-12-22T08:58:20+00:00",
-  "successfulFetches": 580,
-  "failedFetches": 150,
+  "lastPartialSuccessAt": "2026-12-22T16:50:46+00:00",
+  "successfulFetches": 577,
+  "failedFetches": 154,
   "changedReviewedSources": 136,
-  "automaticAnnouncements": 511,
-  "watchedDocumentCount": 677,
+  "automaticAnnouncements": 512,
+  "watchedDocumentCount": 678,
   "watchedIndexCount": 52,
   "schedule": "毎時（GitHub Actionsの遅延・停止があり得ます）",
   "errors": [
@@ -536,6 +536,22 @@
       "error": "HTTP Error 404: Not Found"
     },
     {
+      "url": "https://www.release.tdnet.info/inbs/140120261113579636.pdf",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://www.release.tdnet.info/inbs/140120261113577617.pdf",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://www.release.tdnet.info/inbs/140120261113578820.pdf",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://www.release.tdnet.info/inbs/140120261113579962.pdf",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
       "url": "https://www.rokkatei.co.jp/news/info/20261121-25796/",
       "error": "HTTP Error 404: Not Found"
     },
@@ -615,18 +631,18 @@
   "fullyComprehensive": false,
   "summaryReviewedAt": "2026-10-25",
   "cloudRun": true,
-  "retentionStart": "2023-12-22",
+  "retentionStart": "2023-12-23",
   "newsDiscovery": {
-    "lastAttemptAt": "2026-12-22T08:58:20+00:00",
+    "lastAttemptAt": "2026-12-22T16:50:46+00:00",
     "feedCount": 9,
     "successfulFeeds": 9,
-    "successfulArchivePages": 1,
-    "newsCandidates": 2128,
+    "successfulArchivePages": 2,
+    "newsCandidates": 2130,
     "newsArticlesChecked": 70,
     "deferredNewsArticles": 0,
-    "officialFetches": 97,
-    "confirmedOfficialAnnouncements": 590,
-    "pendingNewsArticles": 1338,
+    "officialFetches": 72,
+    "confirmedOfficialAnnouncements": 591,
+    "pendingNewsArticles": 1336,
     "skippedReviewedArticles": 25,
     "archiveCursors": {
       "Security NEXT 月別記事": [
@@ -669,8 +685,8 @@
       ]
     },
     "tdnet": {
-      "lastAttemptAt": "2026-12-22T09:01:12+00:00",
-      "listPagesChecked": 5,
+      "lastAttemptAt": "2026-12-22T16:53:29+00:00",
+      "listPagesChecked": 4,
       "documentsChecked": 20,
       "pendingListPages": 0,
       "pendingDocuments": 120
@@ -678,26 +694,26 @@
   },
   "automaticSummaries": {
     "ready": 95,
-    "partial": 227,
-    "pending": 237,
-    "fetchFailed": 117
+    "partial": 226,
+    "pending": 239,
+    "fetchFailed": 121
   },
   "aiSummary": {
     "status": "active",
     "model": "gemini-3.5-flash-lite",
     "requestsThisRun": 5,
     "requestsLast24Hours": 20,
-    "cachedSources": 167,
+    "cachedSources": 166,
     "acceptedSources": 0,
-    "noMatchingSources": 1,
-    "failedSources": 4,
-    "deferredSources": 149,
-    "lastError": "api_http_503",
+    "noMatchingSources": 0,
+    "failedSources": 5,
+    "deferredSources": 145,
+    "lastError": "ungrounded_output",
     "dailySafetyLimit": 100,
     "runSafetyLimit": 5
   },
   "sourceRecovery": {
-    "fetches": 5,
+    "fetches": 6,
     "linkedDocuments": 14,
     "matchedAlternatives": 0,
     "pending": 4,
@@ -712,14 +728,14 @@
   "coverageReport": "data/coverage-report.json",
   "candidateTriageCounts": {
     "out_of_scope": 9,
-    "needs_source_lookup": 619,
+    "needs_source_lookup": 617,
     "reopened": 17,
-    "fetch_failed": 138,
+    "fetch_failed": 139,
     "covered": 7,
-    "needs_review": 666,
+    "needs_review": 665,
     "duplicate": 2
   },
   "reviewBoard": "data/coverage-review.md",
-  "unresolvedNewsCandidates": 1440,
+  "unresolvedNewsCandidates": 1438,
   "deferredNewsCandidates": 0
 }
