@@ -1,16 +1,20 @@
 {
   "status": "partial",
-  "lastAttemptAt": "2026-12-22T16:50:46+00:00",
+  "lastAttemptAt": "2026-12-22T22:01:27+00:00",
   "lastSuccessAt": null,
-  "lastPartialSuccessAt": "2026-12-22T16:50:46+00:00",
-  "successfulFetches": 577,
-  "failedFetches": 154,
+  "lastPartialSuccessAt": "2026-12-22T22:01:27+00:00",
+  "successfulFetches": 578,
+  "failedFetches": 155,
   "changedReviewedSources": 136,
-  "automaticAnnouncements": 512,
-  "watchedDocumentCount": 678,
+  "automaticAnnouncements": 513,
+  "watchedDocumentCount": 679,
   "watchedIndexCount": 52,
   "schedule": "毎時（GitHub Actionsの遅延・停止があり得ます）",
   "errors": [
+    {
+      "url": "https://internet.watch.impress.co.jp/data/rss/1.0/iw/feed.rdf",
+      "error": "ParseError: no element found: line 170, column 42"
+    },
     {
       "url": "https://www.lashinbang.com/info/26357/",
       "error": "HTTP Error 403: Forbidden"
@@ -633,16 +637,16 @@
   "cloudRun": true,
   "retentionStart": "2023-12-23",
   "newsDiscovery": {
-    "lastAttemptAt": "2026-12-22T16:50:46+00:00",
+    "lastAttemptAt": "2026-12-22T22:01:27+00:00",
     "feedCount": 9,
-    "successfulFeeds": 9,
-    "successfulArchivePages": 2,
-    "newsCandidates": 2130,
+    "successfulFeeds": 8,
+    "successfulArchivePages": 1,
+    "newsCandidates": 2132,
     "newsArticlesChecked": 70,
     "deferredNewsArticles": 0,
-    "officialFetches": 72,
-    "confirmedOfficialAnnouncements": 591,
-    "pendingNewsArticles": 1336,
+    "officialFetches": 84,
+    "confirmedOfficialAnnouncements": 592,
+    "pendingNewsArticles": 1338,
     "skippedReviewedArticles": 25,
     "archiveCursors": {
       "Security NEXT 月別記事": [
@@ -685,7 +689,7 @@
       ]
     },
     "tdnet": {
-      "lastAttemptAt": "2026-12-22T16:53:29+00:00",
+      "lastAttemptAt": "2026-12-22T22:04:04+00:00",
       "listPagesChecked": 4,
       "documentsChecked": 20,
       "pendingListPages": 0,
@@ -695,7 +699,7 @@
   "automaticSummaries": {
     "ready": 95,
     "partial": 226,
-    "pending": 239,
+    "pending": 240,
     "fetchFailed": 121
   },
   "aiSummary": {
@@ -707,8 +711,8 @@
     "acceptedSources": 0,
     "noMatchingSources": 0,
     "failedSources": 5,
-    "deferredSources": 145,
-    "lastError": "ungrounded_output",
+    "deferredSources": 146,
+    "lastError": "irrelevant_count",
     "dailySafetyLimit": 100,
     "runSafetyLimit": 5
   },
@@ -732,10 +736,10 @@
     "reopened": 17,
     "fetch_failed": 139,
     "covered": 7,
-    "needs_review": 665,
+    "needs_review": 667,
     "duplicate": 2
   },
   "reviewBoard": "data/coverage-review.md",
-  "unresolvedNewsCandidates": 1438,
+  "unresolvedNewsCandidates": 1440,
   "deferredNewsCandidates": 0
 }
