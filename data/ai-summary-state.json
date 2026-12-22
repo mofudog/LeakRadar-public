@@ -588,10 +588,10 @@
       "version": "gemini-excerpts-v1",
       "model": "gemini-3.5-flash-lite",
       "source": "https://www.kyoikusw.co.jp/news/20260817/",
-      "attemptedAt": "2026-12-06T08:54:55+00:00",
+      "attemptedAt": "2026-12-22T08:58:20+00:00",
       "state": "failed",
-      "error": "irrelevant_count",
-      "retryAfter": 1796633695.0
+      "error": "api_http_503",
+      "retryAfter": 1798016300.0
     },
     "d293ee44623ac9d4ae0f79c1a7bfd47406b299c704ea59fe471af904dcf4fb37": {
       "hash": "0397d165be777097d02c33ef8b2bbc509b6da18d6d8f8af0b05493fced928d8a",
@@ -4898,14 +4898,48 @@
       "state": "failed",
       "error": "invalid_output",
       "retryAfter": 1797989327.0
+    },
+    "8650f3e0b7384144af10e320bc2b4aabd3742274037e7bdf75e40594fbf0c3a2": {
+      "hash": "1e56f2664d19bbc5f614a44cdd11d02933accd26e182923a671b5c307afc405f",
+      "version": "gemini-excerpts-v1",
+      "model": "gemini-3.5-flash-lite",
+      "source": "https://www.mizkan.co.jp/files/pdf/emg/news/oshirase15.pdf",
+      "attemptedAt": "2026-12-22T08:58:20+00:00",
+      "state": "failed",
+      "error": "api_http_503",
+      "retryAfter": 1798016300.0
+    },
+    "53c7aa788c04b44cb47d69f05564abfd8f067ca9fb255a1fe424478c08586a32": {
+      "hash": "4ad7fad045d4b9f125f958d2e2dce2fb936901c8694a156c0a15b819fe1adae5",
+      "version": "gemini-excerpts-v1",
+      "model": "gemini-3.5-flash-lite",
+      "source": "https://www.mizkan.co.jp/files/pdf/emg/news/oshirase17.pdf",
+      "attemptedAt": "2026-12-22T08:58:20+00:00",
+      "state": "failed",
+      "error": "irrelevant_output",
+      "retryAfter": 1798016300.0
+    },
+    "71ed9f90c756ffcf50f473c16f76aba256e9fdb315b56db6006182777569f2da": {
+      "hash": "61d5184dfa49e67d79ccb08c65c9ba66f095acc09538442f08534bdca27d2fd3",
+      "version": "gemini-excerpts-v1",
+      "model": "gemini-3.5-flash-lite",
+      "source": "https://www.release.tdnet.info/inbs/140120261218599592.pdf",
+      "attemptedAt": "2026-12-22T08:58:20+00:00",
+      "state": "failed",
+      "error": "ungrounded_output",
+      "retryAfter": 1798016300.0
+    },
+    "c24600ec291526b632be88b896b4aae342dd1df1839852f7649322cef5a2dafc": {
+      "hash": "fc959afdbf60acbb007e5acfae343b1928a664b07f5442be0319f4e0e847c9c3",
+      "version": "gemini-excerpts-v1",
+      "model": "gemini-3.5-flash-lite",
+      "source": "https://www.release.tdnet.info/inbs/140120261222501031.pdf",
+      "attemptedAt": "2026-12-22T08:58:20+00:00",
+      "state": "success",
+      "passages": []
     }
   },
   "requestTimes": [
-    1797819036.0,
-    1797819036.0,
-    1797819036.0,
-    1797819036.0,
-    1797819036.0,
     1797843547.0,
     1797843547.0,
     1797843547.0,
@@ -4920,6 +4954,11 @@
     1797902927.0,
     1797902927.0,
     1797902927.0,
-    1797902927.0
+    1797902927.0,
+    1797929900.0,
+    1797929900.0,
+    1797929900.0,
+    1797929900.0,
+    1797929900.0
   ]
 }
