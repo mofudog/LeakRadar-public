@@ -637,10 +637,10 @@
       "version": "gemini-excerpts-v1",
       "model": "gemini-3.5-flash-lite",
       "source": "https://www.mandarake.co.jp/maintenance.html",
-      "attemptedAt": "2026-12-07T00:18:06+00:00",
+      "attemptedAt": "2026-12-23T02:25:11+00:00",
       "state": "failed",
       "error": "irrelevant_output",
-      "retryAfter": 1796689086.0
+      "retryAfter": 1798079111.0
     },
     "54a17dd7cb01f71af572f5f5e6588a8dcc8e84a45864ec01a940f7556e7992ed": {
       "hash": "35e897139979d2625e80f56aeb89a9fb9a7b270a397cffca76de26cddaddcee7",
@@ -3011,10 +3011,10 @@
       "version": "gemini-excerpts-v1",
       "model": "gemini-3.5-flash-lite",
       "source": "https://www.sompo-japan.co.jp/-/media/SJNK/files/news/2026/20261007_1.pdf?la=ja-JP",
-      "attemptedAt": "2026-12-07T09:52:39+00:00",
+      "attemptedAt": "2026-12-23T02:25:11+00:00",
       "state": "failed",
-      "error": "ungrounded_output",
-      "retryAfter": 1796723559.0
+      "error": "irrelevant_output",
+      "retryAfter": 1798079111.0
     },
     "20cc55242eb99821f44400541ebd8dad126ca6da46608423c22f08102569d8fc": {
       "hash": "f5377906db76a1630085a21d936602dd7f386b89662751fdab34b657fcb76ada",
@@ -4163,10 +4163,10 @@
       "version": "gemini-excerpts-v1",
       "model": "gemini-3.5-flash-lite",
       "source": "https://about.goldwin.co.jp/news/page-41053",
-      "attemptedAt": "2026-12-07T09:52:39+00:00",
+      "attemptedAt": "2026-12-23T02:25:11+00:00",
       "state": "failed",
       "error": "irrelevant_output",
-      "retryAfter": 1796723559.0
+      "retryAfter": 1798079111.0
     },
     "563dd00f895a33374f836c4b252edbddd41225f8ef2e43bb63bdc5bcdc6d4bd2": {
       "hash": "4d7bebaf37d7b8f0dc8ed7ed7c0eabca9906d98ac505dca3fdca34c7836008fa",
@@ -4182,10 +4182,18 @@
       "version": "gemini-excerpts-v1",
       "model": "gemini-3.5-flash-lite",
       "source": "https://www.release.tdnet.info/inbs/140120261207592698.pdf",
-      "attemptedAt": "2026-12-07T09:52:39+00:00",
-      "state": "failed",
-      "error": "api_http_503",
-      "retryAfter": 1796723559.0
+      "attemptedAt": "2026-12-23T02:25:11+00:00",
+      "state": "success",
+      "passages": [
+        {
+          "kind": "audience",
+          "quote": "当社は、本サービスをご利用のすべてのお客様(過去にご利用いただいていたお客様を含みます)について、影響の 有無を調査しております。"
+        },
+        {
+          "kind": "items",
+          "quote": "・お客様の組織情報 ・お客様の契約SaaS、契約情報 ・本サービスのご利用者様の情報(メールアドレス、所属組織、権限等) ・お客様が本サービスとの連携のために登録された、外部サービスの認証情報(ID・パスワード、APIキー、 Client Secret、二段階認証の設定情報等)"
+        }
+      ]
     },
     "35f2809335176cc23800a74e7b65689f65dc23c7bd9ea372932204d4d2d69f04": {
       "hash": "e9417ac281696d40cbc6268f6f1fed7727f1550b318542e502cab11b79955c6e",
@@ -4197,13 +4205,14 @@
       "passages": []
     },
     "7bf99ee80aaa5fb575d18f58f9e7f95e1dfef222eee4a776d34c155f09a8d9db": {
-      "hash": "27e3f4b14468da732f2ebb9667619168cea105d178c2c6156a150a64e8aefe5e",
+      "hash": "bf7e0b0c18bebd3283e280fa211662c0e790daad95758f926d0781f0cb494535",
       "version": "gemini-excerpts-v1",
       "model": "gemini-3.5-flash-lite",
       "source": "https://nhn-techorus.com/support/detail/QsLiJWT9",
-      "attemptedAt": "2026-12-07T23:50:41+00:00",
-      "state": "success",
-      "passages": []
+      "attemptedAt": "2026-12-23T02:25:11+00:00",
+      "state": "failed",
+      "error": "api_http_503",
+      "retryAfter": 1798079111.0
     },
     "9e3d316b1dc786b838736433714a75794eb664195a4369b122070df487491f18": {
       "hash": "4388407b9084afdcb40f9053954dc5e191b9eaf715fb5874a1e52ebf84e46c29",
@@ -4950,11 +4959,6 @@
     }
   },
   "requestTimes": [
-    1797902927.0,
-    1797902927.0,
-    1797902927.0,
-    1797902927.0,
-    1797902927.0,
     1797929900.0,
     1797929900.0,
     1797929900.0,
@@ -4969,6 +4973,11 @@
     1797976887.0,
     1797976887.0,
     1797976887.0,
-    1797976887.0
+    1797976887.0,
+    1797992711.0,
+    1797992711.0,
+    1797992711.0,
+    1797992711.0,
+    1797992711.0
   ]
 }
