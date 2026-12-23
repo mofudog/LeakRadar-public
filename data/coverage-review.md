@@ -1,15 +1,15 @@
 # 収集候補の確認状況
 
-確認日時: 2026-12-23T17:22:10+00:00
+確認日時: 2026-12-23T23:00:02+00:00
 
 記事単位の件数です。未掲載事故数・企業数ではありません。元の候補と理由は削除せず保存します。
 
 - 掲載済み: 7件
 - 同一事案の別記事: 2件
 - 掲載対象外: 9件
-- 取得失敗: 139件
+- 取得失敗: 142件
 - 公式発表の発見待ち: 635件
-- 内容確認が必要: 669件
+- 内容確認が必要: 667件
 - 未処理: 0件
 - 再確認が必要: 17件
 
@@ -283,8 +283,8 @@
 
 自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
 
-- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://myna.go.jp/html/info/index.html>
 - 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.digital.go.jp/speech/minister-261222-01>
+- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://myna.go.jp/html/info/index.html>
 
 ### “顔出しナシのライブ配信”「REALITY」に不正アクセス、ユーザーID最大700万件など閲覧・流出　クリスマス前にサービス停止
 
@@ -484,8 +484,8 @@
 
 自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
 
-- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://1password.com/blog/security-incident-root-cause-remediation-nov-2026>
 - 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://1password.com/blog/security-incident-technical-analysis-nov-2026>
+- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://1password.com/blog/security-incident-root-cause-remediation-nov-2026>
 
 ### ノジマ、モバイル会員のメアドなど最大1848万件漏えい　社内のデータ分析用システムに不正アクセス
 
@@ -1080,18 +1080,13 @@
 
 ### トレンドマイクロもNemesIISで情報漏えい　自己増殖するワーム「Autohunt」も出現
 
-内容確認が必要 / 報道・公表日: 2026-12-15
+取得失敗 / 報道・公表日: 2026-12-15
 
 <https://innovatopia.jp/cyber-security/cyber-security-news/123109/>
 
 自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
 
-- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.jpcert.or.jp/at/2026/at260039.html>
-- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/>
-- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/>
-- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/>
-- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://huntress.com/blog/nemesiis-exploitation-iis-aspnet>
-- 取得結果: Remaining official links deferred by the per-run/per-article limit / <https://innovatopia.jp/cyber-security/cyber-security-news/123109/>
+- 取得結果: HTTPError: HTTP Error 415: Unsupported Media Type / <https://innovatopia.jp/cyber-security/cyber-security-news/123109/>
 
 ### 多発する企業への不正アクセス、だが約6割は自社の対策が不十分と感じる～トビラシステムズ調査　
 
@@ -1360,10 +1355,7 @@
 
 自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
 
-- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.npa.go.jp/bureau/cyber/countermeasures/phishing.html>
-- 取得結果: HTTPError: HTTP Error 403: Forbidden / <https://www.sbbit.jp/article/cont1/189192>
-- 取得結果: HTTPError: HTTP Error 406: Not Acceptable / <https://company.tv-asahi.co.jp/contents/press/0127/files/YdTbwa0uey.pdf>
-- 取得結果: Remaining official links deferred by the per-run/per-article limit / <https://innovatopia.jp/cyber-security/cyber-security-news/122949/>
+- 取得結果: HTTPError: HTTP Error 415: Unsupported Media Type / <https://innovatopia.jp/cyber-security/cyber-security-news/122949/>
 
 ### HCP Terraformで一部顧客に影響、applogは261社の情報が漏えい　預けた認証情報の確認を
 
@@ -1679,14 +1671,13 @@
 
 ### ウェブサイトで顧客の個人情報が流出 - モンベル
 
-内容確認が必要 / 報道・公表日: 2026-12-10
+取得失敗 / 報道・公表日: 2026-12-10
 
 <https://www.security-next.com/194002>
 
 自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
 
-- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.montbell.jp/generalpage/disp.php?id=1018>
-- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.montbell.jp/generalpage/disp.php?id=1019>
+- 取得結果: URLError: <urlopen error timed out> / <https://www.montbell.jp/>
 
 ### 看護部の問い合わせフォームで個人情報が流出 - 広南病院
 
@@ -2539,8 +2530,8 @@
 
 自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
 
-- 取得結果: ValueError: Article encoding could not be read reliably / <https://www.rakuten-sec.co.jp/web/info/info20261124-04.html>
 - 取得結果: HTTPError: HTTP Error 404: Not Found / <https://www.rokkatei.co.jp/news/info/20261121-25796/>
+- 取得結果: ValueError: Article encoding could not be read reliably / <https://www.rakuten-sec.co.jp/web/info/info20261124-04.html>
 
 ### IIJ、ISP向けメールシステムに不正アクセス　メアドとパスワード最大30万件超漏えいか
 
@@ -2552,6 +2543,16 @@
 
 - 取得結果: No direct official announcement link found / <https://www.itmedia.co.jp/news/article/2612/01/2000003581/>
 
+### 「食べチョク」不正アクセス　退会者含む個人情報漏えい　生産者の口座情報なども
+
+内容確認が必要 / 報道・公表日: 2026-12-01
+
+<https://www.itmedia.co.jp/news/article/2612/01/2000003578/>
+
+自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
+
+- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://vivid-garden.co.jp/news/20261201-security-incident-update>
+
 ### \[ITmedia エンタープライズ\] SAPのGitHub環境に不正アクセスか　SAPセキュリティの専門企業が促す「5つの対策」
 
 取得失敗 / 報道・公表日: 2026-12-01
@@ -2560,8 +2561,8 @@
 
 自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
 
-- 取得結果: HTTPError: HTTP Error 403: Forbidden / <https://www.cybersecuritydive.com/>
 - 取得結果: HTTPError: HTTP Error 403: Forbidden / <https://www.cybersecuritydive.com/news/sap-investigates-attack-source-code/875820/>
+- 取得結果: HTTPError: HTTP Error 403: Forbidden / <https://www.cybersecuritydive.com/>
 
 ### コミュニティサイトで登録情報の改ざんや情報流出 - ミツカン
 
@@ -2722,18 +2723,18 @@
 
 自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
 
-- 取得結果: ValueError: Cross-domain redirect requires review / <https://info.hange.jp/detail/?infoNo=15598>
+- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://info.hange.jp/detail/?infoNo=15598>
 
 ### 「ZOZOTOWN」開発環境に不正アクセス、本番からコピーした過去データ漏えい　最大約594万人分の注文情報など
 
-内容確認が必要 / 報道・公表日: 2026-11-30
+取得失敗 / 報道・公表日: 2026-11-30
 
 <https://www.itmedia.co.jp/news/article/2611/30/2000003547/>
 
 自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
 
+- 取得結果: HTTPError: HTTP Error 403: Forbidden / <https://zozo.jp/news/article/501/>
 - 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://corp.zozo.com/information/20261127-029115/>
-- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://zozo.jp/news/article/501/>
 
 ### 楽天証券の情報漏えい、パスワード流出なしでも警戒すべき理由と「今すぐやるべき4つの対策」
 
@@ -2743,8 +2744,8 @@
 
 自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
 
-- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.antiphishing.jp/news/alert/sec_20261117.html>
 - 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.rakuten-sec.co.jp/web/security/account_lock/>
+- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.antiphishing.jp/news/alert/sec_20261117.html>
 
 ### NHK文化センター、受講者約121万人分の個人情報漏えい　不正アクセスでサイト停止
 
@@ -2855,12 +2856,7 @@
 
 自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
 
-- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.ppc.go.jp/personalinfo/legal/leakAction/>
-- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.risktaisaku.com/articles/-/117598>
-- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.fsa.go.jp/ordinary/chuui/chuui_phishing.html>
-- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.npa.go.jp/bureau/cyber/countermeasures/phishing.html>
-- 取得結果: HTTPError: HTTP Error 403: Forbidden / <https://minkabu.jp/announcement/1104>
-- 取得結果: Remaining official links deferred by the per-run/per-article limit / <https://innovatopia.jp/cyber-security/cyber-security-news/121788/>
+- 取得結果: HTTPError: HTTP Error 415: Unsupported Media Type / <https://innovatopia.jp/cyber-security/cyber-security-news/121788/>
 
 ### 今日もどこかで情報漏えい 第54回「2026年10月の情報漏えい」教育委員会職員の不正アクセスが発覚した理由
 
