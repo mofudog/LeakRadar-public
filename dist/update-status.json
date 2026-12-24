@@ -1,13 +1,13 @@
 {
   "status": "partial",
-  "lastAttemptAt": "2026-12-24T03:19:04+00:00",
+  "lastAttemptAt": "2026-12-24T11:31:49+00:00",
   "lastSuccessAt": null,
-  "lastPartialSuccessAt": "2026-12-24T03:19:04+00:00",
-  "successfulFetches": 588,
+  "lastPartialSuccessAt": "2026-12-24T11:31:49+00:00",
+  "successfulFetches": 597,
   "failedFetches": 157,
-  "changedReviewedSources": 141,
-  "automaticAnnouncements": 526,
-  "watchedDocumentCount": 692,
+  "changedReviewedSources": 142,
+  "automaticAnnouncements": 535,
+  "watchedDocumentCount": 701,
   "watchedIndexCount": 52,
   "schedule": "毎時（GitHub Actionsの遅延・停止があり得ます）",
   "errors": [
@@ -384,6 +384,10 @@
       "error": "HTTP Error 404: Not Found"
     },
     {
+      "url": "https://e-tenki.co.jp/news/reserve-system-incident/",
+      "error": "<urlopen error _ssl.c:1063: The handshake operation timed out>"
+    },
+    {
       "url": "https://www.kyushu-fg-sec.co.jp/article/data/info/files/a9f275749841d4f9ea6c35fa1b62a90f0b990bb0.pdf",
       "error": "HTTP Error 403: Forbidden"
     },
@@ -560,10 +564,6 @@
       "error": "HTTP Error 404: Not Found"
     },
     {
-      "url": "https://www.club-t.com/ct/news/2026/1117_1/",
-      "error": "HTTP Error 502: Bad Gateway"
-    },
-    {
       "url": "https://www.rokkatei.co.jp/news/info/20261121-25796/",
       "error": "HTTP Error 404: Not Found"
     },
@@ -645,16 +645,16 @@
   "cloudRun": true,
   "retentionStart": "2023-12-24",
   "newsDiscovery": {
-    "lastAttemptAt": "2026-12-24T03:19:04+00:00",
+    "lastAttemptAt": "2026-12-24T11:31:49+00:00",
     "feedCount": 9,
     "successfulFeeds": 9,
     "successfulArchivePages": 1,
-    "newsCandidates": 2163,
+    "newsCandidates": 2167,
     "newsArticlesChecked": 70,
     "deferredNewsArticles": 0,
-    "officialFetches": 100,
-    "confirmedOfficialAnnouncements": 605,
-    "pendingNewsArticles": 1367,
+    "officialFetches": 87,
+    "confirmedOfficialAnnouncements": 614,
+    "pendingNewsArticles": 1369,
     "skippedReviewedArticles": 25,
     "archiveCursors": {
       "Security NEXT 月別記事": [
@@ -697,17 +697,17 @@
       ]
     },
     "tdnet": {
-      "lastAttemptAt": "2026-12-24T03:22:01+00:00",
-      "listPagesChecked": 4,
+      "lastAttemptAt": "2026-12-24T11:34:36+00:00",
+      "listPagesChecked": 6,
       "documentsChecked": 20,
       "pendingListPages": 0,
-      "pendingDocuments": 123
+      "pendingDocuments": 124
     }
   },
   "automaticSummaries": {
     "ready": 95,
-    "partial": 233,
-    "pending": 246,
+    "partial": 240,
+    "pending": 249,
     "fetchFailed": 124
   },
   "aiSummary": {
@@ -715,11 +715,11 @@
     "model": "gemini-3.5-flash-lite",
     "requestsThisRun": 5,
     "requestsLast24Hours": 20,
-    "cachedSources": 170,
+    "cachedSources": 169,
     "acceptedSources": 1,
-    "noMatchingSources": 0,
-    "failedSources": 4,
-    "deferredSources": 155,
+    "noMatchingSources": 1,
+    "failedSources": 3,
+    "deferredSources": 164,
     "lastError": "irrelevant_count",
     "dailySafetyLimit": 100,
     "runSafetyLimit": 5
@@ -744,10 +744,10 @@
     "reopened": 17,
     "fetch_failed": 141,
     "covered": 7,
-    "needs_review": 674,
+    "needs_review": 677,
     "duplicate": 2
   },
   "reviewBoard": "data/coverage-review.md",
-  "unresolvedNewsCandidates": 1472,
+  "unresolvedNewsCandidates": 1475,
   "deferredNewsCandidates": 0
 }
