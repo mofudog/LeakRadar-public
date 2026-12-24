@@ -2423,10 +2423,18 @@
       "version": "gemini-excerpts-v1",
       "model": "gemini-3.5-flash-lite",
       "source": "https://news.trustlogin.com/20261030",
-      "attemptedAt": "2026-12-08T22:26:25+00:00",
-      "state": "failed",
-      "error": "irrelevant_count",
-      "retryAfter": 1796855185.0
+      "attemptedAt": "2026-12-24T03:19:04+00:00",
+      "state": "success",
+      "passages": [
+        {
+          "kind": "items",
+          "quote": "メールアドレス、氏名、対象アプリ名(連携サービス名)、カスタム属性値(社員番号、所属など、お客様が独自に設定された項目)"
+        },
+        {
+          "kind": "scale",
+          "quote": "企業:合計2,492社 一括操作で作成されたファイルに含まれる個人情報が取得された企業:2,184社 上記以外で、請求送付先ご担当者様の情報が取得された企業:217社 管理者アカウントの削除などにより、企業を特定できないもの:91社 人数:合計45,030人 一括操作で作成されたファイルに含まれる方:44,836人 上記以外で、請求送付先ご担当者様:194人"
+        }
+      ]
     },
     "91d378e850439838dc40f5f26d91f791dcb786bb4ea5e473f0e54707ec910dfd": {
       "hash": "9ce613dc7cd3bb22cdd01794db2896b5bdac51b702553a807b100b19d978d254",
@@ -4258,20 +4266,20 @@
       "version": "gemini-excerpts-v1",
       "model": "gemini-3.5-flash-lite",
       "source": "https://www.release.tdnet.info/inbs/140120261208593063.pdf",
-      "attemptedAt": "2026-12-08T10:57:52+00:00",
+      "attemptedAt": "2026-12-24T03:19:04+00:00",
       "state": "failed",
-      "error": "ungrounded_output",
-      "retryAfter": 1796813872.0
+      "error": "irrelevant_output",
+      "retryAfter": 1798168744.0
     },
     "196fe2ce8b98440d5954c202a171514a92ea0ff3e217ba91d5c149e003b4333f": {
       "hash": "cb9b3edc32f5a558eadd447a9eb32256a7afd1f9dad32e0aa69899314abe12b5",
       "version": "gemini-excerpts-v1",
       "model": "gemini-3.5-flash-lite",
       "source": "https://www.release.tdnet.info/inbs/140120261208593210.pdf",
-      "attemptedAt": "2026-12-08T10:57:52+00:00",
+      "attemptedAt": "2026-12-24T03:19:04+00:00",
       "state": "failed",
-      "error": "ungrounded_output",
-      "retryAfter": 1796813872.0
+      "error": "irrelevant_count",
+      "retryAfter": 1798168744.0
     },
     "1ed30a93c2296a426e4a5070320ddd4fe47f7edb777c4a5da3386365b76d2117": {
       "hash": "8e789963338ec3cc7b6b1c4d2e002e925cf215c127e814bf6d1893d6ad23bfc5",
@@ -5041,14 +5049,29 @@
           "quote": "1のみが漏えいした対象者 :約131万人 2のみが漏えいした対象者 :約275万人 1と2の情報が漏えいした対象者 :約136万人"
         }
       ]
+    },
+    "688aff78a7e83e7c276e54510b133e1ec9eaf0a3ee0d85994f0bb565139d5dfb": {
+      "hash": "dcdd1a4de38bedafec0aed3940e8a9698f55e0909f7c4701e7a32468e96f70ca",
+      "version": "gemini-excerpts-v1",
+      "model": "gemini-3.5-flash-lite",
+      "source": "https://www.dospara.co.jp/event/info-261223.html",
+      "attemptedAt": "2026-12-24T03:19:04+00:00",
+      "state": "failed",
+      "error": "irrelevant_output",
+      "retryAfter": 1798168744.0
+    },
+    "b66712c84f707b709fffbc094883b524d42f55c3b97b7593b0f94880785a4ceb": {
+      "hash": "0da096e48102a2136804b1015ee7ee9c7df31051983d13c06fe825c9fce0337e",
+      "version": "gemini-excerpts-v1",
+      "model": "gemini-3.5-flash-lite",
+      "source": "https://www.onamae.com/news/article/11718/",
+      "attemptedAt": "2026-12-24T03:19:04+00:00",
+      "state": "failed",
+      "error": "irrelevant_output",
+      "retryAfter": 1798168744.0
     }
   },
   "requestTimes": [
-    1797992711.0,
-    1797992711.0,
-    1797992711.0,
-    1797992711.0,
-    1797992711.0,
     1798020558.0,
     1798020558.0,
     1798020558.0,
@@ -5063,6 +5086,11 @@
     1798066802.0,
     1798066802.0,
     1798066802.0,
-    1798066802.0
+    1798066802.0,
+    1798082344.0,
+    1798082344.0,
+    1798082344.0,
+    1798082344.0,
+    1798082344.0
   ]
 }

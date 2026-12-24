@@ -1,38 +1,18 @@
 {
   "status": "partial",
-  "lastAttemptAt": "2026-12-23T23:00:02+00:00",
+  "lastAttemptAt": "2026-12-24T03:19:04+00:00",
   "lastSuccessAt": null,
-  "lastPartialSuccessAt": "2026-12-23T23:00:02+00:00",
-  "successfulFetches": 587,
-  "failedFetches": 160,
-  "changedReviewedSources": 137,
-  "automaticAnnouncements": 524,
-  "watchedDocumentCount": 690,
+  "lastPartialSuccessAt": "2026-12-24T03:19:04+00:00",
+  "successfulFetches": 588,
+  "failedFetches": 157,
+  "changedReviewedSources": 141,
+  "automaticAnnouncements": 526,
+  "watchedDocumentCount": 692,
   "watchedIndexCount": 52,
   "schedule": "毎時（GitHub Actionsの遅延・停止があり得ます）",
   "errors": [
     {
-      "url": "https://innovatopia.jp/feed/",
-      "error": "HTTPError: HTTP Error 415: Unsupported Media Type"
-    },
-    {
-      "url": "https://innovatopia.jp/cyber-security/cyber-security-news/121788/",
-      "error": "HTTPError: HTTP Error 415: Unsupported Media Type"
-    },
-    {
-      "url": "https://innovatopia.jp/cyber-security/cyber-security-news/123109/",
-      "error": "HTTPError: HTTP Error 415: Unsupported Media Type"
-    },
-    {
-      "url": "https://innovatopia.jp/cyber-security/cyber-security-news/122949/",
-      "error": "HTTPError: HTTP Error 415: Unsupported Media Type"
-    },
-    {
       "url": "https://www.lashinbang.com/info/26357/",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "url": "https://www.mrmax.co.jp/info/incident_20261006/",
       "error": "HTTP Error 403: Forbidden"
     },
     {
@@ -516,6 +496,10 @@
       "error": "HTTP Error 404: Not Found"
     },
     {
+      "url": "https://www.eneos.co.jp/announcement/20261102.html",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
       "url": "https://www.release.tdnet.info/inbs/140120261107568333.pdf",
       "error": "HTTP Error 404: Not Found"
     },
@@ -525,6 +509,10 @@
     },
     {
       "url": "https://www.release.tdnet.info/inbs/140120261109569598.pdf",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://www.eneos.co.jp/announcement/20261104.html",
       "error": "HTTP Error 404: Not Found"
     },
     {
@@ -572,6 +560,10 @@
       "error": "HTTP Error 404: Not Found"
     },
     {
+      "url": "https://www.club-t.com/ct/news/2026/1117_1/",
+      "error": "HTTP Error 502: Bad Gateway"
+    },
+    {
       "url": "https://www.rokkatei.co.jp/news/info/20261121-25796/",
       "error": "HTTP Error 404: Not Found"
     },
@@ -609,10 +601,6 @@
     },
     {
       "url": "https://www.lashinbang.com/",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "url": "https://www.mrmax.co.jp/",
       "error": "HTTP Error 403: Forbidden"
     },
     {
@@ -657,16 +645,16 @@
   "cloudRun": true,
   "retentionStart": "2023-12-24",
   "newsDiscovery": {
-    "lastAttemptAt": "2026-12-23T23:00:02+00:00",
+    "lastAttemptAt": "2026-12-24T03:19:04+00:00",
     "feedCount": 9,
-    "successfulFeeds": 8,
+    "successfulFeeds": 9,
     "successfulArchivePages": 1,
-    "newsCandidates": 2155,
-    "newsArticlesChecked": 67,
+    "newsCandidates": 2163,
+    "newsArticlesChecked": 70,
     "deferredNewsArticles": 0,
-    "officialFetches": 54,
-    "confirmedOfficialAnnouncements": 603,
-    "pendingNewsArticles": 1359,
+    "officialFetches": 100,
+    "confirmedOfficialAnnouncements": 605,
+    "pendingNewsArticles": 1367,
     "skippedReviewedArticles": 25,
     "archiveCursors": {
       "Security NEXT 月別記事": [
@@ -709,35 +697,35 @@
       ]
     },
     "tdnet": {
-      "lastAttemptAt": "2026-12-23T23:02:33+00:00",
+      "lastAttemptAt": "2026-12-24T03:22:01+00:00",
       "listPagesChecked": 4,
       "documentsChecked": 20,
       "pendingListPages": 0,
-      "pendingDocuments": 120
+      "pendingDocuments": 123
     }
   },
   "automaticSummaries": {
-    "ready": 97,
+    "ready": 95,
     "partial": 233,
-    "pending": 242,
-    "fetchFailed": 122
+    "pending": 246,
+    "fetchFailed": 124
   },
   "aiSummary": {
     "status": "active",
     "model": "gemini-3.5-flash-lite",
     "requestsThisRun": 5,
     "requestsLast24Hours": 20,
-    "cachedSources": 169,
+    "cachedSources": 170,
     "acceptedSources": 1,
-    "noMatchingSources": 2,
-    "failedSources": 2,
-    "deferredSources": 153,
-    "lastError": "ungrounded_output",
+    "noMatchingSources": 0,
+    "failedSources": 4,
+    "deferredSources": 155,
+    "lastError": "irrelevant_count",
     "dailySafetyLimit": 100,
     "runSafetyLimit": 5
   },
   "sourceRecovery": {
-    "fetches": 6,
+    "fetches": 5,
     "linkedDocuments": 14,
     "matchedAlternatives": 0,
     "pending": 4,
@@ -752,14 +740,14 @@
   "coverageReport": "data/coverage-report.json",
   "candidateTriageCounts": {
     "out_of_scope": 9,
-    "needs_source_lookup": 635,
+    "needs_source_lookup": 640,
     "reopened": 17,
-    "fetch_failed": 142,
+    "fetch_failed": 141,
     "covered": 7,
-    "needs_review": 667,
+    "needs_review": 674,
     "duplicate": 2
   },
   "reviewBoard": "data/coverage-review.md",
-  "unresolvedNewsCandidates": 1461,
+  "unresolvedNewsCandidates": 1472,
   "deferredNewsCandidates": 0
 }
