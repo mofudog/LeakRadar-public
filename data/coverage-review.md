@@ -1,6 +1,6 @@
 # 収集候補の確認状況
 
-確認日時: 2026-12-25T13:53:04+00:00
+確認日時: 2026-12-25T19:52:24+00:00
 
 記事単位の件数です。未掲載事故数・企業数ではありません。元の候補と理由は削除せず保存します。
 
@@ -8,8 +8,8 @@
 - 同一事案の別記事: 2件
 - 掲載対象外: 9件
 - 取得失敗: 146件
-- 公式発表の発見待ち: 651件
-- 内容確認が必要: 686件
+- 公式発表の発見待ち: 650件
+- 内容確認が必要: 687件
 - 未処理: 0件
 - 再確認が必要: 17件
 
@@ -653,8 +653,8 @@
 
 自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
 
-- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.digital.go.jp/speech/minister-261222-01>
 - 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://myna.go.jp/html/info/index.html>
+- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.digital.go.jp/speech/minister-261222-01>
 
 ### “顔出しナシのライブ配信”「REALITY」に不正アクセス、ユーザーID最大700万件など閲覧・流出　クリスマス前にサービス停止
 
@@ -857,8 +857,8 @@
 
 自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
 
-- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://1password.com/blog/security-incident-technical-analysis-nov-2026>
 - 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://1password.com/blog/security-incident-root-cause-remediation-nov-2026>
+- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://1password.com/blog/security-incident-technical-analysis-nov-2026>
 
 ### ノジマ、モバイル会員のメアドなど最大1848万件漏えい　社内のデータ分析用システムに不正アクセス
 
@@ -2066,7 +2066,7 @@
 
 自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
 
-- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.kohnan-sendai.or.jp/news/patient/jyouhou.html>
+- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.kohnan-sendai.or.jp/news/patient/jyouhou2.html>
 
 ### 不正アクセスによる個人情報漏えいのおそれに関するお知らせ
 
@@ -3363,14 +3363,13 @@
 
 ### 止まらないKARTE漏えい　契約終了後「削除されたはず」のデータ流出相次ぐ　「人的オペレーションと管理の不備」
 
-取得失敗 / 報道・公表日: 2026-11-27
+内容確認が必要 / 報道・公表日: 2026-11-27
 
 <https://www.itmedia.co.jp/news/article/2611/27/2000003517/>
 
 自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
 
-- 取得結果: HTTPError: HTTP Error 410: Gone / <https://vitabrid.co.jp/contents/customer202611/>
-- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://sirok.jp/1503>
+- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://offers.jp/notice_karte_incident>
 - 取得結果: Remaining official links deferred by the per-run/per-article limit / <https://www.itmedia.co.jp/news/article/2611/27/2000003517/>
 
 ### みずほ銀行、KARTE経由で顧客管理番号最大33,224件が漏えい　3メガバンクすべてが公表
@@ -4829,7 +4828,7 @@
 
 自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
 
-- 取得結果: PDF metadata needs review: publisher=True, date=False, title=True / <https://www.release.tdnet.info/inbs/140120261116581044.pdf>
+- 取得結果: HTTP Error 404: Not Found / <https://www.release.tdnet.info/inbs/140120261116581044.pdf>
 
 ### 当社サービス「Cacoo」における不正アクセスの「Backlog」その他の当社サービスへの影響について（影響なし・通常どおりご利用可能）
 
@@ -4839,7 +4838,7 @@
 
 自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
 
-- 取得結果: PDF metadata needs review: publisher=True, date=False, title=True / <https://www.release.tdnet.info/inbs/140120261116581049.pdf>
+- 取得結果: HTTP Error 404: Not Found / <https://www.release.tdnet.info/inbs/140120261116581049.pdf>
 
 ### 不正アクセスによる個人情報を含む可能性のある情報の漏えいに関するお詫びとお知らせ
 
@@ -13399,14 +13398,25 @@
 
 ### 「NVIDIA License System」に脆弱性 - 情報漏洩やDoSのおそれ
 
-内容確認が必要 / 報道・公表日: 2024-11-22
+取得失敗 / 報道・公表日: 2024-11-22
 
 <https://www.security-next.com/164559>
 
 自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
 
-- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://nvidia.custhelp.com/app/answers/detail/a_id/5570>
 - 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.nvidia.com/ja-jp/>
+- 取得結果: HTTPError: HTTP Error 403: Forbidden / <https://nvidia.custhelp.com/app/answers/detail/a_id/5570>
+
+### 県立高校の生徒の個人情報含むUSBメモリを紛失 - 埼玉県
+
+内容確認が必要 / 報道・公表日: 2024-11-22
+
+<https://www.security-next.com/164484>
+
+自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
+
+- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.pref.saitama.lg.jp/a0206/news/page/news2026122503.html>
+- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.pref.saitama.lg.jp/a0603/news/news2026122501.html>
 
 ### V音楽フェスのアカウント侵害、情報流出の可能性 - JVCケンウッド
 
@@ -13436,8 +13446,8 @@
 
 自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
 
-- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.oracle.com/security-alerts/alert-cve-2024-21287.html>
 - 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.oracle.com/jp/>
+- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.oracle.com/security-alerts/alert-cve-2024-21287.html>
 
 ### 消防職員が不正アクセス禁止法違反で送検 - 大阪市
 
@@ -15513,16 +15523,6 @@
 自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
 
 - 取得結果: No direct official announcement link found / <https://www.security-next.com/152220>
-
-### 患者情報含むUSBメモリが手術室で所在不明に - 大館市立総合病院
-
-公式発表の発見待ち / 報道・公表日: 2023-12-25
-
-<https://www.security-next.com/152192>
-
-自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
-
-- 取得結果: No direct official announcement link found / <https://www.security-next.com/152192>
 
 ## 判断を記録した候補
 
