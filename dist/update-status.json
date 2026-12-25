@@ -1,13 +1,13 @@
 {
   "status": "partial",
-  "lastAttemptAt": "2026-12-25T06:07:01+00:00",
+  "lastAttemptAt": "2026-12-25T13:53:04+00:00",
   "lastSuccessAt": null,
-  "lastPartialSuccessAt": "2026-12-25T06:07:01+00:00",
-  "successfulFetches": 607,
-  "failedFetches": 156,
+  "lastPartialSuccessAt": "2026-12-25T13:53:04+00:00",
+  "successfulFetches": 610,
+  "failedFetches": 159,
   "changedReviewedSources": 147,
-  "automaticAnnouncements": 544,
-  "watchedDocumentCount": 710,
+  "automaticAnnouncements": 550,
+  "watchedDocumentCount": 716,
   "watchedIndexCount": 52,
   "schedule": "毎時（GitHub Actionsの遅延・停止があり得ます）",
   "errors": [
@@ -37,11 +37,11 @@
     },
     {
       "url": "https://www.mitsuifudosan.co.jp/letter/260928/download/260928.pdf",
-      "error": "HTTP Error 404: Not Found"
+      "error": "HTTP Error 503: Service Unavailable"
     },
     {
       "url": "https://www.mitsuifudosan.co.jp/letter/260901/download/260901.pdf",
-      "error": "HTTP Error 404: Not Found"
+      "error": "HTTP Error 503: Service Unavailable"
     },
     {
       "url": "https://www.release.tdnet.info/inbs/140120261014550839.pdf",
@@ -229,7 +229,7 @@
     },
     {
       "url": "https://www.anatc.com/pressroom/20260904_01/",
-      "error": "Redirect to an unregistered host"
+      "error": "HTTP Error 503: Service Unavailable"
     },
     {
       "url": "https://www.release.tdnet.info/inbs/140120261021554017.pdf",
@@ -318,6 +318,10 @@
     {
       "url": "https://www.valuedesign.jp/news/info/20261023",
       "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://www.fukuvi.co.jp/news/information/2026093001",
+      "error": "HTTP Error 503: Service Unavailable"
     },
     {
       "url": "https://www.release.tdnet.info/inbs/140120261026556007.pdf",
@@ -492,6 +496,10 @@
       "error": "HTTP Error 404: Not Found"
     },
     {
+      "url": "https://www.mitsuifudosan.co.jp/corporate/news/2026/1105/download/sonota/20261105.pdf",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
       "url": "https://www.release.tdnet.info/inbs/140120261109568473.pdf",
       "error": "HTTP Error 404: Not Found"
     },
@@ -562,6 +570,10 @@
     {
       "url": "https://www.rokkatei.co.jp/news/info/20261121-25796/",
       "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://www.mf-shogyo.co.jp/pdf/info-20261126-95.pdf",
+      "error": "HTTP Error 503: Service Unavailable"
     },
     {
       "url": "https://minkabu.co.jp/20261106_4174/",
@@ -641,16 +653,16 @@
   "cloudRun": true,
   "retentionStart": "2023-12-25",
   "newsDiscovery": {
-    "lastAttemptAt": "2026-12-25T06:07:01+00:00",
+    "lastAttemptAt": "2026-12-25T13:53:04+00:00",
     "feedCount": 9,
     "successfulFeeds": 9,
     "successfulArchivePages": 1,
-    "newsCandidates": 2187,
+    "newsCandidates": 2197,
     "newsArticlesChecked": 70,
     "deferredNewsArticles": 0,
-    "officialFetches": 76,
-    "confirmedOfficialAnnouncements": 623,
-    "pendingNewsArticles": 1384,
+    "officialFetches": 78,
+    "confirmedOfficialAnnouncements": 629,
+    "pendingNewsArticles": 1391,
     "skippedReviewedArticles": 25,
     "archiveCursors": {
       "Security NEXT 月別記事": [
@@ -693,18 +705,18 @@
       ]
     },
     "tdnet": {
-      "lastAttemptAt": "2026-12-25T06:09:46+00:00",
-      "listPagesChecked": 4,
+      "lastAttemptAt": "2026-12-25T13:55:49+00:00",
+      "listPagesChecked": 7,
       "documentsChecked": 20,
       "pendingListPages": 0,
-      "pendingDocuments": 126
+      "pendingDocuments": 127
     }
   },
   "automaticSummaries": {
     "ready": 97,
-    "partial": 248,
-    "pending": 248,
-    "fetchFailed": 123
+    "partial": 251,
+    "pending": 251,
+    "fetchFailed": 125
   },
   "aiSummary": {
     "status": "active",
@@ -713,10 +725,10 @@
     "requestsLast24Hours": 20,
     "cachedSources": 173,
     "acceptedSources": 0,
-    "noMatchingSources": 2,
-    "failedSources": 3,
-    "deferredSources": 170,
-    "lastError": "api_http_503",
+    "noMatchingSources": 0,
+    "failedSources": 5,
+    "deferredSources": 172,
+    "lastError": "ungrounded_output",
     "dailySafetyLimit": 100,
     "runSafetyLimit": 5
   },
@@ -736,14 +748,14 @@
   "coverageReport": "data/coverage-report.json",
   "candidateTriageCounts": {
     "out_of_scope": 9,
-    "needs_source_lookup": 650,
+    "needs_source_lookup": 651,
     "reopened": 17,
-    "fetch_failed": 143,
+    "fetch_failed": 146,
     "covered": 7,
-    "needs_review": 682,
+    "needs_review": 686,
     "duplicate": 2
   },
   "reviewBoard": "data/coverage-review.md",
-  "unresolvedNewsCandidates": 1492,
+  "unresolvedNewsCandidates": 1500,
   "deferredNewsCandidates": 0
 }
