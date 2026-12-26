@@ -1,18 +1,18 @@
 {
-  "checkedAt": "2026-12-26T13:11:29+00:00",
+  "checkedAt": "2026-12-26T18:07:49+00:00",
   "fullyComprehensive": false,
   "completeHistoricalBackfill": false,
-  "retentionStart": "2023-12-26",
+  "retentionStart": "2023-12-27",
   "discovery": {
-    "lastAttemptAt": "2026-12-26T13:11:29+00:00",
+    "lastAttemptAt": "2026-12-26T18:07:49+00:00",
     "feedCount": 9,
     "successfulFeeds": 9,
     "successfulArchivePages": 1,
-    "newsCandidates": 2201,
-    "newsArticlesChecked": 70,
+    "newsCandidates": 2200,
+    "newsArticlesChecked": 69,
     "deferredNewsArticles": 0,
-    "officialFetches": 58,
-    "confirmedOfficialAnnouncements": 632,
+    "officialFetches": 64,
+    "confirmedOfficialAnnouncements": 634,
     "pendingNewsArticles": 1392,
     "skippedReviewedArticles": 25,
     "archiveCursors": {
@@ -56,14 +56,18 @@
       ]
     },
     "tdnet": {
-      "lastAttemptAt": "2026-12-26T13:13:18+00:00",
-      "listPagesChecked": 5,
+      "lastAttemptAt": "2026-12-26T18:10:23+00:00",
+      "listPagesChecked": 2,
       "documentsChecked": 20,
       "pendingListPages": 0,
       "pendingDocuments": 127
     }
   },
   "sourceErrors": [
+    {
+      "url": "https://scan.netsecurity.ne.jp/article/2026/12/23/57141.html",
+      "error": "HTTPError: HTTP Error 404: Not Found"
+    },
     {
       "url": "https://www.lashinbang.com/info/26357/",
       "error": "HTTP Error 403: Forbidden"
@@ -107,6 +111,10 @@
     {
       "url": "https://lean-body.co.jp/news/JlBWMCs7",
       "error": "Source body could not be read"
+    },
+    {
+      "url": "https://newsroom.kddi.com/news/assets/2026/kddi_nr_s-73_4619/kddi_nr_s-73_4619_pdf_01.pdf",
+      "error": "<urlopen error [Errno 101] Network is unreachable>"
     },
     {
       "url": "https://newspicks.com/news/17665641/body/",
@@ -629,6 +637,18 @@
       "error": "HTTP Error 404: Not Found"
     },
     {
+      "url": "https://www.release.tdnet.info/inbs/140120261117582082.pdf",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://www.release.tdnet.info/inbs/140120261117582109.pdf",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://www.release.tdnet.info/inbs/140120261117582334.pdf",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
       "url": "https://www.rokkatei.co.jp/news/info/20261121-25796/",
       "error": "HTTP Error 404: Not Found"
     },
@@ -711,11 +731,11 @@
   ],
   "candidateTriageCounts": {
     "out_of_scope": 9,
-    "needs_source_lookup": 650,
+    "needs_source_lookup": 651,
     "reopened": 17,
     "fetch_failed": 147,
     "covered": 7,
-    "needs_review": 687,
+    "needs_review": 686,
     "duplicate": 2
   },
   "baselineReview": {
@@ -1741,7 +1761,7 @@
       "reportedDate": "2026-10-16",
       "publisher": "ITmedia NEWS 全新着",
       "firstSeenAt": "2026-10-16T23:15:06+00:00",
-      "lastCheckedAt": "2026-12-26T13:11:29+00:00",
+      "lastCheckedAt": "2026-12-26T18:07:49+00:00",
       "attempts": 78,
       "reasons": [
         {
@@ -7156,7 +7176,7 @@
       "reportedDate": "2026-10-20",
       "publisher": "ITmedia 総合",
       "firstSeenAt": "2026-10-20T13:30:18+00:00",
-      "lastCheckedAt": "2026-12-26T13:11:29+00:00",
+      "lastCheckedAt": "2026-12-26T18:07:49+00:00",
       "attempts": 44,
       "reasons": [
         {
@@ -8644,7 +8664,7 @@
       "reportedDate": "2024-10-31",
       "publisher": "Security NEXT 月別記事",
       "firstSeenAt": "2026-10-21T01:47:48+00:00",
-      "lastCheckedAt": "2026-11-15T15:52:55+00:00",
+      "lastCheckedAt": "2026-12-26T18:07:49+00:00",
       "attempts": 0,
       "reasons": [
         {
@@ -8795,6 +8815,28 @@
       "recordIds": []
     },
     {
+      "newsSource": "https://www.security-next.com/163749",
+      "title": "シャープ通販サイトでクレカ情報など個人情報流出の可能性",
+      "reportedDate": "2024-11-01",
+      "publisher": "Security NEXT 月別記事",
+      "firstSeenAt": "2026-10-21T03:48:02+00:00",
+      "lastCheckedAt": "2026-12-26T18:07:49+00:00",
+      "attempts": 8,
+      "reasons": [
+        {
+          "url": "https://corporate.jp.sharp/info/notices/261119-a.html",
+          "reason": "ValueError: Announcement date does not match the news time window"
+        },
+        {
+          "url": "https://corporate.jp.sharp/info/notices/261225-a.html",
+          "reason": "ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed"
+        }
+      ],
+      "classification": "needs_review",
+      "reason": "自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。",
+      "recordIds": []
+    },
+    {
       "newsSource": "https://www.security-next.com/164331",
       "title": "「Ivanti Avalanche」に複数脆弱性 - DoS攻撃や情報漏洩のおそれ",
       "reportedDate": "2024-11-18",
@@ -8854,16 +8896,12 @@
       "reportedDate": "2024-11-06",
       "publisher": "Security NEXT 月別記事",
       "firstSeenAt": "2026-10-21T04:46:48+00:00",
-      "lastCheckedAt": "2026-11-15T15:52:55+00:00",
-      "attempts": 7,
+      "lastCheckedAt": "2026-12-26T18:07:49+00:00",
+      "attempts": 8,
       "reasons": [
         {
-          "url": "https://www.yamakei.co.jp/news/apology/20261105.html",
-          "reason": "ValueError: Announcement date does not match the news time window"
-        },
-        {
-          "url": "https://www.yamakei.co.jp/news/apology/20261109.html",
-          "reason": "ValueError: Announcement date does not match the news time window"
+          "url": "https://www.yamakei.co.jp/news/apology/20261221.html",
+          "reason": "ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed"
         }
       ],
       "classification": "needs_review",
@@ -8876,7 +8914,7 @@
       "reportedDate": "2024-11-05",
       "publisher": "Security NEXT 月別記事",
       "firstSeenAt": "2026-10-21T04:46:48+00:00",
-      "lastCheckedAt": "2026-11-15T15:52:55+00:00",
+      "lastCheckedAt": "2026-12-26T18:07:49+00:00",
       "attempts": 0,
       "reasons": [
         {
@@ -8984,8 +9022,8 @@
       "reportedDate": "2024-10-29",
       "publisher": "Security NEXT 月別記事",
       "firstSeenAt": "2026-10-21T05:45:48+00:00",
-      "lastCheckedAt": "2026-11-15T15:52:55+00:00",
-      "attempts": 7,
+      "lastCheckedAt": "2026-12-26T18:07:49+00:00",
+      "attempts": 8,
       "reasons": [
         {
           "url": "https://www.gwc.gakushuin.ac.jp/",
@@ -13001,24 +13039,6 @@
       "recordIds": []
     },
     {
-      "newsSource": "https://www.security-next.com/152220",
-      "title": "患者情報含むUSBメモリが院内で所在不明に - 茨城東病院",
-      "reportedDate": "2023-12-26",
-      "publisher": "Security NEXT 月別記事",
-      "firstSeenAt": "2026-10-22T12:59:22+00:00",
-      "lastCheckedAt": "2026-11-23T02:48:48+00:00",
-      "attempts": 0,
-      "reasons": [
-        {
-          "url": "https://www.security-next.com/152220",
-          "reason": "No direct official announcement link found"
-        }
-      ],
-      "classification": "needs_source_lookup",
-      "reason": "自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。",
-      "recordIds": []
-    },
-    {
       "newsSource": "https://internet.watch.impress.co.jp/docs/news/2150370.html",
       "title": "警視庁が個人情報漏えいに関する対策・啓発冊子を公開、都民向けと事業者向け　",
       "reportedDate": "2026-10-23",
@@ -13376,7 +13396,7 @@
       "reportedDate": "2026-10-23",
       "publisher": "ITmedia 総合",
       "firstSeenAt": "2026-10-23T09:48:37+00:00",
-      "lastCheckedAt": "2026-12-26T13:11:29+00:00",
+      "lastCheckedAt": "2026-12-26T18:07:49+00:00",
       "attempts": 20,
       "reasons": [
         {
@@ -13514,7 +13534,7 @@
       "reportedDate": "2026-10-26",
       "publisher": "ITmedia 総合",
       "firstSeenAt": "2026-10-26T03:50:52+00:00",
-      "lastCheckedAt": "2026-12-26T13:11:29+00:00",
+      "lastCheckedAt": "2026-12-26T18:07:49+00:00",
       "attempts": 2,
       "reasons": [
         {
@@ -23484,8 +23504,8 @@
       "reportedDate": "2026-12-04",
       "publisher": "ITmedia NEWS 全新着",
       "firstSeenAt": "2026-12-04T19:08:10+00:00",
-      "lastCheckedAt": "2026-12-24T23:29:34+00:00",
-      "attempts": 10,
+      "lastCheckedAt": "2026-12-26T18:07:49+00:00",
+      "attempts": 11,
       "reasons": [
         {
           "url": "https://www.rakuten-sec.co.jp/web/info/info20261204-02.html",
@@ -23502,8 +23522,8 @@
       "reportedDate": "2026-12-04",
       "publisher": "ITmedia NEWS 全新着",
       "firstSeenAt": "2026-12-04T19:08:10+00:00",
-      "lastCheckedAt": "2026-12-24T23:29:34+00:00",
-      "attempts": 10,
+      "lastCheckedAt": "2026-12-26T18:07:49+00:00",
+      "attempts": 11,
       "reasons": [
         {
           "url": "https://109cinemas.net/acrp-maintenance/files/info-1207.html",
@@ -23592,7 +23612,7 @@
       "reportedDate": "2026-12-07",
       "publisher": "ScanNetSecurity",
       "firstSeenAt": "2026-12-07T00:18:06+00:00",
-      "lastCheckedAt": "2026-12-24T23:29:34+00:00",
+      "lastCheckedAt": "2026-12-26T18:07:49+00:00",
       "attempts": 0,
       "reasons": [
         {
@@ -23720,7 +23740,7 @@
       "reportedDate": "2026-12-09",
       "publisher": "ITmedia NEWS セキュリティ",
       "firstSeenAt": "2026-12-07T09:52:39+00:00",
-      "lastCheckedAt": "2026-12-24T23:29:34+00:00",
+      "lastCheckedAt": "2026-12-26T18:07:49+00:00",
       "attempts": 0,
       "reasons": [
         {
@@ -24412,7 +24432,7 @@
       "reportedDate": "2026-12-10",
       "publisher": "INTERNET Watch",
       "firstSeenAt": "2026-12-10T14:31:10+00:00",
-      "lastCheckedAt": "2026-12-24T23:29:34+00:00",
+      "lastCheckedAt": "2026-12-26T18:07:49+00:00",
       "attempts": 0,
       "reasons": [
         {
@@ -24430,16 +24450,16 @@
       "reportedDate": "2026-12-10",
       "publisher": "ITmedia NEWS 全新着",
       "firstSeenAt": "2026-12-10T14:31:10+00:00",
-      "lastCheckedAt": "2026-12-24T23:29:34+00:00",
-      "attempts": 8,
+      "lastCheckedAt": "2026-12-26T18:07:49+00:00",
+      "attempts": 9,
       "reasons": [
-        {
-          "url": "https://news.fighters.co.jp/news/105/",
-          "reason": "ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed"
-        },
         {
           "url": "https://nhn-techorus-support.zendesk.com/hc/ja/articles/65139309710105--%E7%AC%AC3%E5%A0%B1-MMDS-%E4%B8%8D%E6%AD%A3%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9%E3%81%AB%E4%BC%B4%E3%81%86%E5%80%8B%E4%BA%BA%E6%83%85%E5%A0%B1%E6%BC%8F%E6%B4%A9%E3%81%AE%E5%8F%AF%E8%83%BD%E6%80%A7%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6",
           "reason": "HTTPError: HTTP Error 403: Forbidden"
+        },
+        {
+          "url": "https://news.fighters.co.jp/news/105/",
+          "reason": "ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed"
         }
       ],
       "classification": "fetch_failed",
@@ -24452,8 +24472,8 @@
       "reportedDate": "2026-12-10",
       "publisher": "ITmedia NEWS 全新着",
       "firstSeenAt": "2026-12-10T14:31:10+00:00",
-      "lastCheckedAt": "2026-12-24T23:29:34+00:00",
-      "attempts": 8,
+      "lastCheckedAt": "2026-12-26T18:07:49+00:00",
+      "attempts": 9,
       "reasons": [
         {
           "url": "https://www.oro.com/ja/pressrelease/2026/2026120902.html",
@@ -24470,8 +24490,8 @@
       "reportedDate": "2026-12-10",
       "publisher": "ITmedia NEWS 全新着",
       "firstSeenAt": "2026-12-10T14:31:10+00:00",
-      "lastCheckedAt": "2026-12-24T23:29:34+00:00",
-      "attempts": 8,
+      "lastCheckedAt": "2026-12-26T18:07:49+00:00",
+      "attempts": 9,
       "reasons": [
         {
           "url": "https://www.yamada-denki.jp/information/pdf/261209_1.pdf",
@@ -25040,7 +25060,7 @@
       "reportedDate": "2026-12-14",
       "publisher": "ScanNetSecurity",
       "firstSeenAt": "2026-12-14T10:47:34+00:00",
-      "lastCheckedAt": "2026-12-24T23:29:34+00:00",
+      "lastCheckedAt": "2026-12-26T18:07:49+00:00",
       "attempts": 0,
       "reasons": [
         {
@@ -25058,7 +25078,7 @@
       "reportedDate": "2026-12-14",
       "publisher": "ScanNetSecurity",
       "firstSeenAt": "2026-12-14T10:47:34+00:00",
-      "lastCheckedAt": "2026-12-24T23:29:34+00:00",
+      "lastCheckedAt": "2026-12-26T18:07:49+00:00",
       "attempts": 0,
       "reasons": [
         {
@@ -25076,7 +25096,7 @@
       "reportedDate": "2026-12-14",
       "publisher": "ScanNetSecurity",
       "firstSeenAt": "2026-12-14T10:47:34+00:00",
-      "lastCheckedAt": "2026-12-24T23:29:34+00:00",
+      "lastCheckedAt": "2026-12-26T18:07:49+00:00",
       "attempts": 0,
       "reasons": [
         {
@@ -25094,7 +25114,7 @@
       "reportedDate": "2026-12-14",
       "publisher": "ScanNetSecurity",
       "firstSeenAt": "2026-12-14T10:47:34+00:00",
-      "lastCheckedAt": "2026-12-24T23:29:34+00:00",
+      "lastCheckedAt": "2026-12-26T18:07:49+00:00",
       "attempts": 0,
       "reasons": [
         {
@@ -25112,7 +25132,7 @@
       "reportedDate": "2026-12-14",
       "publisher": "ScanNetSecurity",
       "firstSeenAt": "2026-12-14T10:47:34+00:00",
-      "lastCheckedAt": "2026-12-24T23:29:34+00:00",
+      "lastCheckedAt": "2026-12-26T18:07:49+00:00",
       "attempts": 0,
       "reasons": [
         {
@@ -25130,7 +25150,7 @@
       "reportedDate": "2026-12-14",
       "publisher": "ScanNetSecurity",
       "firstSeenAt": "2026-12-14T10:47:34+00:00",
-      "lastCheckedAt": "2026-12-24T23:29:34+00:00",
+      "lastCheckedAt": "2026-12-26T18:07:49+00:00",
       "attempts": 0,
       "reasons": [
         {
@@ -25148,15 +25168,15 @@
       "reportedDate": "2026-12-14",
       "publisher": "INTERNET Watch",
       "firstSeenAt": "2026-12-14T10:47:34+00:00",
-      "lastCheckedAt": "2026-12-24T23:29:34+00:00",
+      "lastCheckedAt": "2026-12-26T18:07:49+00:00",
       "attempts": 1,
       "reasons": [
         {
           "url": "https://internet.watch.impress.co.jp/docs/news/2164597.html",
-          "reason": "IncompleteRead: IncompleteRead(10074 bytes read)"
+          "reason": "No direct official announcement link found"
         }
       ],
-      "classification": "needs_review",
+      "classification": "needs_source_lookup",
       "reason": "自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。",
       "recordIds": []
     },
@@ -25166,15 +25186,15 @@
       "reportedDate": "2026-12-14",
       "publisher": "INTERNET Watch",
       "firstSeenAt": "2026-12-14T10:47:34+00:00",
-      "lastCheckedAt": "2026-12-24T23:29:34+00:00",
+      "lastCheckedAt": "2026-12-26T18:07:49+00:00",
       "attempts": 1,
       "reasons": [
         {
           "url": "https://internet.watch.impress.co.jp/docs/news/2164487.html",
-          "reason": "IncompleteRead: IncompleteRead(10010 bytes read)"
+          "reason": "No direct official announcement link found"
         }
       ],
-      "classification": "needs_review",
+      "classification": "needs_source_lookup",
       "reason": "自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。",
       "recordIds": []
     },
@@ -25184,7 +25204,7 @@
       "reportedDate": "2026-12-14",
       "publisher": "INTERNET Watch",
       "firstSeenAt": "2026-12-14T10:47:34+00:00",
-      "lastCheckedAt": "2026-12-24T23:29:34+00:00",
+      "lastCheckedAt": "2026-12-26T18:07:49+00:00",
       "attempts": 0,
       "reasons": [
         {
@@ -25202,8 +25222,8 @@
       "reportedDate": "2026-12-14",
       "publisher": "ITmedia NEWS 全新着",
       "firstSeenAt": "2026-12-14T10:47:34+00:00",
-      "lastCheckedAt": "2026-12-24T23:29:34+00:00",
-      "attempts": 7,
+      "lastCheckedAt": "2026-12-26T18:07:49+00:00",
+      "attempts": 8,
       "reasons": [
         {
           "url": "https://www.itmedia.co.jp/news/article/2612/14/2000004016/",
@@ -25220,16 +25240,16 @@
       "reportedDate": "2026-12-14",
       "publisher": "ITmedia Mobile",
       "firstSeenAt": "2026-12-14T10:47:34+00:00",
-      "lastCheckedAt": "2026-12-24T23:29:34+00:00",
-      "attempts": 7,
+      "lastCheckedAt": "2026-12-26T18:07:49+00:00",
+      "attempts": 8,
       "reasons": [
-        {
-          "url": "https://www.yodobashi.co.jp/",
-          "reason": "ValueError: Only public HTTPS sources are allowed"
-        },
         {
           "url": "https://global.yodobashi/announcement/2382/",
           "reason": "ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed"
+        },
+        {
+          "url": "https://www.yodobashi.co.jp/",
+          "reason": "ValueError: Only public HTTPS sources are allowed"
         }
       ],
       "classification": "needs_review",
@@ -25242,8 +25262,8 @@
       "reportedDate": "2026-12-14",
       "publisher": "ITmedia Mobile",
       "firstSeenAt": "2026-12-14T10:47:34+00:00",
-      "lastCheckedAt": "2026-12-24T23:29:34+00:00",
-      "attempts": 7,
+      "lastCheckedAt": "2026-12-26T18:07:49+00:00",
+      "attempts": 8,
       "reasons": [
         {
           "url": "https://www.ana.co.jp/ja/jp/special-notice/001661.html",
@@ -25260,8 +25280,8 @@
       "reportedDate": "2026-12-14",
       "publisher": "ITmedia NEWS 全新着",
       "firstSeenAt": "2026-12-14T10:47:34+00:00",
-      "lastCheckedAt": "2026-12-24T23:29:34+00:00",
-      "attempts": 7,
+      "lastCheckedAt": "2026-12-26T18:07:49+00:00",
+      "attempts": 8,
       "reasons": [
         {
           "url": "https://global.yodobashi/announcement/2382/hl=ja",
@@ -25278,16 +25298,16 @@
       "reportedDate": "2026-12-14",
       "publisher": "ITmedia NEWS 全新着",
       "firstSeenAt": "2026-12-14T10:47:34+00:00",
-      "lastCheckedAt": "2026-12-24T23:29:34+00:00",
-      "attempts": 7,
+      "lastCheckedAt": "2026-12-26T18:07:49+00:00",
+      "attempts": 8,
       "reasons": [
-        {
-          "url": "https://www.onamae.com/news/article/11706/",
-          "reason": "ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed"
-        },
         {
           "url": "https://www.conoha.jp/wing/news/",
           "reason": "HTTPError: HTTP Error 403: Forbidden"
+        },
+        {
+          "url": "https://www.onamae.com/news/article/11706/",
+          "reason": "ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed"
         }
       ],
       "classification": "fetch_failed",
@@ -25300,27 +25320,27 @@
       "reportedDate": "2026-12-13",
       "publisher": "innovaTopia",
       "firstSeenAt": "2026-12-14T10:47:34+00:00",
-      "lastCheckedAt": "2026-12-24T23:29:34+00:00",
-      "attempts": 7,
+      "lastCheckedAt": "2026-12-26T18:07:49+00:00",
+      "attempts": 8,
       "reasons": [
         {
-          "url": "https://www.aviationwire.jp/archives/356367",
+          "url": "https://www.ana.co.jp/ja/jp/guide/amc/flightmile/",
           "reason": "ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed"
         },
         {
-          "url": "https://www.watch.impress.co.jp/docs/news/2164360.html",
+          "url": "https://www.ana.co.jp/ja/jp/guide/attention/phishing/notice/",
           "reason": "ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed"
         },
         {
-          "url": "https://news.livedoor.com/topics/detail/33049935/",
+          "url": "https://www.ana.co.jp/ja/jp/guide/attention/security/webpasswords/",
           "reason": "ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed"
         },
         {
-          "url": "https://www.ana.co.jp/ja/jp/special-notice/001661.html?p1=top&p2=ja&p3=global",
-          "reason": "ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed"
+          "url": "https://www.yamato-hd.co.jp/important/info_261212_1.html",
+          "reason": "HTTPError: HTTP Error 404: Not Found"
         },
         {
-          "url": "https://www.anacargo.jp/ja/news/ana_fly_cargo_227235.html",
+          "url": "https://www.anahd.co.jp/group/pr/202610/notification.html",
           "reason": "ValueError: Cross-domain redirect requires review"
         },
         {
@@ -25328,7 +25348,7 @@
           "reason": "Remaining official links deferred by the per-run/per-article limit"
         }
       ],
-      "classification": "needs_review",
+      "classification": "fetch_failed",
       "reason": "自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。",
       "recordIds": []
     },
@@ -25592,7 +25612,7 @@
       "reportedDate": "2026-12-16",
       "publisher": "ScanNetSecurity",
       "firstSeenAt": "2026-12-16T04:21:43+00:00",
-      "lastCheckedAt": "2026-12-24T23:29:34+00:00",
+      "lastCheckedAt": "2026-12-26T18:07:49+00:00",
       "attempts": 0,
       "reasons": [
         {
@@ -25610,8 +25630,8 @@
       "reportedDate": "2026-12-16",
       "publisher": "ScanNetSecurity",
       "firstSeenAt": "2026-12-16T04:21:43+00:00",
-      "lastCheckedAt": "2026-12-24T23:29:34+00:00",
-      "attempts": 7,
+      "lastCheckedAt": "2026-12-26T18:07:49+00:00",
+      "attempts": 8,
       "reasons": [
         {
           "url": "https://tower.jp/information",
@@ -26176,8 +26196,8 @@
       "reportedDate": "2026-12-17",
       "publisher": "Security NEXT 月別記事",
       "firstSeenAt": "2026-12-17T21:17:14+00:00",
-      "lastCheckedAt": "2026-12-24T23:29:34+00:00",
-      "attempts": 6,
+      "lastCheckedAt": "2026-12-26T18:07:49+00:00",
+      "attempts": 7,
       "reasons": [
         {
           "url": "https://www.justsystems.com/jp/",
@@ -26634,9 +26654,13 @@
       "reportedDate": "2026-12-21",
       "publisher": "ITmedia NEWS 全新着",
       "firstSeenAt": "2026-12-21T08:59:07+00:00",
-      "lastCheckedAt": "2026-12-24T23:29:34+00:00",
-      "attempts": 3,
+      "lastCheckedAt": "2026-12-26T18:07:49+00:00",
+      "attempts": 4,
       "reasons": [
+        {
+          "url": "https://www.softbank.jp/business/news/2026/1218-01",
+          "reason": "ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed"
+        },
         {
           "url": "https://www.yamaguchibank.co.jp/portal/information/archive/016829.html",
           "reason": "ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed"
@@ -26646,23 +26670,11 @@
           "reason": "ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed"
         },
         {
-          "url": "https://www.kitakyushubank.co.jp/portal/information/archive/016831.html",
-          "reason": "ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed"
-        },
-        {
-          "url": "https://www.himegin.co.jp/new_info/20261218_2.html",
-          "reason": "ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed"
-        },
-        {
-          "url": "https://www.miyagin.co.jp/topics/info/388704",
-          "reason": "HTTPError: HTTP Error 404: Not Found"
-        },
-        {
           "url": "https://www.itmedia.co.jp/news/article/2612/21/2000004225/",
           "reason": "Remaining official links deferred by the per-run/per-article limit"
         }
       ],
-      "classification": "fetch_failed",
+      "classification": "needs_review",
       "reason": "自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。",
       "recordIds": []
     },
@@ -26672,11 +26684,11 @@
       "reportedDate": "2026-12-21",
       "publisher": "Security NEXT 月別記事",
       "firstSeenAt": "2026-12-21T19:01:16+00:00",
-      "lastCheckedAt": "2026-12-25T06:07:01+00:00",
-      "attempts": 3,
+      "lastCheckedAt": "2026-12-26T18:07:49+00:00",
+      "attempts": 4,
       "reasons": [
         {
-          "url": "https://www.lacoste.jp/important-annoucement",
+          "url": "https://www.lacoste.jp/important-annoucement-2",
           "reason": "ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed"
         }
       ],
@@ -26992,8 +27004,8 @@
       "reportedDate": "2026-12-23",
       "publisher": "ScanNetSecurity",
       "firstSeenAt": "2026-12-23T02:25:11+00:00",
-      "lastCheckedAt": "2026-12-24T23:29:34+00:00",
-      "attempts": 1,
+      "lastCheckedAt": "2026-12-26T18:07:49+00:00",
+      "attempts": 2,
       "reasons": [
         {
           "url": "https://scan.netsecurity.ne.jp/article/2026/12/23/57141.html",
@@ -27010,7 +27022,7 @@
       "reportedDate": "2026-12-23",
       "publisher": "ScanNetSecurity",
       "firstSeenAt": "2026-12-23T02:25:11+00:00",
-      "lastCheckedAt": "2026-12-24T23:29:34+00:00",
+      "lastCheckedAt": "2026-12-26T18:07:49+00:00",
       "attempts": 0,
       "reasons": [
         {
@@ -27028,7 +27040,7 @@
       "reportedDate": "2026-12-23",
       "publisher": "ScanNetSecurity",
       "firstSeenAt": "2026-12-23T02:25:11+00:00",
-      "lastCheckedAt": "2026-12-24T23:29:34+00:00",
+      "lastCheckedAt": "2026-12-26T18:07:49+00:00",
       "attempts": 0,
       "reasons": [
         {
@@ -27046,7 +27058,7 @@
       "reportedDate": "2026-12-23",
       "publisher": "ScanNetSecurity",
       "firstSeenAt": "2026-12-23T02:25:11+00:00",
-      "lastCheckedAt": "2026-12-24T23:29:34+00:00",
+      "lastCheckedAt": "2026-12-26T18:07:49+00:00",
       "attempts": 0,
       "reasons": [
         {
@@ -27064,7 +27076,7 @@
       "reportedDate": "2026-12-23",
       "publisher": "ScanNetSecurity",
       "firstSeenAt": "2026-12-23T02:25:11+00:00",
-      "lastCheckedAt": "2026-12-24T23:29:34+00:00",
+      "lastCheckedAt": "2026-12-26T18:07:49+00:00",
       "attempts": 0,
       "reasons": [
         {
@@ -27082,7 +27094,7 @@
       "reportedDate": "2026-12-23",
       "publisher": "ScanNetSecurity",
       "firstSeenAt": "2026-12-23T02:25:11+00:00",
-      "lastCheckedAt": "2026-12-24T23:29:34+00:00",
+      "lastCheckedAt": "2026-12-26T18:07:49+00:00",
       "attempts": 0,
       "reasons": [
         {
@@ -27100,7 +27112,7 @@
       "reportedDate": "2026-12-23",
       "publisher": "ScanNetSecurity",
       "firstSeenAt": "2026-12-23T02:25:11+00:00",
-      "lastCheckedAt": "2026-12-24T23:29:34+00:00",
+      "lastCheckedAt": "2026-12-26T18:07:49+00:00",
       "attempts": 0,
       "reasons": [
         {
@@ -27118,7 +27130,7 @@
       "reportedDate": "2026-12-23",
       "publisher": "ScanNetSecurity",
       "firstSeenAt": "2026-12-23T02:25:11+00:00",
-      "lastCheckedAt": "2026-12-24T23:29:34+00:00",
+      "lastCheckedAt": "2026-12-26T18:07:49+00:00",
       "attempts": 0,
       "reasons": [
         {
@@ -27136,7 +27148,7 @@
       "reportedDate": "2026-12-23",
       "publisher": "ScanNetSecurity",
       "firstSeenAt": "2026-12-23T02:25:11+00:00",
-      "lastCheckedAt": "2026-12-24T23:29:34+00:00",
+      "lastCheckedAt": "2026-12-26T18:07:49+00:00",
       "attempts": 0,
       "reasons": [
         {
@@ -27154,7 +27166,7 @@
       "reportedDate": "2026-12-23",
       "publisher": "ScanNetSecurity",
       "firstSeenAt": "2026-12-23T02:25:11+00:00",
-      "lastCheckedAt": "2026-12-24T23:29:34+00:00",
+      "lastCheckedAt": "2026-12-26T18:07:49+00:00",
       "attempts": 0,
       "reasons": [
         {
@@ -27172,7 +27184,7 @@
       "reportedDate": "2026-12-23",
       "publisher": "ScanNetSecurity",
       "firstSeenAt": "2026-12-23T02:25:11+00:00",
-      "lastCheckedAt": "2026-12-24T23:29:34+00:00",
+      "lastCheckedAt": "2026-12-26T18:07:49+00:00",
       "attempts": 0,
       "reasons": [
         {
@@ -27190,7 +27202,7 @@
       "reportedDate": "2026-12-23",
       "publisher": "ITmedia NEWS 全新着",
       "firstSeenAt": "2026-12-23T02:25:11+00:00",
-      "lastCheckedAt": "2026-12-24T23:29:34+00:00",
+      "lastCheckedAt": "2026-12-26T18:07:49+00:00",
       "attempts": 0,
       "reasons": [
         {
@@ -27208,8 +27220,8 @@
       "reportedDate": "2026-12-23",
       "publisher": "ITmedia NEWS 全新着",
       "firstSeenAt": "2026-12-23T02:25:11+00:00",
-      "lastCheckedAt": "2026-12-24T23:29:34+00:00",
-      "attempts": 2,
+      "lastCheckedAt": "2026-12-26T18:07:49+00:00",
+      "attempts": 3,
       "reasons": [
         {
           "url": "https://store.united-arrows.co.jp/information/vhboig00000004i3.html",
@@ -27226,8 +27238,8 @@
       "reportedDate": "2026-12-23",
       "publisher": "ITmedia NEWS 全新着",
       "firstSeenAt": "2026-12-23T02:25:11+00:00",
-      "lastCheckedAt": "2026-12-24T23:29:34+00:00",
-      "attempts": 2,
+      "lastCheckedAt": "2026-12-26T18:07:49+00:00",
+      "attempts": 3,
       "reasons": [
         {
           "url": "https://www.nhk.or.jp/info/pressrelease/assets/pdf/2026/20261222informationleak.pdf",
@@ -27244,7 +27256,7 @@
       "reportedDate": "2026-12-23",
       "publisher": "INTERNET Watch",
       "firstSeenAt": "2026-12-23T10:09:18+00:00",
-      "lastCheckedAt": "2026-12-25T06:07:01+00:00",
+      "lastCheckedAt": "2026-12-26T18:07:49+00:00",
       "attempts": 0,
       "reasons": [
         {
@@ -27262,8 +27274,8 @@
       "reportedDate": "2026-12-23",
       "publisher": "ITmedia NEWS 全新着",
       "firstSeenAt": "2026-12-23T10:09:18+00:00",
-      "lastCheckedAt": "2026-12-25T06:07:01+00:00",
-      "attempts": 2,
+      "lastCheckedAt": "2026-12-26T18:07:49+00:00",
+      "attempts": 3,
       "reasons": [
         {
           "url": "https://jmsb.or.jp/kiko_news/%e3%80%88new%e3%80%89%e5%80%8b%e4%ba%ba%e6%83%85%e5%a0%b1%e6%bc%8f%e3%81%88%e3%81%84%e3%81%ab%e9%96%a2%e3%81%99%e3%82%8b%e3%81%8a%e7%9f%a5%e3%82%89%e3%81%9b%e3%81%a8%e3%81%8a%e8%a9%ab%e3%81%b3/",
@@ -27630,7 +27642,7 @@
       "reportedDate": "2026-12-25",
       "publisher": "ScanNetSecurity",
       "firstSeenAt": "2026-12-24T23:29:34+00:00",
-      "lastCheckedAt": "2026-12-24T23:29:34+00:00",
+      "lastCheckedAt": "2026-12-26T18:07:49+00:00",
       "attempts": 0,
       "reasons": [
         {
@@ -27648,7 +27660,7 @@
       "reportedDate": "2026-12-25",
       "publisher": "ScanNetSecurity",
       "firstSeenAt": "2026-12-24T23:29:34+00:00",
-      "lastCheckedAt": "2026-12-24T23:29:34+00:00",
+      "lastCheckedAt": "2026-12-26T18:07:49+00:00",
       "attempts": 0,
       "reasons": [
         {
@@ -27666,7 +27678,7 @@
       "reportedDate": "2026-12-25",
       "publisher": "ScanNetSecurity",
       "firstSeenAt": "2026-12-24T23:29:34+00:00",
-      "lastCheckedAt": "2026-12-24T23:29:34+00:00",
+      "lastCheckedAt": "2026-12-26T18:07:49+00:00",
       "attempts": 0,
       "reasons": [
         {
@@ -27684,19 +27696,19 @@
       "reportedDate": "2026-12-24",
       "publisher": "innovaTopia",
       "firstSeenAt": "2026-12-24T23:29:34+00:00",
-      "lastCheckedAt": "2026-12-24T23:29:34+00:00",
-      "attempts": 1,
+      "lastCheckedAt": "2026-12-26T18:07:49+00:00",
+      "attempts": 2,
       "reasons": [
+        {
+          "url": "https://vps.xserver.ne.jp/support/news_detail.php?view_id=20287",
+          "reason": "ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed"
+        },
         {
           "url": "https://www.onamae.com/news/article/11741",
           "reason": "ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed"
         },
         {
           "url": "https://vps.xserver.ne.jp/support/news_detail.php?view_id=20019",
-          "reason": "ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed"
-        },
-        {
-          "url": "https://www.onamae.com/news/article/11744",
           "reason": "ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed"
         },
         {
@@ -27714,28 +27726,20 @@
       "reportedDate": "2026-12-24",
       "publisher": "innovaTopia",
       "firstSeenAt": "2026-12-24T23:29:34+00:00",
-      "lastCheckedAt": "2026-12-24T23:29:34+00:00",
-      "attempts": 1,
+      "lastCheckedAt": "2026-12-26T18:07:49+00:00",
+      "attempts": 2,
       "reasons": [
         {
-          "url": "https://japan.kfc.co.jp/news_release/8208",
-          "reason": "ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed"
-        },
-        {
-          "url": "https://cts.dospara.co.jp/5press/share_info.php?id=3766",
+          "url": "https://cts.dospara.co.jp/5press/share_info.php?id=3765",
           "reason": "HTTPError: HTTP Error 403: Forbidden"
         },
         {
-          "url": "https://about.janpara.co.jp/wp-content/uploads/2026/12/%E6%A5%AD%E5%8B%99%E5%A7%94%E8%A8%97%E5%85%88%E7%B5%8C%E7%94%B1%E3%81%AE%E4%B8%8D%E6%AD%A3%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9%E3%81%AB%E3%82%88%E3%82%8B%E5%80%8B%E4%BA%BA%E6%83%85%E5%A0%B1%E3%81%AE%E6%BC%8F%E3%81%88%E3%81%84%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B.pdf",
+          "url": "https://www.cainz.co.jp/news/19400/",
           "reason": "ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed"
         },
         {
-          "url": "https://millionlive-theaterdays.idolmaster-official.jp/announce/",
+          "url": "https://www.techno-edge.net/article/2026/12/24/6145.html",
           "reason": "ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed"
-        },
-        {
-          "url": "https://livepocket.co.jp/news/88/",
-          "reason": "HTTPError: HTTP Error 404: Not Found"
         },
         {
           "url": "https://innovatopia.jp/cyber-security/cyber-security-news/124039/",
@@ -27752,7 +27756,7 @@
       "reportedDate": "2026-12-25",
       "publisher": "INTERNET Watch",
       "firstSeenAt": "2026-12-25T06:07:01+00:00",
-      "lastCheckedAt": "2026-12-25T06:07:01+00:00",
+      "lastCheckedAt": "2026-12-26T18:07:49+00:00",
       "attempts": 0,
       "reasons": [
         {
@@ -28164,7 +28168,7 @@
       "reportedDate": "2026-10-15",
       "publisher": "TDnet",
       "firstSeenAt": "2026-10-16T23:42:45+00:00",
-      "lastCheckedAt": "2026-12-23T17:24:23+00:00",
+      "lastCheckedAt": "2026-12-26T18:10:23+00:00",
       "reasons": [
         {
           "url": "https://www.release.tdnet.info/inbs/140120261014550839.pdf",
@@ -28232,7 +28236,7 @@
       "reportedDate": "2026-10-13",
       "publisher": "TDnet",
       "firstSeenAt": "2026-10-16T23:42:45+00:00",
-      "lastCheckedAt": "2026-12-23T17:24:23+00:00",
+      "lastCheckedAt": "2026-12-26T18:10:23+00:00",
       "reasons": [
         {
           "url": "https://www.release.tdnet.info/inbs/140120261013549964.pdf",
@@ -28300,7 +28304,7 @@
       "reportedDate": "2026-10-09",
       "publisher": "TDnet",
       "firstSeenAt": "2026-10-16T23:45:02+00:00",
-      "lastCheckedAt": "2026-12-23T17:24:23+00:00",
+      "lastCheckedAt": "2026-12-26T18:10:23+00:00",
       "reasons": [
         {
           "url": "https://www.release.tdnet.info/inbs/140120261009548970.pdf",
@@ -28436,7 +28440,7 @@
       "reportedDate": "2026-09-30",
       "publisher": "TDnet",
       "firstSeenAt": "2026-10-17T01:20:43+00:00",
-      "lastCheckedAt": "2026-12-23T17:24:23+00:00",
+      "lastCheckedAt": "2026-12-26T18:10:23+00:00",
       "reasons": [
         {
           "url": "https://www.release.tdnet.info/inbs/140120260930543544.pdf",
@@ -28623,7 +28627,7 @@
       "reportedDate": "2026-10-19",
       "publisher": "TDnet",
       "firstSeenAt": "2026-10-20T13:33:24+00:00",
-      "lastCheckedAt": "2026-12-23T17:24:23+00:00",
+      "lastCheckedAt": "2026-12-26T18:10:23+00:00",
       "reasons": [
         {
           "url": "https://www.release.tdnet.info/inbs/140120261019552813.pdf",
@@ -29099,7 +29103,7 @@
       "reportedDate": "2026-10-28",
       "publisher": "TDnet",
       "firstSeenAt": "2026-10-28T09:04:35+00:00",
-      "lastCheckedAt": "2026-12-23T17:24:23+00:00",
+      "lastCheckedAt": "2026-12-26T18:10:23+00:00",
       "reasons": [
         {
           "url": "https://www.release.tdnet.info/inbs/140120261027557101.pdf",
@@ -29303,7 +29307,7 @@
       "reportedDate": "2026-11-02",
       "publisher": "TDnet",
       "firstSeenAt": "2026-11-02T10:21:38+00:00",
-      "lastCheckedAt": "2026-12-23T17:24:23+00:00",
+      "lastCheckedAt": "2026-12-26T18:10:23+00:00",
       "reasons": [
         {
           "url": "https://www.release.tdnet.info/inbs/140120261102563007.pdf",
@@ -30085,7 +30089,7 @@
       "reportedDate": "2026-12-14",
       "publisher": "TDnet",
       "firstSeenAt": "2026-12-14T10:49:33+00:00",
-      "lastCheckedAt": "2026-12-23T17:24:23+00:00",
+      "lastCheckedAt": "2026-12-26T18:10:23+00:00",
       "reasons": [
         {
           "url": "https://www.release.tdnet.info/inbs/140120261214595693.pdf",
@@ -30888,7 +30892,7 @@
       "reportedDate": "2026-10-16",
       "publisher": "ITmedia NEWS 全新着",
       "firstSeenAt": "2026-10-16T23:15:06+00:00",
-      "lastCheckedAt": "2026-12-26T13:11:29+00:00",
+      "lastCheckedAt": "2026-12-26T18:07:49+00:00",
       "attempts": 78,
       "reasons": [
         {
@@ -36159,7 +36163,7 @@
       "reportedDate": "2026-10-20",
       "publisher": "ITmedia 総合",
       "firstSeenAt": "2026-10-20T13:30:18+00:00",
-      "lastCheckedAt": "2026-12-26T13:11:29+00:00",
+      "lastCheckedAt": "2026-12-26T18:07:49+00:00",
       "attempts": 44,
       "reasons": [
         {
@@ -37647,7 +37651,7 @@
       "reportedDate": "2024-10-31",
       "publisher": "Security NEXT 月別記事",
       "firstSeenAt": "2026-10-21T01:47:48+00:00",
-      "lastCheckedAt": "2026-11-15T15:52:55+00:00",
+      "lastCheckedAt": "2026-12-26T18:07:49+00:00",
       "attempts": 0,
       "reasons": [
         {
@@ -37798,6 +37802,28 @@
       "recordIds": []
     },
     {
+      "newsSource": "https://www.security-next.com/163749",
+      "title": "シャープ通販サイトでクレカ情報など個人情報流出の可能性",
+      "reportedDate": "2024-11-01",
+      "publisher": "Security NEXT 月別記事",
+      "firstSeenAt": "2026-10-21T03:48:02+00:00",
+      "lastCheckedAt": "2026-12-26T18:07:49+00:00",
+      "attempts": 8,
+      "reasons": [
+        {
+          "url": "https://corporate.jp.sharp/info/notices/261119-a.html",
+          "reason": "ValueError: Announcement date does not match the news time window"
+        },
+        {
+          "url": "https://corporate.jp.sharp/info/notices/261225-a.html",
+          "reason": "ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed"
+        }
+      ],
+      "classification": "needs_review",
+      "reason": "自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。",
+      "recordIds": []
+    },
+    {
       "newsSource": "https://www.security-next.com/164331",
       "title": "「Ivanti Avalanche」に複数脆弱性 - DoS攻撃や情報漏洩のおそれ",
       "reportedDate": "2024-11-18",
@@ -37857,16 +37883,12 @@
       "reportedDate": "2024-11-06",
       "publisher": "Security NEXT 月別記事",
       "firstSeenAt": "2026-10-21T04:46:48+00:00",
-      "lastCheckedAt": "2026-11-15T15:52:55+00:00",
-      "attempts": 7,
+      "lastCheckedAt": "2026-12-26T18:07:49+00:00",
+      "attempts": 8,
       "reasons": [
         {
-          "url": "https://www.yamakei.co.jp/news/apology/20261105.html",
-          "reason": "ValueError: Announcement date does not match the news time window"
-        },
-        {
-          "url": "https://www.yamakei.co.jp/news/apology/20261109.html",
-          "reason": "ValueError: Announcement date does not match the news time window"
+          "url": "https://www.yamakei.co.jp/news/apology/20261221.html",
+          "reason": "ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed"
         }
       ],
       "classification": "needs_review",
@@ -37879,7 +37901,7 @@
       "reportedDate": "2024-11-05",
       "publisher": "Security NEXT 月別記事",
       "firstSeenAt": "2026-10-21T04:46:48+00:00",
-      "lastCheckedAt": "2026-11-15T15:52:55+00:00",
+      "lastCheckedAt": "2026-12-26T18:07:49+00:00",
       "attempts": 0,
       "reasons": [
         {
@@ -37987,8 +38009,8 @@
       "reportedDate": "2024-10-29",
       "publisher": "Security NEXT 月別記事",
       "firstSeenAt": "2026-10-21T05:45:48+00:00",
-      "lastCheckedAt": "2026-11-15T15:52:55+00:00",
-      "attempts": 7,
+      "lastCheckedAt": "2026-12-26T18:07:49+00:00",
+      "attempts": 8,
       "reasons": [
         {
           "url": "https://www.gwc.gakushuin.ac.jp/",
@@ -42004,24 +42026,6 @@
       "recordIds": []
     },
     {
-      "newsSource": "https://www.security-next.com/152220",
-      "title": "患者情報含むUSBメモリが院内で所在不明に - 茨城東病院",
-      "reportedDate": "2023-12-26",
-      "publisher": "Security NEXT 月別記事",
-      "firstSeenAt": "2026-10-22T12:59:22+00:00",
-      "lastCheckedAt": "2026-11-23T02:48:48+00:00",
-      "attempts": 0,
-      "reasons": [
-        {
-          "url": "https://www.security-next.com/152220",
-          "reason": "No direct official announcement link found"
-        }
-      ],
-      "classification": "needs_source_lookup",
-      "reason": "自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。",
-      "recordIds": []
-    },
-    {
       "newsSource": "https://internet.watch.impress.co.jp/docs/news/2150370.html",
       "title": "警視庁が個人情報漏えいに関する対策・啓発冊子を公開、都民向けと事業者向け　",
       "reportedDate": "2026-10-23",
@@ -42379,7 +42383,7 @@
       "reportedDate": "2026-10-23",
       "publisher": "ITmedia 総合",
       "firstSeenAt": "2026-10-23T09:48:37+00:00",
-      "lastCheckedAt": "2026-12-26T13:11:29+00:00",
+      "lastCheckedAt": "2026-12-26T18:07:49+00:00",
       "attempts": 20,
       "reasons": [
         {
@@ -42517,7 +42521,7 @@
       "reportedDate": "2026-10-26",
       "publisher": "ITmedia 総合",
       "firstSeenAt": "2026-10-26T03:50:52+00:00",
-      "lastCheckedAt": "2026-12-26T13:11:29+00:00",
+      "lastCheckedAt": "2026-12-26T18:07:49+00:00",
       "attempts": 2,
       "reasons": [
         {
@@ -52487,8 +52491,8 @@
       "reportedDate": "2026-12-04",
       "publisher": "ITmedia NEWS 全新着",
       "firstSeenAt": "2026-12-04T19:08:10+00:00",
-      "lastCheckedAt": "2026-12-24T23:29:34+00:00",
-      "attempts": 10,
+      "lastCheckedAt": "2026-12-26T18:07:49+00:00",
+      "attempts": 11,
       "reasons": [
         {
           "url": "https://www.rakuten-sec.co.jp/web/info/info20261204-02.html",
@@ -52505,8 +52509,8 @@
       "reportedDate": "2026-12-04",
       "publisher": "ITmedia NEWS 全新着",
       "firstSeenAt": "2026-12-04T19:08:10+00:00",
-      "lastCheckedAt": "2026-12-24T23:29:34+00:00",
-      "attempts": 10,
+      "lastCheckedAt": "2026-12-26T18:07:49+00:00",
+      "attempts": 11,
       "reasons": [
         {
           "url": "https://109cinemas.net/acrp-maintenance/files/info-1207.html",
@@ -52595,7 +52599,7 @@
       "reportedDate": "2026-12-07",
       "publisher": "ScanNetSecurity",
       "firstSeenAt": "2026-12-07T00:18:06+00:00",
-      "lastCheckedAt": "2026-12-24T23:29:34+00:00",
+      "lastCheckedAt": "2026-12-26T18:07:49+00:00",
       "attempts": 0,
       "reasons": [
         {
@@ -52723,7 +52727,7 @@
       "reportedDate": "2026-12-09",
       "publisher": "ITmedia NEWS セキュリティ",
       "firstSeenAt": "2026-12-07T09:52:39+00:00",
-      "lastCheckedAt": "2026-12-24T23:29:34+00:00",
+      "lastCheckedAt": "2026-12-26T18:07:49+00:00",
       "attempts": 0,
       "reasons": [
         {
@@ -53415,7 +53419,7 @@
       "reportedDate": "2026-12-10",
       "publisher": "INTERNET Watch",
       "firstSeenAt": "2026-12-10T14:31:10+00:00",
-      "lastCheckedAt": "2026-12-24T23:29:34+00:00",
+      "lastCheckedAt": "2026-12-26T18:07:49+00:00",
       "attempts": 0,
       "reasons": [
         {
@@ -53433,16 +53437,16 @@
       "reportedDate": "2026-12-10",
       "publisher": "ITmedia NEWS 全新着",
       "firstSeenAt": "2026-12-10T14:31:10+00:00",
-      "lastCheckedAt": "2026-12-24T23:29:34+00:00",
-      "attempts": 8,
+      "lastCheckedAt": "2026-12-26T18:07:49+00:00",
+      "attempts": 9,
       "reasons": [
-        {
-          "url": "https://news.fighters.co.jp/news/105/",
-          "reason": "ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed"
-        },
         {
           "url": "https://nhn-techorus-support.zendesk.com/hc/ja/articles/65139309710105--%E7%AC%AC3%E5%A0%B1-MMDS-%E4%B8%8D%E6%AD%A3%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9%E3%81%AB%E4%BC%B4%E3%81%86%E5%80%8B%E4%BA%BA%E6%83%85%E5%A0%B1%E6%BC%8F%E6%B4%A9%E3%81%AE%E5%8F%AF%E8%83%BD%E6%80%A7%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6",
           "reason": "HTTPError: HTTP Error 403: Forbidden"
+        },
+        {
+          "url": "https://news.fighters.co.jp/news/105/",
+          "reason": "ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed"
         }
       ],
       "classification": "fetch_failed",
@@ -53455,8 +53459,8 @@
       "reportedDate": "2026-12-10",
       "publisher": "ITmedia NEWS 全新着",
       "firstSeenAt": "2026-12-10T14:31:10+00:00",
-      "lastCheckedAt": "2026-12-24T23:29:34+00:00",
-      "attempts": 8,
+      "lastCheckedAt": "2026-12-26T18:07:49+00:00",
+      "attempts": 9,
       "reasons": [
         {
           "url": "https://www.oro.com/ja/pressrelease/2026/2026120902.html",
@@ -53473,8 +53477,8 @@
       "reportedDate": "2026-12-10",
       "publisher": "ITmedia NEWS 全新着",
       "firstSeenAt": "2026-12-10T14:31:10+00:00",
-      "lastCheckedAt": "2026-12-24T23:29:34+00:00",
-      "attempts": 8,
+      "lastCheckedAt": "2026-12-26T18:07:49+00:00",
+      "attempts": 9,
       "reasons": [
         {
           "url": "https://www.yamada-denki.jp/information/pdf/261209_1.pdf",
@@ -54043,7 +54047,7 @@
       "reportedDate": "2026-12-14",
       "publisher": "ScanNetSecurity",
       "firstSeenAt": "2026-12-14T10:47:34+00:00",
-      "lastCheckedAt": "2026-12-24T23:29:34+00:00",
+      "lastCheckedAt": "2026-12-26T18:07:49+00:00",
       "attempts": 0,
       "reasons": [
         {
@@ -54061,7 +54065,7 @@
       "reportedDate": "2026-12-14",
       "publisher": "ScanNetSecurity",
       "firstSeenAt": "2026-12-14T10:47:34+00:00",
-      "lastCheckedAt": "2026-12-24T23:29:34+00:00",
+      "lastCheckedAt": "2026-12-26T18:07:49+00:00",
       "attempts": 0,
       "reasons": [
         {
@@ -54079,7 +54083,7 @@
       "reportedDate": "2026-12-14",
       "publisher": "ScanNetSecurity",
       "firstSeenAt": "2026-12-14T10:47:34+00:00",
-      "lastCheckedAt": "2026-12-24T23:29:34+00:00",
+      "lastCheckedAt": "2026-12-26T18:07:49+00:00",
       "attempts": 0,
       "reasons": [
         {
@@ -54097,7 +54101,7 @@
       "reportedDate": "2026-12-14",
       "publisher": "ScanNetSecurity",
       "firstSeenAt": "2026-12-14T10:47:34+00:00",
-      "lastCheckedAt": "2026-12-24T23:29:34+00:00",
+      "lastCheckedAt": "2026-12-26T18:07:49+00:00",
       "attempts": 0,
       "reasons": [
         {
@@ -54115,7 +54119,7 @@
       "reportedDate": "2026-12-14",
       "publisher": "ScanNetSecurity",
       "firstSeenAt": "2026-12-14T10:47:34+00:00",
-      "lastCheckedAt": "2026-12-24T23:29:34+00:00",
+      "lastCheckedAt": "2026-12-26T18:07:49+00:00",
       "attempts": 0,
       "reasons": [
         {
@@ -54133,7 +54137,7 @@
       "reportedDate": "2026-12-14",
       "publisher": "ScanNetSecurity",
       "firstSeenAt": "2026-12-14T10:47:34+00:00",
-      "lastCheckedAt": "2026-12-24T23:29:34+00:00",
+      "lastCheckedAt": "2026-12-26T18:07:49+00:00",
       "attempts": 0,
       "reasons": [
         {
@@ -54151,15 +54155,15 @@
       "reportedDate": "2026-12-14",
       "publisher": "INTERNET Watch",
       "firstSeenAt": "2026-12-14T10:47:34+00:00",
-      "lastCheckedAt": "2026-12-24T23:29:34+00:00",
+      "lastCheckedAt": "2026-12-26T18:07:49+00:00",
       "attempts": 1,
       "reasons": [
         {
           "url": "https://internet.watch.impress.co.jp/docs/news/2164597.html",
-          "reason": "IncompleteRead: IncompleteRead(10074 bytes read)"
+          "reason": "No direct official announcement link found"
         }
       ],
-      "classification": "needs_review",
+      "classification": "needs_source_lookup",
       "reason": "自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。",
       "recordIds": []
     },
@@ -54169,15 +54173,15 @@
       "reportedDate": "2026-12-14",
       "publisher": "INTERNET Watch",
       "firstSeenAt": "2026-12-14T10:47:34+00:00",
-      "lastCheckedAt": "2026-12-24T23:29:34+00:00",
+      "lastCheckedAt": "2026-12-26T18:07:49+00:00",
       "attempts": 1,
       "reasons": [
         {
           "url": "https://internet.watch.impress.co.jp/docs/news/2164487.html",
-          "reason": "IncompleteRead: IncompleteRead(10010 bytes read)"
+          "reason": "No direct official announcement link found"
         }
       ],
-      "classification": "needs_review",
+      "classification": "needs_source_lookup",
       "reason": "自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。",
       "recordIds": []
     },
@@ -54187,7 +54191,7 @@
       "reportedDate": "2026-12-14",
       "publisher": "INTERNET Watch",
       "firstSeenAt": "2026-12-14T10:47:34+00:00",
-      "lastCheckedAt": "2026-12-24T23:29:34+00:00",
+      "lastCheckedAt": "2026-12-26T18:07:49+00:00",
       "attempts": 0,
       "reasons": [
         {
@@ -54205,8 +54209,8 @@
       "reportedDate": "2026-12-14",
       "publisher": "ITmedia NEWS 全新着",
       "firstSeenAt": "2026-12-14T10:47:34+00:00",
-      "lastCheckedAt": "2026-12-24T23:29:34+00:00",
-      "attempts": 7,
+      "lastCheckedAt": "2026-12-26T18:07:49+00:00",
+      "attempts": 8,
       "reasons": [
         {
           "url": "https://www.itmedia.co.jp/news/article/2612/14/2000004016/",
@@ -54223,16 +54227,16 @@
       "reportedDate": "2026-12-14",
       "publisher": "ITmedia Mobile",
       "firstSeenAt": "2026-12-14T10:47:34+00:00",
-      "lastCheckedAt": "2026-12-24T23:29:34+00:00",
-      "attempts": 7,
+      "lastCheckedAt": "2026-12-26T18:07:49+00:00",
+      "attempts": 8,
       "reasons": [
-        {
-          "url": "https://www.yodobashi.co.jp/",
-          "reason": "ValueError: Only public HTTPS sources are allowed"
-        },
         {
           "url": "https://global.yodobashi/announcement/2382/",
           "reason": "ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed"
+        },
+        {
+          "url": "https://www.yodobashi.co.jp/",
+          "reason": "ValueError: Only public HTTPS sources are allowed"
         }
       ],
       "classification": "needs_review",
@@ -54245,8 +54249,8 @@
       "reportedDate": "2026-12-14",
       "publisher": "ITmedia Mobile",
       "firstSeenAt": "2026-12-14T10:47:34+00:00",
-      "lastCheckedAt": "2026-12-24T23:29:34+00:00",
-      "attempts": 7,
+      "lastCheckedAt": "2026-12-26T18:07:49+00:00",
+      "attempts": 8,
       "reasons": [
         {
           "url": "https://www.ana.co.jp/ja/jp/special-notice/001661.html",
@@ -54263,8 +54267,8 @@
       "reportedDate": "2026-12-14",
       "publisher": "ITmedia NEWS 全新着",
       "firstSeenAt": "2026-12-14T10:47:34+00:00",
-      "lastCheckedAt": "2026-12-24T23:29:34+00:00",
-      "attempts": 7,
+      "lastCheckedAt": "2026-12-26T18:07:49+00:00",
+      "attempts": 8,
       "reasons": [
         {
           "url": "https://global.yodobashi/announcement/2382/hl=ja",
@@ -54281,16 +54285,16 @@
       "reportedDate": "2026-12-14",
       "publisher": "ITmedia NEWS 全新着",
       "firstSeenAt": "2026-12-14T10:47:34+00:00",
-      "lastCheckedAt": "2026-12-24T23:29:34+00:00",
-      "attempts": 7,
+      "lastCheckedAt": "2026-12-26T18:07:49+00:00",
+      "attempts": 8,
       "reasons": [
-        {
-          "url": "https://www.onamae.com/news/article/11706/",
-          "reason": "ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed"
-        },
         {
           "url": "https://www.conoha.jp/wing/news/",
           "reason": "HTTPError: HTTP Error 403: Forbidden"
+        },
+        {
+          "url": "https://www.onamae.com/news/article/11706/",
+          "reason": "ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed"
         }
       ],
       "classification": "fetch_failed",
@@ -54303,27 +54307,27 @@
       "reportedDate": "2026-12-13",
       "publisher": "innovaTopia",
       "firstSeenAt": "2026-12-14T10:47:34+00:00",
-      "lastCheckedAt": "2026-12-24T23:29:34+00:00",
-      "attempts": 7,
+      "lastCheckedAt": "2026-12-26T18:07:49+00:00",
+      "attempts": 8,
       "reasons": [
         {
-          "url": "https://www.aviationwire.jp/archives/356367",
+          "url": "https://www.ana.co.jp/ja/jp/guide/amc/flightmile/",
           "reason": "ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed"
         },
         {
-          "url": "https://www.watch.impress.co.jp/docs/news/2164360.html",
+          "url": "https://www.ana.co.jp/ja/jp/guide/attention/phishing/notice/",
           "reason": "ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed"
         },
         {
-          "url": "https://news.livedoor.com/topics/detail/33049935/",
+          "url": "https://www.ana.co.jp/ja/jp/guide/attention/security/webpasswords/",
           "reason": "ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed"
         },
         {
-          "url": "https://www.ana.co.jp/ja/jp/special-notice/001661.html?p1=top&p2=ja&p3=global",
-          "reason": "ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed"
+          "url": "https://www.yamato-hd.co.jp/important/info_261212_1.html",
+          "reason": "HTTPError: HTTP Error 404: Not Found"
         },
         {
-          "url": "https://www.anacargo.jp/ja/news/ana_fly_cargo_227235.html",
+          "url": "https://www.anahd.co.jp/group/pr/202610/notification.html",
           "reason": "ValueError: Cross-domain redirect requires review"
         },
         {
@@ -54331,7 +54335,7 @@
           "reason": "Remaining official links deferred by the per-run/per-article limit"
         }
       ],
-      "classification": "needs_review",
+      "classification": "fetch_failed",
       "reason": "自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。",
       "recordIds": []
     },
@@ -54595,7 +54599,7 @@
       "reportedDate": "2026-12-16",
       "publisher": "ScanNetSecurity",
       "firstSeenAt": "2026-12-16T04:21:43+00:00",
-      "lastCheckedAt": "2026-12-24T23:29:34+00:00",
+      "lastCheckedAt": "2026-12-26T18:07:49+00:00",
       "attempts": 0,
       "reasons": [
         {
@@ -54613,8 +54617,8 @@
       "reportedDate": "2026-12-16",
       "publisher": "ScanNetSecurity",
       "firstSeenAt": "2026-12-16T04:21:43+00:00",
-      "lastCheckedAt": "2026-12-24T23:29:34+00:00",
-      "attempts": 7,
+      "lastCheckedAt": "2026-12-26T18:07:49+00:00",
+      "attempts": 8,
       "reasons": [
         {
           "url": "https://tower.jp/information",
@@ -55179,8 +55183,8 @@
       "reportedDate": "2026-12-17",
       "publisher": "Security NEXT 月別記事",
       "firstSeenAt": "2026-12-17T21:17:14+00:00",
-      "lastCheckedAt": "2026-12-24T23:29:34+00:00",
-      "attempts": 6,
+      "lastCheckedAt": "2026-12-26T18:07:49+00:00",
+      "attempts": 7,
       "reasons": [
         {
           "url": "https://www.justsystems.com/jp/",
@@ -55637,9 +55641,13 @@
       "reportedDate": "2026-12-21",
       "publisher": "ITmedia NEWS 全新着",
       "firstSeenAt": "2026-12-21T08:59:07+00:00",
-      "lastCheckedAt": "2026-12-24T23:29:34+00:00",
-      "attempts": 3,
+      "lastCheckedAt": "2026-12-26T18:07:49+00:00",
+      "attempts": 4,
       "reasons": [
+        {
+          "url": "https://www.softbank.jp/business/news/2026/1218-01",
+          "reason": "ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed"
+        },
         {
           "url": "https://www.yamaguchibank.co.jp/portal/information/archive/016829.html",
           "reason": "ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed"
@@ -55649,23 +55657,11 @@
           "reason": "ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed"
         },
         {
-          "url": "https://www.kitakyushubank.co.jp/portal/information/archive/016831.html",
-          "reason": "ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed"
-        },
-        {
-          "url": "https://www.himegin.co.jp/new_info/20261218_2.html",
-          "reason": "ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed"
-        },
-        {
-          "url": "https://www.miyagin.co.jp/topics/info/388704",
-          "reason": "HTTPError: HTTP Error 404: Not Found"
-        },
-        {
           "url": "https://www.itmedia.co.jp/news/article/2612/21/2000004225/",
           "reason": "Remaining official links deferred by the per-run/per-article limit"
         }
       ],
-      "classification": "fetch_failed",
+      "classification": "needs_review",
       "reason": "自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。",
       "recordIds": []
     },
@@ -55675,11 +55671,11 @@
       "reportedDate": "2026-12-21",
       "publisher": "Security NEXT 月別記事",
       "firstSeenAt": "2026-12-21T19:01:16+00:00",
-      "lastCheckedAt": "2026-12-25T06:07:01+00:00",
-      "attempts": 3,
+      "lastCheckedAt": "2026-12-26T18:07:49+00:00",
+      "attempts": 4,
       "reasons": [
         {
-          "url": "https://www.lacoste.jp/important-annoucement",
+          "url": "https://www.lacoste.jp/important-annoucement-2",
           "reason": "ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed"
         }
       ],
@@ -55995,8 +55991,8 @@
       "reportedDate": "2026-12-23",
       "publisher": "ScanNetSecurity",
       "firstSeenAt": "2026-12-23T02:25:11+00:00",
-      "lastCheckedAt": "2026-12-24T23:29:34+00:00",
-      "attempts": 1,
+      "lastCheckedAt": "2026-12-26T18:07:49+00:00",
+      "attempts": 2,
       "reasons": [
         {
           "url": "https://scan.netsecurity.ne.jp/article/2026/12/23/57141.html",
@@ -56013,7 +56009,7 @@
       "reportedDate": "2026-12-23",
       "publisher": "ScanNetSecurity",
       "firstSeenAt": "2026-12-23T02:25:11+00:00",
-      "lastCheckedAt": "2026-12-24T23:29:34+00:00",
+      "lastCheckedAt": "2026-12-26T18:07:49+00:00",
       "attempts": 0,
       "reasons": [
         {
@@ -56031,7 +56027,7 @@
       "reportedDate": "2026-12-23",
       "publisher": "ScanNetSecurity",
       "firstSeenAt": "2026-12-23T02:25:11+00:00",
-      "lastCheckedAt": "2026-12-24T23:29:34+00:00",
+      "lastCheckedAt": "2026-12-26T18:07:49+00:00",
       "attempts": 0,
       "reasons": [
         {
@@ -56049,7 +56045,7 @@
       "reportedDate": "2026-12-23",
       "publisher": "ScanNetSecurity",
       "firstSeenAt": "2026-12-23T02:25:11+00:00",
-      "lastCheckedAt": "2026-12-24T23:29:34+00:00",
+      "lastCheckedAt": "2026-12-26T18:07:49+00:00",
       "attempts": 0,
       "reasons": [
         {
@@ -56067,7 +56063,7 @@
       "reportedDate": "2026-12-23",
       "publisher": "ScanNetSecurity",
       "firstSeenAt": "2026-12-23T02:25:11+00:00",
-      "lastCheckedAt": "2026-12-24T23:29:34+00:00",
+      "lastCheckedAt": "2026-12-26T18:07:49+00:00",
       "attempts": 0,
       "reasons": [
         {
@@ -56085,7 +56081,7 @@
       "reportedDate": "2026-12-23",
       "publisher": "ScanNetSecurity",
       "firstSeenAt": "2026-12-23T02:25:11+00:00",
-      "lastCheckedAt": "2026-12-24T23:29:34+00:00",
+      "lastCheckedAt": "2026-12-26T18:07:49+00:00",
       "attempts": 0,
       "reasons": [
         {
@@ -56103,7 +56099,7 @@
       "reportedDate": "2026-12-23",
       "publisher": "ScanNetSecurity",
       "firstSeenAt": "2026-12-23T02:25:11+00:00",
-      "lastCheckedAt": "2026-12-24T23:29:34+00:00",
+      "lastCheckedAt": "2026-12-26T18:07:49+00:00",
       "attempts": 0,
       "reasons": [
         {
@@ -56121,7 +56117,7 @@
       "reportedDate": "2026-12-23",
       "publisher": "ScanNetSecurity",
       "firstSeenAt": "2026-12-23T02:25:11+00:00",
-      "lastCheckedAt": "2026-12-24T23:29:34+00:00",
+      "lastCheckedAt": "2026-12-26T18:07:49+00:00",
       "attempts": 0,
       "reasons": [
         {
@@ -56139,7 +56135,7 @@
       "reportedDate": "2026-12-23",
       "publisher": "ScanNetSecurity",
       "firstSeenAt": "2026-12-23T02:25:11+00:00",
-      "lastCheckedAt": "2026-12-24T23:29:34+00:00",
+      "lastCheckedAt": "2026-12-26T18:07:49+00:00",
       "attempts": 0,
       "reasons": [
         {
@@ -56157,7 +56153,7 @@
       "reportedDate": "2026-12-23",
       "publisher": "ScanNetSecurity",
       "firstSeenAt": "2026-12-23T02:25:11+00:00",
-      "lastCheckedAt": "2026-12-24T23:29:34+00:00",
+      "lastCheckedAt": "2026-12-26T18:07:49+00:00",
       "attempts": 0,
       "reasons": [
         {
@@ -56175,7 +56171,7 @@
       "reportedDate": "2026-12-23",
       "publisher": "ScanNetSecurity",
       "firstSeenAt": "2026-12-23T02:25:11+00:00",
-      "lastCheckedAt": "2026-12-24T23:29:34+00:00",
+      "lastCheckedAt": "2026-12-26T18:07:49+00:00",
       "attempts": 0,
       "reasons": [
         {
@@ -56193,7 +56189,7 @@
       "reportedDate": "2026-12-23",
       "publisher": "ITmedia NEWS 全新着",
       "firstSeenAt": "2026-12-23T02:25:11+00:00",
-      "lastCheckedAt": "2026-12-24T23:29:34+00:00",
+      "lastCheckedAt": "2026-12-26T18:07:49+00:00",
       "attempts": 0,
       "reasons": [
         {
@@ -56211,8 +56207,8 @@
       "reportedDate": "2026-12-23",
       "publisher": "ITmedia NEWS 全新着",
       "firstSeenAt": "2026-12-23T02:25:11+00:00",
-      "lastCheckedAt": "2026-12-24T23:29:34+00:00",
-      "attempts": 2,
+      "lastCheckedAt": "2026-12-26T18:07:49+00:00",
+      "attempts": 3,
       "reasons": [
         {
           "url": "https://store.united-arrows.co.jp/information/vhboig00000004i3.html",
@@ -56229,8 +56225,8 @@
       "reportedDate": "2026-12-23",
       "publisher": "ITmedia NEWS 全新着",
       "firstSeenAt": "2026-12-23T02:25:11+00:00",
-      "lastCheckedAt": "2026-12-24T23:29:34+00:00",
-      "attempts": 2,
+      "lastCheckedAt": "2026-12-26T18:07:49+00:00",
+      "attempts": 3,
       "reasons": [
         {
           "url": "https://www.nhk.or.jp/info/pressrelease/assets/pdf/2026/20261222informationleak.pdf",
@@ -56247,7 +56243,7 @@
       "reportedDate": "2026-12-23",
       "publisher": "INTERNET Watch",
       "firstSeenAt": "2026-12-23T10:09:18+00:00",
-      "lastCheckedAt": "2026-12-25T06:07:01+00:00",
+      "lastCheckedAt": "2026-12-26T18:07:49+00:00",
       "attempts": 0,
       "reasons": [
         {
@@ -56265,8 +56261,8 @@
       "reportedDate": "2026-12-23",
       "publisher": "ITmedia NEWS 全新着",
       "firstSeenAt": "2026-12-23T10:09:18+00:00",
-      "lastCheckedAt": "2026-12-25T06:07:01+00:00",
-      "attempts": 2,
+      "lastCheckedAt": "2026-12-26T18:07:49+00:00",
+      "attempts": 3,
       "reasons": [
         {
           "url": "https://jmsb.or.jp/kiko_news/%e3%80%88new%e3%80%89%e5%80%8b%e4%ba%ba%e6%83%85%e5%a0%b1%e6%bc%8f%e3%81%88%e3%81%84%e3%81%ab%e9%96%a2%e3%81%99%e3%82%8b%e3%81%8a%e7%9f%a5%e3%82%89%e3%81%9b%e3%81%a8%e3%81%8a%e8%a9%ab%e3%81%b3/",
@@ -56633,7 +56629,7 @@
       "reportedDate": "2026-12-25",
       "publisher": "ScanNetSecurity",
       "firstSeenAt": "2026-12-24T23:29:34+00:00",
-      "lastCheckedAt": "2026-12-24T23:29:34+00:00",
+      "lastCheckedAt": "2026-12-26T18:07:49+00:00",
       "attempts": 0,
       "reasons": [
         {
@@ -56651,7 +56647,7 @@
       "reportedDate": "2026-12-25",
       "publisher": "ScanNetSecurity",
       "firstSeenAt": "2026-12-24T23:29:34+00:00",
-      "lastCheckedAt": "2026-12-24T23:29:34+00:00",
+      "lastCheckedAt": "2026-12-26T18:07:49+00:00",
       "attempts": 0,
       "reasons": [
         {
@@ -56669,7 +56665,7 @@
       "reportedDate": "2026-12-25",
       "publisher": "ScanNetSecurity",
       "firstSeenAt": "2026-12-24T23:29:34+00:00",
-      "lastCheckedAt": "2026-12-24T23:29:34+00:00",
+      "lastCheckedAt": "2026-12-26T18:07:49+00:00",
       "attempts": 0,
       "reasons": [
         {
@@ -56687,19 +56683,19 @@
       "reportedDate": "2026-12-24",
       "publisher": "innovaTopia",
       "firstSeenAt": "2026-12-24T23:29:34+00:00",
-      "lastCheckedAt": "2026-12-24T23:29:34+00:00",
-      "attempts": 1,
+      "lastCheckedAt": "2026-12-26T18:07:49+00:00",
+      "attempts": 2,
       "reasons": [
+        {
+          "url": "https://vps.xserver.ne.jp/support/news_detail.php?view_id=20287",
+          "reason": "ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed"
+        },
         {
           "url": "https://www.onamae.com/news/article/11741",
           "reason": "ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed"
         },
         {
           "url": "https://vps.xserver.ne.jp/support/news_detail.php?view_id=20019",
-          "reason": "ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed"
-        },
-        {
-          "url": "https://www.onamae.com/news/article/11744",
           "reason": "ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed"
         },
         {
@@ -56717,28 +56713,20 @@
       "reportedDate": "2026-12-24",
       "publisher": "innovaTopia",
       "firstSeenAt": "2026-12-24T23:29:34+00:00",
-      "lastCheckedAt": "2026-12-24T23:29:34+00:00",
-      "attempts": 1,
+      "lastCheckedAt": "2026-12-26T18:07:49+00:00",
+      "attempts": 2,
       "reasons": [
         {
-          "url": "https://japan.kfc.co.jp/news_release/8208",
-          "reason": "ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed"
-        },
-        {
-          "url": "https://cts.dospara.co.jp/5press/share_info.php?id=3766",
+          "url": "https://cts.dospara.co.jp/5press/share_info.php?id=3765",
           "reason": "HTTPError: HTTP Error 403: Forbidden"
         },
         {
-          "url": "https://about.janpara.co.jp/wp-content/uploads/2026/12/%E6%A5%AD%E5%8B%99%E5%A7%94%E8%A8%97%E5%85%88%E7%B5%8C%E7%94%B1%E3%81%AE%E4%B8%8D%E6%AD%A3%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9%E3%81%AB%E3%82%88%E3%82%8B%E5%80%8B%E4%BA%BA%E6%83%85%E5%A0%B1%E3%81%AE%E6%BC%8F%E3%81%88%E3%81%84%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B.pdf",
+          "url": "https://www.cainz.co.jp/news/19400/",
           "reason": "ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed"
         },
         {
-          "url": "https://millionlive-theaterdays.idolmaster-official.jp/announce/",
+          "url": "https://www.techno-edge.net/article/2026/12/24/6145.html",
           "reason": "ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed"
-        },
-        {
-          "url": "https://livepocket.co.jp/news/88/",
-          "reason": "HTTPError: HTTP Error 404: Not Found"
         },
         {
           "url": "https://innovatopia.jp/cyber-security/cyber-security-news/124039/",
@@ -56755,7 +56743,7 @@
       "reportedDate": "2026-12-25",
       "publisher": "INTERNET Watch",
       "firstSeenAt": "2026-12-25T06:07:01+00:00",
-      "lastCheckedAt": "2026-12-25T06:07:01+00:00",
+      "lastCheckedAt": "2026-12-26T18:07:49+00:00",
       "attempts": 0,
       "reasons": [
         {
@@ -57167,7 +57155,7 @@
       "reportedDate": "2026-10-15",
       "publisher": "TDnet",
       "firstSeenAt": "2026-10-16T23:42:45+00:00",
-      "lastCheckedAt": "2026-12-23T17:24:23+00:00",
+      "lastCheckedAt": "2026-12-26T18:10:23+00:00",
       "reasons": [
         {
           "url": "https://www.release.tdnet.info/inbs/140120261014550839.pdf",
@@ -57235,7 +57223,7 @@
       "reportedDate": "2026-10-13",
       "publisher": "TDnet",
       "firstSeenAt": "2026-10-16T23:42:45+00:00",
-      "lastCheckedAt": "2026-12-23T17:24:23+00:00",
+      "lastCheckedAt": "2026-12-26T18:10:23+00:00",
       "reasons": [
         {
           "url": "https://www.release.tdnet.info/inbs/140120261013549964.pdf",
@@ -57303,7 +57291,7 @@
       "reportedDate": "2026-10-09",
       "publisher": "TDnet",
       "firstSeenAt": "2026-10-16T23:45:02+00:00",
-      "lastCheckedAt": "2026-12-23T17:24:23+00:00",
+      "lastCheckedAt": "2026-12-26T18:10:23+00:00",
       "reasons": [
         {
           "url": "https://www.release.tdnet.info/inbs/140120261009548970.pdf",
@@ -57439,7 +57427,7 @@
       "reportedDate": "2026-09-30",
       "publisher": "TDnet",
       "firstSeenAt": "2026-10-17T01:20:43+00:00",
-      "lastCheckedAt": "2026-12-23T17:24:23+00:00",
+      "lastCheckedAt": "2026-12-26T18:10:23+00:00",
       "reasons": [
         {
           "url": "https://www.release.tdnet.info/inbs/140120260930543544.pdf",
@@ -57626,7 +57614,7 @@
       "reportedDate": "2026-10-19",
       "publisher": "TDnet",
       "firstSeenAt": "2026-10-20T13:33:24+00:00",
-      "lastCheckedAt": "2026-12-23T17:24:23+00:00",
+      "lastCheckedAt": "2026-12-26T18:10:23+00:00",
       "reasons": [
         {
           "url": "https://www.release.tdnet.info/inbs/140120261019552813.pdf",
@@ -58102,7 +58090,7 @@
       "reportedDate": "2026-10-28",
       "publisher": "TDnet",
       "firstSeenAt": "2026-10-28T09:04:35+00:00",
-      "lastCheckedAt": "2026-12-23T17:24:23+00:00",
+      "lastCheckedAt": "2026-12-26T18:10:23+00:00",
       "reasons": [
         {
           "url": "https://www.release.tdnet.info/inbs/140120261027557101.pdf",
@@ -58306,7 +58294,7 @@
       "reportedDate": "2026-11-02",
       "publisher": "TDnet",
       "firstSeenAt": "2026-11-02T10:21:38+00:00",
-      "lastCheckedAt": "2026-12-23T17:24:23+00:00",
+      "lastCheckedAt": "2026-12-26T18:10:23+00:00",
       "reasons": [
         {
           "url": "https://www.release.tdnet.info/inbs/140120261102563007.pdf",
@@ -59088,7 +59076,7 @@
       "reportedDate": "2026-12-14",
       "publisher": "TDnet",
       "firstSeenAt": "2026-12-14T10:49:33+00:00",
-      "lastCheckedAt": "2026-12-23T17:24:23+00:00",
+      "lastCheckedAt": "2026-12-26T18:10:23+00:00",
       "reasons": [
         {
           "url": "https://www.release.tdnet.info/inbs/140120261214595693.pdf",
