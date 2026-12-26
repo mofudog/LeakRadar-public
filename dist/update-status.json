@@ -1,13 +1,13 @@
 {
   "status": "partial",
-  "lastAttemptAt": "2026-12-25T19:52:24+00:00",
+  "lastAttemptAt": "2026-12-26T00:03:30+00:00",
   "lastSuccessAt": null,
-  "lastPartialSuccessAt": "2026-12-25T19:52:24+00:00",
-  "successfulFetches": 609,
-  "failedFetches": 160,
+  "lastPartialSuccessAt": "2026-12-26T00:03:30+00:00",
+  "successfulFetches": 610,
+  "failedFetches": 161,
   "changedReviewedSources": 147,
-  "automaticAnnouncements": 550,
-  "watchedDocumentCount": 716,
+  "automaticAnnouncements": 551,
+  "watchedDocumentCount": 718,
   "watchedIndexCount": 52,
   "schedule": "毎時（GitHub Actionsの遅延・停止があり得ます）",
   "errors": [
@@ -532,6 +532,10 @@
       "error": "HTTP Error 404: Not Found"
     },
     {
+      "url": "https://www.zurich.co.jp/aboutus/news/news/2026/1106/",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
       "url": "https://www.release.tdnet.info/inbs/140120261111573416.pdf",
       "error": "HTTP Error 404: Not Found"
     },
@@ -657,15 +661,15 @@
   "cloudRun": true,
   "retentionStart": "2023-12-26",
   "newsDiscovery": {
-    "lastAttemptAt": "2026-12-25T19:52:24+00:00",
+    "lastAttemptAt": "2026-12-26T00:03:30+00:00",
     "feedCount": 9,
     "successfulFeeds": 9,
     "successfulArchivePages": 1,
-    "newsCandidates": 2198,
+    "newsCandidates": 2200,
     "newsArticlesChecked": 70,
     "deferredNewsArticles": 0,
-    "officialFetches": 58,
-    "confirmedOfficialAnnouncements": 629,
+    "officialFetches": 97,
+    "confirmedOfficialAnnouncements": 630,
     "pendingNewsArticles": 1391,
     "skippedReviewedArticles": 25,
     "archiveCursors": {
@@ -709,7 +713,7 @@
       ]
     },
     "tdnet": {
-      "lastAttemptAt": "2026-12-25T19:54:47+00:00",
+      "lastAttemptAt": "2026-12-26T00:06:06+00:00",
       "listPagesChecked": 5,
       "documentsChecked": 20,
       "pendingListPages": 0,
@@ -718,20 +722,20 @@
   },
   "automaticSummaries": {
     "ready": 98,
-    "partial": 249,
+    "partial": 250,
     "pending": 252,
-    "fetchFailed": 126
+    "fetchFailed": 127
   },
   "aiSummary": {
     "status": "active",
     "model": "gemini-3.5-flash-lite",
     "requestsThisRun": 5,
     "requestsLast24Hours": 20,
-    "cachedSources": 172,
-    "acceptedSources": 1,
-    "noMatchingSources": 2,
-    "failedSources": 2,
-    "deferredSources": 172,
+    "cachedSources": 175,
+    "acceptedSources": 0,
+    "noMatchingSources": 0,
+    "failedSources": 5,
+    "deferredSources": 170,
     "lastError": "irrelevant_count",
     "dailySafetyLimit": 100,
     "runSafetyLimit": 5
