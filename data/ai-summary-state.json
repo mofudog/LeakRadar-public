@@ -2854,11 +2854,11 @@
       ]
     },
     "617492879d42c4d194c2fb2b1339be210c1c922db978d63b50612102d23d5a5e": {
-      "hash": "135f5f23193c08bf9ceb0bd6d72b78b29fbcfea9f02914dc16638b5d771ab86b",
+      "hash": "810f93bbd2736cb9ffc5c10d84e30a597bf21700b617ab9a61400c51b2cef684",
       "version": "gemini-excerpts-v1",
       "model": "gemini-3.5-flash-lite",
       "source": "https://www.jetro.go.jp/news/releases/2026/a6deaac68f2dbe3b.html",
-      "attemptedAt": "2026-12-16T04:21:43+00:00",
+      "attemptedAt": "2026-12-27T08:53:22+00:00",
       "state": "success",
       "passages": [
         {
@@ -4536,20 +4536,20 @@
       "version": "gemini-excerpts-v1",
       "model": "gemini-3.5-flash-lite",
       "source": "https://www.rakuten-sec.co.jp/web/company/newsrelease/pdf/press2026121101.pdf",
-      "attemptedAt": "2026-12-15T08:42:10+00:00",
+      "attemptedAt": "2026-12-27T08:53:22+00:00",
       "state": "failed",
-      "error": "irrelevant_output",
-      "retryAfter": 1797410530.0
+      "error": "ungrounded_output",
+      "retryAfter": 1798448002.0
     },
     "8db559cd6240d549a1d1b2801a7aeea7315d4b157f4ec7b12b2016dc5f5420e9": {
       "hash": "e7a1c69a52d76b3ceab05db3ece72543327c3af0dcbc0fe8c1c41c051296b8a8",
       "version": "gemini-excerpts-v1",
       "model": "gemini-3.5-flash-lite",
       "source": "https://www.release.tdnet.info/inbs/140120261214596095.pdf",
-      "attemptedAt": "2026-12-15T08:42:10+00:00",
+      "attemptedAt": "2026-12-27T08:53:22+00:00",
       "state": "failed",
       "error": "ungrounded_output",
-      "retryAfter": 1797410530.0
+      "retryAfter": 1798448002.0
     },
     "9bb4cb70601e0169570333f3dec18e749d4b0bbfea74253d77329af1e756b49e": {
       "hash": "a69355c8d1b3c3c7a9b3131f993c863a0946a968f09785338b40fe3706e88d38",
@@ -4565,10 +4565,10 @@
       "version": "gemini-excerpts-v1",
       "model": "gemini-3.5-flash-lite",
       "source": "https://www.release.tdnet.info/inbs/140120261214596253.pdf",
-      "attemptedAt": "2026-12-15T08:42:10+00:00",
+      "attemptedAt": "2026-12-27T08:53:22+00:00",
       "state": "failed",
-      "error": "ungrounded_output",
-      "retryAfter": 1797410530.0
+      "error": "irrelevant_count",
+      "retryAfter": 1798448002.0
     },
     "c2c75485025a736e42c37590b435b8c7df44734b2feed43cae5caf8d3bee8efc": {
       "hash": "e8744afe4a9bdf4aafa009e08f2db006e6498724bfb185024c6f92d82382e10d",
@@ -4598,10 +4598,14 @@
       "version": "gemini-excerpts-v1",
       "model": "gemini-3.5-flash-lite",
       "source": "https://www.release.tdnet.info/inbs/140120261215597049.pdf",
-      "attemptedAt": "2026-12-16T04:21:43+00:00",
-      "state": "failed",
-      "error": "irrelevant_output",
-      "retryAfter": 1797481303.0
+      "attemptedAt": "2026-12-27T08:53:22+00:00",
+      "state": "success",
+      "passages": [
+        {
+          "kind": "scale",
+          "quote": "対象件数 : 89,040名 (当社および関係会社の従業員等を含みます)"
+        }
+      ]
     },
     "add0bfbf3e9784e61e83a887f308d84918d04f56418635a660049988f4165508": {
       "hash": "1f685cdccca8514aa79093172a642e4c9e80ab7203e93247c5d6dec5470c4420",
@@ -5356,11 +5360,6 @@
     }
   },
   "requestTimes": [
-    1798264660.0,
-    1798264660.0,
-    1798264660.0,
-    1798264660.0,
-    1798264660.0,
     1798290689.0,
     1798290689.0,
     1798290689.0,
@@ -5380,6 +5379,11 @@
     1798335176.0,
     1798335176.0,
     1798335176.0,
-    1798335176.0
+    1798335176.0,
+    1798361602.0,
+    1798361602.0,
+    1798361602.0,
+    1798361602.0,
+    1798361602.0
   ]
 }
