@@ -520,11 +520,11 @@
       "retryAfter": 1797905436.0
     },
     "df48c8387515d4ed4eced23a728a188eeef9d1baf0bae24f15eab861551ba839": {
-      "hash": "e7b3d9cfadc0585a07be1d85c3007786bd251a8ffa7ad77bb75aadaf2abd1c79",
+      "hash": "e42bd97967fc6c104956902b70f638b75828113b9ac88eedf51b27f942fc641f",
       "version": "gemini-excerpts-v1",
       "model": "gemini-3.5-flash-lite",
       "source": "https://www.icc.co.jp/news/2026/20261017.html",
-      "attemptedAt": "2026-10-21T16:48:25+00:00",
+      "attemptedAt": "2026-12-28T19:06:17+00:00",
       "state": "success",
       "passages": []
     },
@@ -1507,11 +1507,11 @@
       ]
     },
     "6fb629299dc4ae482d8ac7be0a19f3e42a05d7b69450ae5c197867e9be08188d": {
-      "hash": "cc90d0cd668ecbdaee4b2c32e2e2ad775de4e67989e2c1f604ef422b55fd2638",
+      "hash": "0cff96cabde822bf5272ffbf141caf8b68930646c1ad76c49c813a49df0d9e2c",
       "version": "gemini-excerpts-v1",
       "model": "gemini-3.5-flash-lite",
       "source": "https://www.trustbank.co.jp/newsroom/news/news261019/",
-      "attemptedAt": "2026-10-23T19:44:59+00:00",
+      "attemptedAt": "2026-12-28T19:06:17+00:00",
       "state": "success",
       "passages": []
     },
@@ -2919,13 +2919,18 @@
       "retryAfter": 1794416675.0
     },
     "76e4debf3e7444dc907ddd5952a541ea2ad0400cff1e536d88629464e4469e10": {
-      "hash": "9f56c5404ffd123d7f4fb16ac976edf4ea94c9b674dad9e97c6f826058f24528",
+      "hash": "0633f962224fce01e1a8ea0a03d886691c2b140fa8a59492697c93a3685b714a",
       "version": "gemini-excerpts-v1",
       "model": "gemini-3.5-flash-lite",
       "source": "https://www.mkyosho.co.jp/news/2026/11/06/13-879/?list=1",
-      "attemptedAt": "2026-11-10T22:54:59+00:00",
+      "attemptedAt": "2026-12-28T19:06:17+00:00",
       "state": "success",
-      "passages": []
+      "passages": [
+        {
+          "kind": "items",
+          "quote": "アララ株式会社より、メール配信サーバーへの不正アクセスが確認され、弊社のお客様のメールアドレスも一部漏えいしたとの報告を受けました。"
+        }
+      ]
     },
     "0571bcd48058120277802de261a2dcf955da7d0a7d74825238008385b8c2be89": {
       "hash": "69d9c07fe29a52000ae0b3e77483be1c305153dc6baad5035aa2639237b6492a",
@@ -5415,19 +5420,28 @@
       "state": "failed",
       "error": "irrelevant_count",
       "retryAfter": 1798531946.0
+    },
+    "3500fbf967252b572996e2b0aa5084bb5ba41687703e886e34e766e97f10498d": {
+      "hash": "f740dbb408bf0d095b7f4938c20ea210f48c6c96bca98e185d4bf04db3e1aaeb",
+      "version": "gemini-excerpts-v1",
+      "model": "gemini-3.5-flash-lite",
+      "source": "https://www.release.tdnet.info/inbs/140120261228504583.pdf",
+      "attemptedAt": "2026-12-28T19:06:17+00:00",
+      "state": "success",
+      "passages": []
+    },
+    "d4573bfeb2c30c219d542213445a3fd5b47726a9d6fe4a326182e5615b58cb15": {
+      "hash": "84594de52536374d6da1a00c319c5d0d3d58b40d485473305d125ed935e6af25",
+      "version": "gemini-excerpts-v1",
+      "model": "gemini-3.5-flash-lite",
+      "source": "https://www.release.tdnet.info/inbs/140120261228504603.pdf",
+      "attemptedAt": "2026-12-28T19:06:17+00:00",
+      "state": "failed",
+      "error": "ungrounded_output",
+      "retryAfter": 1798571177.0
     }
   },
   "requestTimes": [
-    1798361602.0,
-    1798361602.0,
-    1798361602.0,
-    1798361602.0,
-    1798361602.0,
-    1798388082.0,
-    1798388082.0,
-    1798388082.0,
-    1798388082.0,
-    1798388082.0,
     1798404241.0,
     1798404241.0,
     1798404241.0,
@@ -5442,6 +5456,11 @@
     1798445546.0,
     1798445546.0,
     1798445546.0,
-    1798445546.0
+    1798445546.0,
+    1798484777.0,
+    1798484777.0,
+    1798484777.0,
+    1798484777.0,
+    1798484777.0
   ]
 }

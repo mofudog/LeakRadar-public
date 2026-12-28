@@ -1,20 +1,16 @@
 {
   "status": "partial",
-  "lastAttemptAt": "2026-12-28T08:12:26+00:00",
+  "lastAttemptAt": "2026-12-28T19:06:17+00:00",
   "lastSuccessAt": null,
-  "lastPartialSuccessAt": "2026-12-28T08:12:26+00:00",
-  "successfulFetches": 611,
-  "failedFetches": 174,
-  "changedReviewedSources": 158,
+  "lastPartialSuccessAt": "2026-12-28T19:06:17+00:00",
+  "successfulFetches": 610,
+  "failedFetches": 176,
+  "changedReviewedSources": 159,
   "automaticAnnouncements": 563,
-  "watchedDocumentCount": 731,
+  "watchedDocumentCount": 733,
   "watchedIndexCount": 52,
   "schedule": "毎時（GitHub Actionsの遅延・停止があり得ます）",
   "errors": [
-    {
-      "url": "https://scan.netsecurity.ne.jp/article/2026/12/23/57141.html",
-      "error": "HTTPError: HTTP Error 404: Not Found"
-    },
     {
       "url": "https://www.lashinbang.com/info/26357/",
       "error": "HTTP Error 403: Forbidden"
@@ -616,12 +612,20 @@
       "error": "HTTP Error 404: Not Found"
     },
     {
+      "url": "https://www.release.tdnet.info/inbs/140120261119583259.pdf",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://www.release.tdnet.info/inbs/140120261119583325.pdf",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
       "url": "https://www.rokkatei.co.jp/news/info/20261121-25796/",
       "error": "HTTP Error 404: Not Found"
     },
     {
       "url": "https://www.mf-shogyo.co.jp/pdf/info-20261126-95.pdf",
-      "error": "HTTP Error 503: Service Unavailable"
+      "error": "The read operation timed out"
     },
     {
       "url": "https://www.attenir.co.jp/news/pdf/news_20261126.pdf",
@@ -638,6 +642,10 @@
     {
       "url": "https://www.daiki-suisan.co.jp/files/optionallink/00000175_file.pdf",
       "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://www.intage.co.jp/news/9137/",
+      "error": "HTTP Error 503: Service Temporarily Unavailable"
     },
     {
       "url": "https://www.miyagin.co.jp/topics/info/388704",
@@ -711,18 +719,18 @@
   "fullyComprehensive": false,
   "summaryReviewedAt": "2026-10-25",
   "cloudRun": true,
-  "retentionStart": "2023-12-28",
+  "retentionStart": "2023-12-29",
   "newsDiscovery": {
-    "lastAttemptAt": "2026-12-28T08:12:26+00:00",
+    "lastAttemptAt": "2026-12-28T19:06:17+00:00",
     "feedCount": 9,
     "successfulFeeds": 9,
     "successfulArchivePages": 1,
-    "newsCandidates": 2216,
-    "newsArticlesChecked": 69,
+    "newsCandidates": 2217,
+    "newsArticlesChecked": 70,
     "deferredNewsArticles": 0,
-    "officialFetches": 89,
+    "officialFetches": 74,
     "confirmedOfficialAnnouncements": 643,
-    "pendingNewsArticles": 1405,
+    "pendingNewsArticles": 1404,
     "skippedReviewedArticles": 24,
     "archiveCursors": {
       "Security NEXT 月別記事": [
@@ -765,30 +773,30 @@
       ]
     },
     "tdnet": {
-      "lastAttemptAt": "2026-12-28T08:15:24+00:00",
+      "lastAttemptAt": "2026-12-28T19:08:49+00:00",
       "listPagesChecked": 3,
       "documentsChecked": 20,
       "pendingListPages": 0,
-      "pendingDocuments": 134
+      "pendingDocuments": 135
     }
   },
   "automaticSummaries": {
     "ready": 103,
-    "partial": 245,
-    "pending": 267,
-    "fetchFailed": 136
+    "partial": 242,
+    "pending": 270,
+    "fetchFailed": 139
   },
   "aiSummary": {
     "status": "active",
     "model": "gemini-3.5-flash-lite",
     "requestsThisRun": 5,
-    "requestsLast24Hours": 25,
-    "cachedSources": 174,
+    "requestsLast24Hours": 20,
+    "cachedSources": 172,
     "acceptedSources": 0,
-    "noMatchingSources": 0,
-    "failedSources": 5,
+    "noMatchingSources": 4,
+    "failedSources": 1,
     "deferredSources": 168,
-    "lastError": "irrelevant_count",
+    "lastError": "ungrounded_output",
     "dailySafetyLimit": 100,
     "runSafetyLimit": 5
   },
@@ -808,11 +816,11 @@
   "coverageReport": "data/coverage-report.json",
   "candidateTriageCounts": {
     "out_of_scope": 9,
-    "needs_source_lookup": 657,
+    "needs_source_lookup": 659,
     "reopened": 18,
-    "fetch_failed": 150,
+    "fetch_failed": 146,
     "covered": 6,
-    "needs_review": 697,
+    "needs_review": 699,
     "duplicate": 2
   },
   "reviewBoard": "data/coverage-review.md",
