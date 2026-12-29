@@ -1,16 +1,20 @@
 {
   "status": "partial",
-  "lastAttemptAt": "2026-12-29T11:04:29+00:00",
+  "lastAttemptAt": "2026-12-29T18:53:53+00:00",
   "lastSuccessAt": null,
-  "lastPartialSuccessAt": "2026-12-29T11:04:29+00:00",
-  "successfulFetches": 609,
-  "failedFetches": 179,
-  "changedReviewedSources": 157,
+  "lastPartialSuccessAt": "2026-12-29T18:53:53+00:00",
+  "successfulFetches": 601,
+  "failedFetches": 187,
+  "changedReviewedSources": 156,
   "automaticAnnouncements": 565,
   "watchedDocumentCount": 735,
   "watchedIndexCount": 52,
   "schedule": "毎時（GitHub Actionsの遅延・停止があり得ます）",
   "errors": [
+    {
+      "url": "https://www.lixil.co.jp/announce/notice-info-leak.htm",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
     {
       "url": "https://www.lashinbang.com/info/26357/",
       "error": "HTTP Error 403: Forbidden"
@@ -364,6 +368,10 @@
       "error": "HTTP Error 404: Not Found"
     },
     {
+      "url": "https://ssl.nihon-data.jp/new/news-13905/",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
       "url": "https://www.release.tdnet.info/inbs/140120261027557045.pdf",
       "error": "HTTP Error 404: Not Found"
     },
@@ -516,6 +524,10 @@
       "error": "HTTP Error 404: Not Found"
     },
     {
+      "url": "https://www.lixil.co.jp/announce/notice-info-leak-20261019.htm",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
       "url": "https://www.mitsuifudosan.co.jp/corporate/news/2026/1105/download/sonota/20261105.pdf",
       "error": "HTTP Error 503: Service Unavailable"
     },
@@ -632,6 +644,22 @@
       "error": "HTTP Error 404: Not Found"
     },
     {
+      "url": "https://www.release.tdnet.info/inbs/140120261120583076.pdf",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://www.release.tdnet.info/inbs/140120261120583955.pdf",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://www.release.tdnet.info/inbs/140120261120584369.pdf",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://www.release.tdnet.info/inbs/140120261120584383.pdf",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
       "url": "https://www.rokkatei.co.jp/news/info/20261121-25796/",
       "error": "HTTP Error 404: Not Found"
     },
@@ -684,6 +712,10 @@
       "error": "Source body could not be read"
     },
     {
+      "url": "https://www.lixil.co.jp/",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
       "url": "https://www.lashinbang.com/",
       "error": "HTTP Error 403: Forbidden"
     },
@@ -731,18 +763,18 @@
   "fullyComprehensive": false,
   "summaryReviewedAt": "2026-10-25",
   "cloudRun": true,
-  "retentionStart": "2023-12-29",
+  "retentionStart": "2023-12-30",
   "newsDiscovery": {
-    "lastAttemptAt": "2026-12-29T11:04:29+00:00",
+    "lastAttemptAt": "2026-12-29T18:53:53+00:00",
     "feedCount": 9,
     "successfulFeeds": 9,
     "successfulArchivePages": 1,
     "newsCandidates": 2226,
     "newsArticlesChecked": 70,
     "deferredNewsArticles": 0,
-    "officialFetches": 62,
+    "officialFetches": 90,
     "confirmedOfficialAnnouncements": 645,
-    "pendingNewsArticles": 1414,
+    "pendingNewsArticles": 1413,
     "skippedReviewedArticles": 24,
     "archiveCursors": {
       "Security NEXT 月別記事": [
@@ -785,35 +817,35 @@
       ]
     },
     "tdnet": {
-      "lastAttemptAt": "2026-12-29T11:07:01+00:00",
-      "listPagesChecked": 3,
+      "lastAttemptAt": "2026-12-29T18:56:45+00:00",
+      "listPagesChecked": 2,
       "documentsChecked": 20,
       "pendingListPages": 0,
-      "pendingDocuments": 137
+      "pendingDocuments": 138
     }
   },
   "automaticSummaries": {
     "ready": 103,
-    "partial": 241,
-    "pending": 273,
-    "fetchFailed": 142
+    "partial": 239,
+    "pending": 275,
+    "fetchFailed": 148
   },
   "aiSummary": {
     "status": "active",
     "model": "gemini-3.5-flash-lite",
     "requestsThisRun": 5,
-    "requestsLast24Hours": 15,
-    "cachedSources": 177,
+    "requestsLast24Hours": 20,
+    "cachedSources": 175,
     "acceptedSources": 0,
     "noMatchingSources": 0,
     "failedSources": 5,
-    "deferredSources": 170,
-    "lastError": "ungrounded_output",
+    "deferredSources": 163,
+    "lastError": "invalid_output",
     "dailySafetyLimit": 100,
     "runSafetyLimit": 5
   },
   "sourceRecovery": {
-    "fetches": 4,
+    "fetches": 5,
     "linkedDocuments": 15,
     "matchedAlternatives": 0,
     "pending": 4,
