@@ -1,16 +1,20 @@
 {
   "status": "partial",
-  "lastAttemptAt": "2026-12-31T11:01:35+00:00",
+  "lastAttemptAt": "2026-12-31T18:49:01+00:00",
   "lastSuccessAt": null,
-  "lastPartialSuccessAt": "2026-12-31T11:01:35+00:00",
-  "successfulFetches": 604,
-  "failedFetches": 191,
+  "lastPartialSuccessAt": "2026-12-31T18:49:01+00:00",
+  "successfulFetches": 603,
+  "failedFetches": 192,
   "changedReviewedSources": 153,
   "automaticAnnouncements": 571,
-  "watchedDocumentCount": 742,
+  "watchedDocumentCount": 741,
   "watchedIndexCount": 52,
   "schedule": "毎時（GitHub Actionsの遅延・停止があり得ます）",
   "errors": [
+    {
+      "url": "https://www.security-next.com/date/2027/01",
+      "error": "HTTPError: HTTP Error 404: Not Found"
+    },
     {
       "url": "https://www.lashinbang.com/info/26357/",
       "error": "HTTP Error 403: Forbidden"
@@ -779,21 +783,22 @@
   "fullyComprehensive": false,
   "summaryReviewedAt": "2026-10-25",
   "cloudRun": true,
-  "retentionStart": "2023-12-31",
+  "retentionStart": "2024-01-01",
   "newsDiscovery": {
-    "lastAttemptAt": "2026-12-31T11:01:35+00:00",
+    "lastAttemptAt": "2026-12-31T18:49:01+00:00",
     "feedCount": 9,
     "successfulFeeds": 9,
-    "successfulArchivePages": 1,
+    "successfulArchivePages": 0,
     "newsCandidates": 2227,
     "newsArticlesChecked": 70,
     "deferredNewsArticles": 0,
-    "officialFetches": 43,
+    "officialFetches": 89,
     "confirmedOfficialAnnouncements": 652,
-    "pendingNewsArticles": 1418,
+    "pendingNewsArticles": 1420,
     "skippedReviewedArticles": 24,
     "archiveCursors": {
       "Security NEXT 月別記事": [
+        "2026-12",
         "2026-11",
         "2026-10",
         "2026-09",
@@ -828,16 +833,15 @@
         "2024-04",
         "2024-03",
         "2024-02",
-        "2024-01",
-        "2023-12"
+        "2024-01"
       ]
     },
     "tdnet": {
-      "lastAttemptAt": "2026-12-31T11:04:00+00:00",
+      "lastAttemptAt": "2026-12-31T18:51:43+00:00",
       "listPagesChecked": 2,
       "documentsChecked": 20,
       "pendingListPages": 0,
-      "pendingDocuments": 140
+      "pendingDocuments": 141
     }
   },
   "automaticSummaries": {
@@ -855,13 +859,13 @@
     "acceptedSources": 0,
     "noMatchingSources": 0,
     "failedSources": 5,
-    "deferredSources": 158,
-    "lastError": "ungrounded_output",
+    "deferredSources": 157,
+    "lastError": "irrelevant_count",
     "dailySafetyLimit": 100,
     "runSafetyLimit": 5
   },
   "sourceRecovery": {
-    "fetches": 6,
+    "fetches": 5,
     "linkedDocuments": 15,
     "matchedAlternatives": 0,
     "pending": 4,
@@ -878,12 +882,12 @@
     "out_of_scope": 9,
     "needs_source_lookup": 663,
     "reopened": 18,
-    "fetch_failed": 150,
+    "fetch_failed": 149,
     "covered": 6,
-    "needs_review": 710,
+    "needs_review": 714,
     "duplicate": 2
   },
   "reviewBoard": "data/coverage-review.md",
-  "unresolvedNewsCandidates": 1541,
+  "unresolvedNewsCandidates": 1544,
   "deferredNewsCandidates": 0
 }
