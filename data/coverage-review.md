@@ -1,6 +1,6 @@
 # 収集候補の確認状況
 
-確認日時: 2026-12-30T22:08:43+00:00
+確認日時: 2026-12-31T02:46:09+00:00
 
 記事単位の件数です。未掲載事故数・企業数ではありません。元の候補と理由は削除せず保存します。
 
@@ -9,7 +9,7 @@
 - 掲載対象外: 9件
 - 取得失敗: 150件
 - 公式発表の発見待ち: 663件
-- 内容確認が必要: 711件
+- 内容確認が必要: 712件
 - 未処理: 0件
 - 再確認が必要: 18件
 
@@ -73,9 +73,9 @@
 
 自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
 
+- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://docs.mistral.ai/vibe/code/web/sandbox-environment>
 - 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/>
 - 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://docs.mistral.ai/vibe/code/web/github-repositories-permissions>
-- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://docs.mistral.ai/vibe/code/web/sandbox-environment>
 
 ### 「ショップサーブ」に不正アクセス、情報流出の可能性　全6サービスを停止、再開は未定
 
@@ -224,9 +224,9 @@
 
 自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
 
-- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://contact-cc.line.me/cmf/15879?continue_without_login=true>
 - 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.ikea.com/jp/ja/newsroom/corporate-news/20261225-data-breach-announce-pub97f63c00/>
 - 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.watch.impress.co.jp/docs/news/2168675.html>
+- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://contact-cc.line.me/cmf/15879?continue_without_login=true>
 
 ### イオンネットスーパーに不正アクセス、再開は未定　停止前に確定した注文は予定通り配達
 
@@ -236,8 +236,8 @@
 
 自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
 
-- 取得結果: ValueError: PDF metadata needs review: publisher=True, date=False, title=True / <https://www.aeonretail.jp/pdf/261228R_0.pdf>
 - 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://shop.aeon.com/netsuper/>
+- 取得結果: ValueError: PDF metadata needs review: publisher=True, date=False, title=True / <https://www.aeonretail.jp/pdf/261228R_0.pdf>
 
 ### 進研ゼミ中学講座に不正アクセス、ベネッセが第二報　会員番号22,863件、個人・学校向けデジタルサービスは停止中
 
@@ -247,10 +247,10 @@
 
 自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
 
+- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://faq.benesse.co.jp/info_and_news/show/1858?site_domain=ikkan>
+- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://faq.benesse.co.jp/info_and_news/show/1857?site_domain=kou>
 - 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://company.benesse.co.jp/notice/007.html>
 - 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://classi.jp/news/>
-- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://company.benesse.co.jp/notice/post.html>
-- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://faq.benesse.co.jp/info_and_news/show/1859?site_domain=help>
 - 取得結果: Remaining official links deferred by the per-run/per-article limit / <https://innovatopia.jp/cyber-security/cyber-security-news/125545/>
 
 ### 当社連結子会社のEストアーにおける不正アクセスの発生及びサービス一時停止に関するお知らせ
@@ -293,10 +293,10 @@
 
 自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
 
+- 取得結果: ValueError: PDF metadata needs review: publisher=True, date=False, title=True / <https://www.keio.co.jp/news/update/news_release/news_release2026/pdf/nr20261124_newsrelease.pdf>
+- 取得結果: ValueError: PDF metadata needs review: publisher=False, date=True, title=True / <https://www.arara.com/dcms_media/other/arara_20261204.pdf>
+- 取得結果: ValueError: PDF metadata needs review: publisher=False, date=False, title=True / <https://www.ppc.go.jp/files/pdf/261216_houdou.pdf>
 - 取得結果: ValueError: Cross-domain redirect requires review / <https://click.linksynergy.com/fs-bin/click?id=rWaqkuqAogY&offerid=2088109.5&type=3&subid=0>
-- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.watch.impress.co.jp/docs/series/kodera/2167659.html>
-- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.m2ri.jp/release/detail.html?id=751>
-- 取得結果: ValueError: Article encoding could not be read reliably / <https://www.rakuten-sec.co.jp/web/info/info20261124-04.html>
 - 取得結果: Remaining official links deferred by the per-run/per-article limit / <https://innovatopia.jp/cyber-security/cyber-security-news/124361/>
 
 ### ゆうちょ銀行、年末年始に確かめる別々の2件　国際送金の情報漏えいと、1月8〜12日の他行あて振込休止
@@ -337,10 +337,8 @@
 
 自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
 
+- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.hankoya.org/contents/press/20261214.html>
 - 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.cocos-jpn.co.jp/news/2026/notice/1222-126271.html>
-- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.bleague.jp/news_detail/id=669331>
-- 取得結果: ValueError: PDF metadata needs review: publisher=True, date=False, title=False / <https://www.mwt.co.jp/press/2026/press_20261215.pdf>
-- 取得結果: ValueError: PDF metadata needs review: publisher=False, date=False, title=False / <https://www.densan-s.co.jp/wp/wp-content/uploads/2026/12/20261215.pdf>
 - 取得結果: Remaining official links deferred by the per-run/per-article limit / <https://innovatopia.jp/cyber-security/cyber-security-news/124165/>
 
 ### 今日もどこかで情報漏えい 第55回「2026年11月の情報漏えい」情報漏えい見舞金 各社比較
@@ -567,17 +565,17 @@
 
 ### マイナポータル、約30万人分に漏えいの可能性　12/29〜1/4朝は閲覧も含めて全体が停止
 
-取得失敗 / 報道・公表日: 2026-12-25
+内容確認が必要 / 報道・公表日: 2026-12-25
 
 <https://innovatopia.jp/cyber-security/cyber-security-news/124157/>
 
 自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
 
-- 取得結果: HTTPError: HTTP Error 403: Forbidden / <https://shinsei.e-gov.go.jp/contents/maintenance/2026-12-25t1436330900_1862.html>
-- 取得結果: HTTPError: HTTP Error 403: Forbidden / <https://shinsei.e-gov.go.jp/contents/news/mhlw/2026-12-17t1350090900_1851.html>
-- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.nenkin.go.jp/oshirase/taisetu/kojin/2026/202612/1225.html>
-- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.nenkin.go.jp/oshirase/taisetu/jigyosho/2026/202612/1225.html>
-- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000160564_00056.html>
+- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.digital.go.jp/press/20261225_01>
+- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.digital.go.jp/press/20261225_01/FAQ>
+- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://myna.go.jp/html/info/index.html>
+- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.mhlw.go.jp/stf/newpage_78404.html>
+- 取得結果: ValueError: PDF metadata needs review: publisher=False, date=False, title=False / <https://www.mhlw.go.jp/content/11200000/001785558.pdf>
 - 取得結果: Remaining official links deferred by the per-run/per-article limit / <https://innovatopia.jp/cyber-security/cyber-security-news/124157/>
 
 ### cloud.configの運用レポート作成ツールおよび クラウド版GaiXerへの不正アクセスに関するお知らせ（第2報）
@@ -1019,8 +1017,8 @@
 
 自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
 
-- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://myna.go.jp/html/info/index.html>
 - 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.digital.go.jp/speech/minister-261222-01>
+- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://myna.go.jp/html/info/index.html>
 
 ### “顔出しナシのライブ配信”「REALITY」に不正アクセス、ユーザーID最大700万件など閲覧・流出　クリスマス前にサービス停止
 
@@ -1223,8 +1221,8 @@
 
 自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
 
-- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://1password.com/blog/security-incident-root-cause-remediation-nov-2026>
 - 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://1password.com/blog/security-incident-technical-analysis-nov-2026>
+- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://1password.com/blog/security-incident-root-cause-remediation-nov-2026>
 
 ### ノジマ、モバイル会員のメアドなど最大1848万件漏えい　社内のデータ分析用システムに不正アクセス
 
@@ -1318,22 +1316,22 @@
 
 自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
 
-- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://ascii.jp/elem/000/004/462/4462389/>
 - 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.watch.impress.co.jp/docs/news/2166154.html>
 - 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.eki-net.com/>
 - 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.jreast.co.jp/jreid/>
+- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://ascii.jp/elem/000/004/462/4462389/>
 
 ### SBIネオバンキングの銀行アプリ、提供先13行すべてで停止　口座番号など5行で漏えいか
 
-取得失敗 / 報道・公表日: 2026-12-18
+内容確認が必要 / 報道・公表日: 2026-12-18
 
 <https://innovatopia.jp/cyber-security/cyber-security-news/123268/>
 
 自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
 
+- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.watch.impress.co.jp/docs/news/2168679.html>
 - 取得結果: ValueError: PDF metadata needs review: publisher=True, date=False, title=True / <https://www.yamaguchibank.co.jp/portal/news/assets_news/news_20261217.pdf>
 - 取得結果: ValueError: PDF metadata needs review: publisher=False, date=True, title=True / <https://www.himegin.co.jp/new_csr/pdf/20261217_1.pdf>
-- 取得結果: HTTPError: HTTP Error 404: Not Found / <https://www.miyagin.co.jp/topics/info/388704>
 - 取得結果: Remaining official links deferred by the per-run/per-article limit / <https://innovatopia.jp/cyber-security/cyber-security-news/123268/>
 
 ### 当社グループサービスへの不正アクセスに関するお知らせ（第二報）
@@ -1644,8 +1642,8 @@
 
 自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
 
-- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.trendmicro.com/ja_jp/about/announce/announces-20261215-01.html>
 - 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerabilities-impacting-aspnet-and-net-framework-require-immediate-patching>
+- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.trendmicro.com/ja_jp/about/announce/announces-20261215-01.html>
 
 ### コロプラ、ジョーシスの認証情報悪用でファイル名146件流出　StageCrewも別システムに不正アクセス
 
@@ -1783,7 +1781,6 @@
 - 取得結果: ValueError: PDF metadata needs review: publisher=False, date=False, title=False / <https://www.nta.go.jp/files/000047321.pdf>
 - 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.npa.go.jp/bureau/cyber/countermeasures/phishing.html>
 - 取得結果: HTTPError: HTTP Error 404: Not Found / <https://times.abema.tv/articles/-/10297314>
-- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://dsk.ne.jp/news/jalan_data_breach_20271214.html>
 - 取得結果: Remaining official links deferred by the per-run/per-article limit / <https://innovatopia.jp/cyber-security/cyber-security-news/123074/>
 
 ### トレンドマイクロ、「.NET Framework」の脆弱性「NemesIIS」を悪用した攻撃でパートナーポータルの情報一部漏えいを発表　
@@ -1814,10 +1811,10 @@
 
 自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
 
-- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.hitomile.co.jp/topics/20261214_notice.html>
 - 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.justmyshop.com/top/info/info_2026121401.html>
 - 取得結果: HTTPError: HTTP Error 403: Forbidden / <https://www.kakuyasu.co.jp/corporate/20261214_information/index.html>
 - 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.m2ri.jp/release/detail.html?id=751>
+- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.hitomile.co.jp/topics/20261214_notice.html>
 
 ### トレンドマイクロもNemesIISで情報漏えい　自己増殖するワーム「Autohunt」も出現
 
@@ -2048,14 +2045,13 @@
 
 ### ニッセンの通販サイトに不正アクセス - 顧客の個人情報流出
 
-内容確認が必要 / 報道・公表日: 2026-12-14
+取得失敗 / 報道・公表日: 2026-12-14
 
 <https://www.security-next.com/194015>
 
 自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
 
-- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.nissen.co.jp/oshirase/261125/>
-- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.nissen.co.jp/oshirase/261208/>
+- 取得結果: HTTPError: HTTP Error 503: Service Unavailable / <https://www.nissen.co.jp/>
 
 ### 当社システムへの不正アクセスに関するお知らせ（第二報）
 
@@ -3154,8 +3150,8 @@
 
 自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
 
-- 取得結果: ValueError: PDF metadata needs review: publisher=True, date=True, title=True / <https://www.kyotobank.co.jp/news/2026/1202_01.pdf>
 - 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.nttdata.com/global/ja/news/release/2026/120200/>
+- 取得結果: ValueError: PDF metadata needs review: publisher=True, date=True, title=True / <https://www.kyotobank.co.jp/news/2026/1202_01.pdf>
 
 ### 連結子会社が運営するチャネルマネージャーへの不正アクセスの発生及び個人情報漏えいに関するお詫びとお知らせ
 
@@ -9873,13 +9869,14 @@
 
 ### ソースネクスト、ヤマトなど数十社2026年10月総まとめ第2弾　やまぬ情報漏えい2週間を振り返る
 
-内容確認が必要 / 報道・公表日: 2026-10-20
+取得失敗 / 報道・公表日: 2026-10-20
 
 <https://www.itmedia.co.jp/enterprise/articles/2610/20/news061.html>
 
 自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
 
-- 取得結果: ValueError: PDF metadata needs review: publisher=False, date=True, title=True / <https://www.access-company.com/wp-content/blogs.dir/3/files/2026/10/n261015.pdf>
+- 取得結果: HTTPError: HTTP Error 403: Forbidden / <https://www.fancl.jp/news/pdf/husei.pdf>
+- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.post.japanpost.jp/newsrelease/pressrelease/383542224171.html>
 - 取得結果: Remaining official links deferred by the per-run/per-article limit / <https://www.itmedia.co.jp/enterprise/articles/2610/20/news061.html>
 
 ### 相次ぐ個人情報漏えいの一因「A2B攻撃」　正体は20年前から言われ続けた“あの教訓”だった
@@ -10234,6 +10231,16 @@
 自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
 
 - 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://coconala.co.jp/news-20261009/>
+
+### 「コミックシーモア」で情報流出 - 影響など調査
+
+内容確認が必要 / 報道・公表日: 2026-10-19
+
+<https://www.security-next.com/191552>
+
+自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
+
+- 取得結果: Remaining official links deferred by the per-run/per-article limit / <https://www.security-next.com/191552>
 
 ### ソフトバンク、「My SoftBank」「My Y!mobile」「My Menu」サイトを一時停止、不正アクセスの試行を受け　アプリ版は利用可能
 
@@ -14362,35 +14369,35 @@
 
 - 取得結果: No direct official announcement link found / <https://www.security-next.com/160654>
 
-### 連続して3回メールを誤送信、メアド流出 - 篠栗町
+### ボランティア宛メールで誤送信、異なるファイル添付 - 大野城市
 
-内容確認が必要 / 報道・公表日: 2024-08-07
+内容確認が必要 / 報道・公表日: 2024-08-05
 
-<https://www.security-next.com/160565>
-
-自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
-
-- 取得結果: Remaining official links deferred by the per-run/per-article limit / <https://www.security-next.com/160565>
-
-### 教委でメール誤送信、ボランティアのメアド流出 - 五戸町
-
-内容確認が必要 / 報道・公表日: 2024-08-06
-
-<https://www.security-next.com/160506>
+<https://www.security-next.com/160411>
 
 自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
 
-- 取得結果: Remaining official links deferred by the per-run/per-article limit / <https://www.security-next.com/160506>
+- 取得結果: Remaining official links deferred by the per-run/per-article limit / <https://www.security-next.com/160411>
 
-### サーバを侵害され、個人情報が流出した可能性 - 三菱電機グループ会社
+### 個人情報約25万件の外部流出を確認 - KADOKAWA
 
-内容確認が必要 / 報道・公表日: 2024-08-06
+内容確認が必要 / 報道・公表日: 2024-08-05
 
-<https://www.security-next.com/160556>
+<https://www.security-next.com/160534>
 
 自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
 
-- 取得結果: Remaining official links deferred by the per-run/per-article limit / <https://www.security-next.com/160556>
+- 取得結果: Remaining official links deferred by the per-run/per-article limit / <https://www.security-next.com/160534>
+
+### 講習に関する連絡メールを異なる組織に誤送信 - デ協
+
+内容確認が必要 / 報道・公表日: 2024-08-02
+
+<https://www.security-next.com/160462>
+
+自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
+
+- 取得結果: Remaining official links deferred by the per-run/per-article limit / <https://www.security-next.com/160462>
 
 ### 税理士法人がランサム被害 - 個人情報流出の可能性
 
