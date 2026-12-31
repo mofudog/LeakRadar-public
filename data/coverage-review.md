@@ -1,6 +1,6 @@
 # 収集候補の確認状況
 
-確認日時: 2026-12-31T02:46:09+00:00
+確認日時: 2026-12-31T11:01:35+00:00
 
 記事単位の件数です。未掲載事故数・企業数ではありません。元の候補と理由は削除せず保存します。
 
@@ -9,7 +9,7 @@
 - 掲載対象外: 9件
 - 取得失敗: 150件
 - 公式発表の発見待ち: 663件
-- 内容確認が必要: 712件
+- 内容確認が必要: 710件
 - 未処理: 0件
 - 再確認が必要: 18件
 
@@ -4487,6 +4487,16 @@
 
 - 取得結果: URLError: <urlopen error timed out> / <https://www.yamada-denki.jp/>
 
+### 「Wallet Station」への不正アクセスによる個人情報漏えいに関するお詫びとお知らせ
+
+内容確認が必要 / 報道・公表日: 2026-11-20
+
+<https://www.release.tdnet.info/inbs/140120261120583076.pdf>
+
+自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
+
+- 取得結果: HTTP Error 404: Not Found / <https://www.release.tdnet.info/inbs/140120261120583076.pdf>
+
 ### 「KARTE」への不正アクセスに関する調査結果およびサービス再開の見通しのお知らせ
 
 内容確認が必要 / 報道・公表日: 2026-11-20
@@ -4495,7 +4505,7 @@
 
 自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
 
-- 取得結果: PDF metadata needs review: publisher=True, date=False, title=False / <https://www.release.tdnet.info/inbs/140120261119583758.pdf>
+- 取得結果: HTTP Error 404: Not Found / <https://www.release.tdnet.info/inbs/140120261119583758.pdf>
 
 ### 当社サービス「Cacoo」の再開の目処および不正アクセスに関する現在の状況について（第三報）
 
@@ -10232,16 +10242,6 @@
 
 - 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://coconala.co.jp/news-20261009/>
 
-### 「コミックシーモア」で情報流出 - 影響など調査
-
-内容確認が必要 / 報道・公表日: 2026-10-19
-
-<https://www.security-next.com/191552>
-
-自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
-
-- 取得結果: Remaining official links deferred by the per-run/per-article limit / <https://www.security-next.com/191552>
-
 ### ソフトバンク、「My SoftBank」「My Y!mobile」「My Menu」サイトを一時停止、不正アクセスの試行を受け　アプリ版は利用可能
 
 公式発表の発見待ち / 報道・公表日: 2026-10-19
@@ -14369,36 +14369,6 @@
 
 - 取得結果: No direct official announcement link found / <https://www.security-next.com/160654>
 
-### ボランティア宛メールで誤送信、異なるファイル添付 - 大野城市
-
-内容確認が必要 / 報道・公表日: 2024-08-05
-
-<https://www.security-next.com/160411>
-
-自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
-
-- 取得結果: Remaining official links deferred by the per-run/per-article limit / <https://www.security-next.com/160411>
-
-### 個人情報約25万件の外部流出を確認 - KADOKAWA
-
-内容確認が必要 / 報道・公表日: 2024-08-05
-
-<https://www.security-next.com/160534>
-
-自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
-
-- 取得結果: Remaining official links deferred by the per-run/per-article limit / <https://www.security-next.com/160534>
-
-### 講習に関する連絡メールを異なる組織に誤送信 - デ協
-
-内容確認が必要 / 報道・公表日: 2024-08-02
-
-<https://www.security-next.com/160462>
-
-自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
-
-- 取得結果: Remaining official links deferred by the per-run/per-article limit / <https://www.security-next.com/160462>
-
 ### 税理士法人がランサム被害 - 個人情報流出の可能性
 
 取得失敗 / 報道・公表日: 2024-08-02
@@ -14428,6 +14398,16 @@
 自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
 
 - 取得結果: URLError: <urlopen error \[SSL: CERTIFICATE_VERIFY_FAILED\] certificate verify failed: unable to get local issue / <https://tokyotamagoofficial.com/>
+
+### 特別支援学校で生徒の個人情報含むメディアを紛失 - 埼玉県
+
+内容確認が必要 / 報道・公表日: 2024-08-01
+
+<https://www.security-next.com/160301>
+
+自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
+
+- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.pref.saitama.lg.jp/a0603/news/news2026122501.html>
 
 ### 市立斎場職員が利用者情報を金銭目的で漏洩 - 八尾市
 
