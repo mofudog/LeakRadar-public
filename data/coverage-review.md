@@ -1,19 +1,44 @@
 # 収集候補の確認状況
 
-確認日時: 2026-12-31T18:49:01+00:00
+確認日時: 2027-01-01T00:41:45+00:00
 
 記事単位の件数です。未掲載事故数・企業数ではありません。元の候補と理由は削除せず保存します。
 
 - 掲載済み: 6件
 - 同一事案の別記事: 2件
 - 掲載対象外: 9件
-- 取得失敗: 149件
-- 公式発表の発見待ち: 663件
-- 内容確認が必要: 714件
+- 取得失敗: 148件
+- 公式発表の発見待ち: 664件
+- 内容確認が必要: 719件
 - 未処理: 0件
 - 再確認が必要: 18件
 
 ## 確認待ち
+
+### Google、テスト環境への不正アクセスにより「Gemini 4 Hydrogen/Carbon」のソースが窃取される　
+
+公式発表の発見待ち / 報道・公表日: 2027-01-01
+
+<https://internet.watch.impress.co.jp/docs/news/2168816.html>
+
+自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
+
+- 取得結果: No direct official announcement link found / <https://internet.watch.impress.co.jp/docs/news/2168816.html>
+
+### ZeroTier・Zoho・37signalsに不正アクセス　ネットワークの作り直しと偽の請求に注意
+
+内容確認が必要 / 報道・公表日: 2026-12-31
+
+<https://innovatopia.jp/cyber-security/cyber-security-news/127002/>
+
+自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
+
+- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://status.zerotier.com/posts/details/PEAUZTB>
+- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://docs.zerotier.com/incident-support-faq/>
+- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://blog.zoho.com/general/security-notice.html>
+- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.manageengine.com/blog/general/manageengine-customers-are-not-affected-by-the-zoho-security-incident.html>
+- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://37signals.com/notice/2026-12-30>
+- 取得結果: Remaining official links deferred by the per-run/per-article limit / <https://innovatopia.jp/cyber-security/cyber-security-news/127002/>
 
 ### 日本サッカー協会（JFA）運営の複数のサービスに不正アクセス
 
@@ -178,8 +203,8 @@
 
 自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
 
-- 取得結果: ValueError: Source exceeds discovery size limit / <https://www.j-credit.or.jp/>
 - 取得結果: ValueError: PDF metadata needs review: publisher=False, date=False, title=True / <https://www.j-credit.or.jp/security/pdf/card_information_leakage_guide.pdf>
+- 取得結果: ValueError: Source exceeds discovery size limit / <https://www.j-credit.or.jp/>
 
 ### イオンネットスーパーに不正アクセス、サービスを一時停止　影響範囲は調査中
 
@@ -1880,8 +1905,8 @@
 
 自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
 
-- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.toshibatec.co.jp/news/info/20261211-01.html>
 - 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://jvn.jp/jp/JVN29322985/index.html>
+- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.toshibatec.co.jp/news/info/20261211-01.html>
 
 ### イードが運営する2媒体の会員情報漏えい、業務システムの脆弱性を悪用
 
@@ -2328,9 +2353,9 @@
 
 自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
 
+- 取得結果: HTTPError: HTTP Error 404: NotFound / <https://www.techno-edge.net/frontend_preview.php/article/2026/11/20/5784.html?pickup_list_click2=true>
 - 取得結果: ValueError: Source exceeds discovery size limit / <https://www.mext.go.jp/content/20261203-mxt_jyohoka01-000053694_012.pdf>
 - 取得結果: HTTPError: HTTP Error 404: NotFound / <https://www.techno-edge.net/frontend_preview.php/article/2026/11/17/5747.html?pickup_list_click1=true>
-- 取得結果: HTTPError: HTTP Error 404: NotFound / <https://www.techno-edge.net/frontend_preview.php/article/2026/11/20/5784.html?pickup_list_click2=true>
 
 ### 発電設備の運転および電力供給に影響なし ～ JERA利用システムへ不正アクセス
 
@@ -2528,13 +2553,14 @@
 
 ### モンベルの顧客情報のべ439万件漏えい　「iCloudストレージ容量不足を装う不審なメールが届いた」申告も
 
-取得失敗 / 報道・公表日: 2026-12-09
+内容確認が必要 / 報道・公表日: 2026-12-09
 
 <https://www.itmedia.co.jp/news/article/2612/09/2000003852/>
 
 自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
 
-- 取得結果: URLError: <urlopen error timed out> / <https://www.montbell.jp/>
+- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.montbell.jp/generalpage/disp.php?id=1018>
+- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.montbell.jp/generalpage/disp.php?id=1019>
 
 ### 商品取寄システムに不正アクセス、個人情報が流出 - ダイソー
 
@@ -4507,6 +4533,26 @@
 自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
 
 - 取得結果: HTTP Error 404: Not Found / <https://www.release.tdnet.info/inbs/140120261120583076.pdf>
+
+### 「Wallet Station」への不正アクセスによる個人情報漏えいに関するお詫びと緊急点検の実施について（第２報）
+
+内容確認が必要 / 報道・公表日: 2026-11-20
+
+<https://www.release.tdnet.info/inbs/140120261120584369.pdf>
+
+自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
+
+- 取得結果: HTTP Error 404: Not Found / <https://www.release.tdnet.info/inbs/140120261120584369.pdf>
+
+### （開示事項の経過）「当社システムへの不正アクセスに関する調査結果のご報告（最終報告）」の公表について
+
+内容確認が必要 / 報道・公表日: 2026-11-20
+
+<https://www.release.tdnet.info/inbs/140120261120584383.pdf>
+
+自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
+
+- 取得結果: HTTP Error 404: Not Found / <https://www.release.tdnet.info/inbs/140120261120584383.pdf>
 
 ### 「KARTE」への不正アクセスに関する調査結果およびサービス再開の見通しのお知らせ
 
@@ -9908,10 +9954,10 @@
 
 自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
 
+- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.jpcert.or.jp/at/2026/at260030.html>
 - 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.cyber.go.jp/news/20261014.html>
 - 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.nict.go.jp/press/2026/10/13-1.html>
 - 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.soumu.go.jp/menu_kyotsuu/important/kinkyu02_000680.html>
-- 取得結果: ValueError: Source exceeds discovery size limit / <https://cynex.nict.go.jp/pdf/library/lettice/261013-01.pdf>
 - 取得結果: Remaining official links deferred by the per-run/per-article limit / <https://www.itmedia.co.jp/enterprise/articles/2610/20/news018.html>
 
 ### 日本企業狙う不正アクセスにAI　攻撃者が自律型侵入テスト「ARTEX」を悪用　GMOイエラエ調査
@@ -14449,6 +14495,19 @@
 自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
 
 - 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.city.funabashi.lg.jp/kurashi/zei/005/p152991.html>
+
+### 運営2サイトに不正アクセス、個人情報が流出 - シャープ
+
+内容確認が必要 / 報道・公表日: 2024-07-30
+
+<https://www.security-next.com/160299>
+
+自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
+
+- 取得結果: ValueError: Announcement date does not match the news time window / <https://corporate.jp.sharp/info/notices/261119-a.html>
+- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://corporate.jp.sharp/info/notices/261225-a.html>
+- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://corporate.jp.sharp/info/notices/261228-a.html>
+- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://corporate.jp.sharp/info/notices/261229-a.html>
 
 ### 約40万件の個人情報が流出した可能性 - ニデック子会社
 

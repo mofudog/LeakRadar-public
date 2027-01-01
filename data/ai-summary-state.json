@@ -324,10 +324,10 @@
       "version": "gemini-excerpts-v1",
       "model": "gemini-3.5-flash-lite",
       "source": "https://ssl4.eir-parts.net/doc/8601/tdnet/2891437/00.pdf",
-      "attemptedAt": "2026-12-20T06:25:00+00:00",
+      "attemptedAt": "2027-01-01T00:41:45+00:00",
       "state": "failed",
-      "error": "ungrounded_output",
-      "retryAfter": 1797834300.0
+      "error": "irrelevant_count",
+      "retryAfter": 1798850505.0
     },
     "88cbb9f2e32f9c17c330052c76200865d6a6c7921e3bde29e2b5bc84eee0f924": {
       "hash": "3017d431acd7dcb02cfc4155ca9ad889f5a0d62e91160405fa7e05bc966421c8",
@@ -375,10 +375,10 @@
       "version": "gemini-excerpts-v1",
       "model": "gemini-3.5-flash-lite",
       "source": "https://www.asahi-kasei.co.jp/pharma/oshirase_20261006.html",
-      "attemptedAt": "2026-12-20T06:25:00+00:00",
+      "attemptedAt": "2027-01-01T00:41:45+00:00",
       "state": "failed",
-      "error": "api_http_503",
-      "retryAfter": 1797834300.0
+      "error": "irrelevant_output",
+      "retryAfter": 1798850505.0
     },
     "38531642441b08dde07aa6d76fd1d70ed7236ec145596ea80ea1889e4be28e1c": {
       "hash": "8ea2a18d2cbd0907efbdac91e4a6e4a30ca2f3ab4d9dcb624a834843f17544d3",
@@ -3088,13 +3088,21 @@
       "passages": []
     },
     "ba56b5bbba97e9757de292982c695748dc304b27609fa442bfe8e1eaea5f4db6": {
-      "hash": "a60f32936b5e08db895941a67650250c89edf891f3a42150ac0f394222d87343",
+      "hash": "7e16ef5f26d97db509c1e4504ced4964e8202a623d35cde1061d4fb07a639b73",
       "version": "gemini-excerpts-v1",
       "model": "gemini-3.5-flash-lite",
       "source": "https://idom-inc.com/news/press/20261106-38772.html",
-      "attemptedAt": "2026-12-20T13:23:12+00:00",
+      "attemptedAt": "2027-01-01T00:41:45+00:00",
       "state": "success",
       "passages": [
+        {
+          "kind": "audience",
+          "quote": "対象となるのは、当社のロードサービスをご利用になったお客様に関する情報です。"
+        },
+        {
+          "kind": "items",
+          "quote": "・氏名 ・住所 ・電話番号 ・メールアドレス ・車両に関する情報(登録番号、車台番号等) ・事故・故障の受付に関する情報 ・金融機関の口座に関する情報(一部)"
+        },
         {
           "kind": "scale",
           "quote": "対象件数は694件です。これは、コピーされたデータのうち、当社に関係する漏えいの疑いがあるデータの件数です。"
@@ -4039,20 +4047,20 @@
       "version": "gemini-excerpts-v1",
       "model": "gemini-3.5-flash-lite",
       "source": "https://www.mizkan.co.jp/file.jsp?id=2021_Renewal/files/pdf/emg/news/oshirase17.pdf",
-      "attemptedAt": "2026-12-20T06:25:00+00:00",
+      "attemptedAt": "2027-01-01T00:41:45+00:00",
       "state": "failed",
-      "error": "ungrounded_output",
-      "retryAfter": 1797834300.0
+      "error": "irrelevant_output",
+      "retryAfter": 1798850505.0
     },
     "a4571a76f1647ccfdbbe61a221de05fb992aad767700b96d54a5dfc682086d97": {
       "hash": "076ed395d395c7576ae5c5bff8114fa7950c29423370705ae07ab189c9f42cd5",
       "version": "gemini-excerpts-v1",
       "model": "gemini-3.5-flash-lite",
       "source": "https://www.jreast.co.jp/press/2026/20261009_ho02.pdf",
-      "attemptedAt": "2026-12-20T06:25:00+00:00",
+      "attemptedAt": "2027-01-01T00:41:45+00:00",
       "state": "failed",
-      "error": "api_http_503",
-      "retryAfter": 1797834300.0
+      "error": "irrelevant_output",
+      "retryAfter": 1798850505.0
     },
     "9835d2b9308b4e4f0e2ecf37d856525088c801ab59ea19107bd9298c04e98543": {
       "hash": "69ecdf52d453e0c6738b5b1461156ddac5a541eb6f6ac087e20cde79da95e0bc",
@@ -5510,11 +5518,6 @@
     }
   },
   "requestTimes": [
-    1798668523.0,
-    1798668523.0,
-    1798668523.0,
-    1798668523.0,
-    1798668523.0,
     1798685169.0,
     1798685169.0,
     1798685169.0,
@@ -5529,6 +5532,11 @@
     1798742941.0,
     1798742941.0,
     1798742941.0,
-    1798742941.0
+    1798742941.0,
+    1798764105.0,
+    1798764105.0,
+    1798764105.0,
+    1798764105.0,
+    1798764105.0
   ]
 }
