@@ -1,19 +1,19 @@
 {
   "status": "partial",
-  "lastAttemptAt": "2027-01-01T08:29:14+00:00",
+  "lastAttemptAt": "2027-01-01T17:28:35+00:00",
   "lastSuccessAt": null,
-  "lastPartialSuccessAt": "2027-01-01T08:29:14+00:00",
-  "successfulFetches": 603,
+  "lastPartialSuccessAt": "2027-01-01T17:28:35+00:00",
+  "successfulFetches": 604,
   "failedFetches": 192,
-  "changedReviewedSources": 153,
+  "changedReviewedSources": 152,
   "automaticAnnouncements": 571,
-  "watchedDocumentCount": 741,
+  "watchedDocumentCount": 742,
   "watchedIndexCount": 52,
   "schedule": "毎時（GitHub Actionsの遅延・停止があり得ます）",
   "errors": [
     {
-      "url": "https://www.security-next.com/date/2027/01",
-      "error": "HTTPError: HTTP Error 404: Not Found"
+      "url": "https://internet.watch.impress.co.jp/docs/news/2162511.html",
+      "error": "IncompleteRead: IncompleteRead(9971 bytes read)"
     },
     {
       "url": "https://www.lashinbang.com/info/26357/",
@@ -481,7 +481,7 @@
     },
     {
       "url": "https://tixplus.jp/information/",
-      "error": "Source body could not be read"
+      "error": "HTTP Error 503: Service Unavailable"
     },
     {
       "url": "https://www.release.tdnet.info/inbs/140120261103563387.pdf",
@@ -783,16 +783,16 @@
   "fullyComprehensive": false,
   "summaryReviewedAt": "2026-10-25",
   "cloudRun": true,
-  "retentionStart": "2024-01-01",
+  "retentionStart": "2024-01-02",
   "newsDiscovery": {
-    "lastAttemptAt": "2027-01-01T08:29:14+00:00",
+    "lastAttemptAt": "2027-01-01T17:28:35+00:00",
     "feedCount": 9,
     "successfulFeeds": 9,
-    "successfulArchivePages": 0,
+    "successfulArchivePages": 1,
     "newsCandidates": 2229,
-    "newsArticlesChecked": 70,
+    "newsArticlesChecked": 69,
     "deferredNewsArticles": 0,
-    "officialFetches": 65,
+    "officialFetches": 100,
     "confirmedOfficialAnnouncements": 652,
     "pendingNewsArticles": 1422,
     "skippedReviewedArticles": 24,
@@ -837,7 +837,7 @@
       ]
     },
     "tdnet": {
-      "lastAttemptAt": "2027-01-01T08:31:31+00:00",
+      "lastAttemptAt": "2027-01-01T17:31:32+00:00",
       "listPagesChecked": 2,
       "documentsChecked": 20,
       "pendingListPages": 0,
@@ -860,7 +860,7 @@
     "noMatchingSources": 0,
     "failedSources": 5,
     "deferredSources": 156,
-    "lastError": "irrelevant_count",
+    "lastError": "ungrounded_output",
     "dailySafetyLimit": 100,
     "runSafetyLimit": 5
   },
@@ -880,11 +880,11 @@
   "coverageReport": "data/coverage-report.json",
   "candidateTriageCounts": {
     "out_of_scope": 9,
-    "needs_source_lookup": 664,
+    "needs_source_lookup": 663,
     "reopened": 18,
-    "fetch_failed": 147,
+    "fetch_failed": 146,
     "covered": 6,
-    "needs_review": 719,
+    "needs_review": 721,
     "duplicate": 2
   },
   "reviewBoard": "data/coverage-review.md",
