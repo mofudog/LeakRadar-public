@@ -1,16 +1,20 @@
 {
   "status": "partial",
-  "lastAttemptAt": "2027-01-01T23:42:57+00:00",
+  "lastAttemptAt": "2027-01-02T06:28:46+00:00",
   "lastSuccessAt": null,
-  "lastPartialSuccessAt": "2027-01-01T23:42:57+00:00",
-  "successfulFetches": 602,
+  "lastPartialSuccessAt": "2027-01-02T06:28:46+00:00",
+  "successfulFetches": 604,
   "failedFetches": 192,
   "changedReviewedSources": 153,
   "automaticAnnouncements": 571,
-  "watchedDocumentCount": 741,
+  "watchedDocumentCount": 742,
   "watchedIndexCount": 52,
   "schedule": "毎時（GitHub Actionsの遅延・停止があり得ます）",
   "errors": [
+    {
+      "url": "https://www.itmedia.co.jp/news/article/2610/20/2000002410/",
+      "error": "HTTPError: HTTP Error 503: Service Temporarily Unavailable"
+    },
     {
       "url": "https://www.lashinbang.com/info/26357/",
       "error": "HTTP Error 403: Forbidden"
@@ -716,10 +720,6 @@
       "error": "HTTP Error 403: Forbidden"
     },
     {
-      "url": "https://www.nttsolmare.com/press/2026/1127.html",
-      "error": "<urlopen error [Errno 104] Connection reset by peer>"
-    },
-    {
       "url": "https://corp.eplus.jp/press-release/1824/",
       "error": "HTTP Error 403: Forbidden"
     },
@@ -785,16 +785,16 @@
   "cloudRun": true,
   "retentionStart": "2024-01-02",
   "newsDiscovery": {
-    "lastAttemptAt": "2027-01-01T23:42:57+00:00",
+    "lastAttemptAt": "2027-01-02T06:28:46+00:00",
     "feedCount": 9,
     "successfulFeeds": 9,
     "successfulArchivePages": 1,
     "newsCandidates": 2231,
-    "newsArticlesChecked": 70,
+    "newsArticlesChecked": 69,
     "deferredNewsArticles": 0,
-    "officialFetches": 100,
+    "officialFetches": 42,
     "confirmedOfficialAnnouncements": 652,
-    "pendingNewsArticles": 1429,
+    "pendingNewsArticles": 1424,
     "skippedReviewedArticles": 24,
     "archiveCursors": {
       "Security NEXT 月別記事": [
@@ -837,7 +837,7 @@
       ]
     },
     "tdnet": {
-      "lastAttemptAt": "2027-01-01T23:45:52+00:00",
+      "lastAttemptAt": "2027-01-02T06:31:22+00:00",
       "listPagesChecked": 2,
       "documentsChecked": 20,
       "pendingListPages": 0,
@@ -846,9 +846,9 @@
   },
   "automaticSummaries": {
     "ready": 105,
-    "partial": 236,
-    "pending": 282,
-    "fetchFailed": 154
+    "partial": 237,
+    "pending": 281,
+    "fetchFailed": 153
   },
   "aiSummary": {
     "status": "active",
@@ -857,15 +857,15 @@
     "requestsLast24Hours": 20,
     "cachedSources": 176,
     "acceptedSources": 0,
-    "noMatchingSources": 0,
-    "failedSources": 5,
+    "noMatchingSources": 1,
+    "failedSources": 4,
     "deferredSources": 155,
-    "lastError": "irrelevant_output",
+    "lastError": "irrelevant_count",
     "dailySafetyLimit": 100,
     "runSafetyLimit": 5
   },
   "sourceRecovery": {
-    "fetches": 5,
+    "fetches": 6,
     "linkedDocuments": 15,
     "matchedAlternatives": 0,
     "pending": 4,
@@ -882,12 +882,12 @@
     "out_of_scope": 9,
     "needs_source_lookup": 663,
     "reopened": 18,
-    "fetch_failed": 146,
+    "fetch_failed": 148,
     "covered": 6,
-    "needs_review": 728,
+    "needs_review": 721,
     "duplicate": 2
   },
   "reviewBoard": "data/coverage-review.md",
-  "unresolvedNewsCandidates": 1555,
+  "unresolvedNewsCandidates": 1550,
   "deferredNewsCandidates": 0
 }

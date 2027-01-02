@@ -1,15 +1,15 @@
 # 収集候補の確認状況
 
-確認日時: 2027-01-01T23:42:57+00:00
+確認日時: 2027-01-02T06:28:46+00:00
 
 記事単位の件数です。未掲載事故数・企業数ではありません。元の候補と理由は削除せず保存します。
 
 - 掲載済み: 6件
 - 同一事案の別記事: 2件
 - 掲載対象外: 9件
-- 取得失敗: 146件
+- 取得失敗: 148件
 - 公式発表の発見待ち: 663件
-- 内容確認が必要: 728件
+- 内容確認が必要: 721件
 - 未処理: 0件
 - 再確認が必要: 18件
 
@@ -2459,13 +2459,14 @@
 
 ### ウェブサイトで顧客の個人情報が流出 - モンベル
 
-取得失敗 / 報道・公表日: 2026-12-10
+内容確認が必要 / 報道・公表日: 2026-12-10
 
 <https://www.security-next.com/194002>
 
 自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
 
-- 取得結果: URLError: <urlopen error timed out> / <https://www.montbell.jp/>
+- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.montbell.jp/generalpage/disp.php?id=1018>
+- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.montbell.jp/generalpage/disp.php?id=1019>
 
 ### 看護部の問い合わせフォームで個人情報が流出 - 広南病院
 
@@ -3195,8 +3196,8 @@
 
 自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
 
-- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.nttdata.com/global/ja/news/release/2026/120200/>
 - 取得結果: ValueError: PDF metadata needs review: publisher=True, date=True, title=True / <https://www.kyotobank.co.jp/news/2026/1202_01.pdf>
+- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.nttdata.com/global/ja/news/release/2026/120200/>
 
 ### 連結子会社が運営するチャネルマネージャーへの不正アクセスの発生及び個人情報漏えいに関するお詫びとお知らせ
 
@@ -9373,16 +9374,6 @@
 
 - 取得結果: HTTP Error 404: Not Found / <https://www.release.tdnet.info/inbs/140120261023555550.pdf>
 
-### 「侵入経路塞いだが、バックドアから……」不正アクセス105時間の攻防、分単位で報告　防災メールのアルカディア
-
-内容確認が必要 / 報道・公表日: 2026-10-22
-
-<https://www.itmedia.co.jp/news/article/2610/20/2000002426/>
-
-自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
-
-- 取得結果: Remaining official links deferred by the per-run/per-article limit / <https://www.itmedia.co.jp/news/article/2610/20/2000002426/>
-
 ### 大阪大、学生など7.8万人の情報漏えい　NECが無断で協力会社とデータ共有
 
 内容確認が必要 / 報道・公表日: 2026-10-22
@@ -10001,13 +9992,13 @@
 
 ### 「My SoftBank」サイト停止中　不正アクセスの試み検知　「My Y!mobile」も
 
-内容確認が必要 / 報道・公表日: 2026-10-20
+取得失敗 / 報道・公表日: 2026-10-20
 
 <https://www.itmedia.co.jp/news/article/2610/20/2000002410/>
 
 自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
 
-- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.softbank.jp/corp/news/press/sbkk/2026/20261019_01/>
+- 取得結果: HTTPError: HTTP Error 503: Service Temporarily Unavailable / <https://www.itmedia.co.jp/news/article/2610/20/2000002410/>
 
 ### メール配信のユミルリンクに不正アクセス　メアドなど約900万件漏えいか
 
@@ -14570,63 +14561,23 @@
 
 ### サイトが改ざん被害、情報流出は否定 - 秋田県立医療療育センター
 
-内容確認が必要 / 報道・公表日: 2024-07-17
+取得失敗 / 報道・公表日: 2024-07-17
 
 <https://www.security-next.com/159539>
 
 自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
 
-- 取得結果: Remaining official links deferred by the per-run/per-article limit / <https://www.security-next.com/159539>
+- 取得結果: URLError: <urlopen error timed out> / <https://www.airc.or.jp/>
 
 ### 食肉通販サイトが不正アクセス被害 - 顧客情報を外部送信
 
-内容確認が必要 / 報道・公表日: 2024-07-17
+取得失敗 / 報道・公表日: 2024-07-17
 
 <https://www.security-next.com/159749>
 
 自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
 
-- 取得結果: Remaining official links deferred by the per-run/per-article limit / <https://www.security-next.com/159749>
-
-### 侵害調査で個人情報の一部流出を確認 - 住友重機械工業
-
-内容確認が必要 / 報道・公表日: 2024-07-16
-
-<https://www.security-next.com/159735>
-
-自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
-
-- 取得結果: Remaining official links deferred by the per-run/per-article limit / <https://www.security-next.com/159735>
-
-### 児童相談所が児童の個人情報をメール誤送信 - 栃木県
-
-内容確認が必要 / 報道・公表日: 2024-07-12
-
-<https://www.security-next.com/159597>
-
-自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
-
-- 取得結果: Remaining official links deferred by the per-run/per-article limit / <https://www.security-next.com/159597>
-
-### 生徒の個人情報含む教務手帳を紛失 - 立命館守山高校
-
-内容確認が必要 / 報道・公表日: 2024-07-12
-
-<https://www.security-next.com/159531>
-
-自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
-
-- 取得結果: Remaining official links deferred by the per-run/per-article limit / <https://www.security-next.com/159531>
-
-### 小学校で児童の個人情報含む成績ファイルが所在不明 - 尾道市
-
-内容確認が必要 / 報道・公表日: 2024-07-11
-
-<https://www.security-next.com/159468>
-
-自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
-
-- 取得結果: Remaining official links deferred by the per-run/per-article limit / <https://www.security-next.com/159468>
+- 取得結果: URLError: <urlopen error timed out> / <https://official.niku-higasihara.co.jp/>
 
 ### 再就職支援者の個人情報を企業に誤送信 - 東京しごとセンター
 
@@ -14636,7 +14587,7 @@
 
 自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
 
-- 取得結果: Remaining official links deferred by the per-run/per-article limit / <https://www.security-next.com/159591>
+- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.metro.tokyo.lg.jp/information/press/2026/12/2026122801>
 
 ### 認定個人情報保護団体向けメールで誤送信、メアド流出 - 個情委
 
