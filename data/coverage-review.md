@@ -1,6 +1,6 @@
 # 収集候補の確認状況
 
-確認日時: 2027-01-02T14:32:59+00:00
+確認日時: 2027-01-02T20:03:06+00:00
 
 記事単位の件数です。未掲載事故数・企業数ではありません。元の候補と理由は削除せず保存します。
 
@@ -9,7 +9,7 @@
 - 掲載対象外: 9件
 - 取得失敗: 147件
 - 公式発表の発見待ち: 663件
-- 内容確認が必要: 722件
+- 内容確認が必要: 723件
 - 未処理: 0件
 - 再確認が必要: 18件
 
@@ -58,11 +58,11 @@
 
 自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
 
+- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://digital-madoguchi.com/spam-mail-check-own-domain/>
+- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html>
+- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/>
 - 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://status.zerotier.com/posts/details/PEAUZTB>
 - 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://docs.zerotier.com/incident-support-faq/>
-- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://blog.zoho.com/general/security-notice.html>
-- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.manageengine.com/blog/general/manageengine-customers-are-not-affected-by-the-zoho-security-incident.html>
-- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://37signals.com/notice/2026-12-30>
 - 取得結果: Remaining official links deferred by the per-run/per-article limit / <https://innovatopia.jp/cyber-security/cyber-security-news/127002/>
 
 ### 日本サッカー協会（JFA）運営の複数のサービスに不正アクセス
@@ -229,8 +229,8 @@
 
 自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
 
-- 取得結果: ValueError: PDF metadata needs review: publisher=False, date=False, title=True / <https://www.j-credit.or.jp/security/pdf/card_information_leakage_guide.pdf>
 - 取得結果: ValueError: Source exceeds discovery size limit / <https://www.j-credit.or.jp/>
+- 取得結果: ValueError: PDF metadata needs review: publisher=False, date=False, title=True / <https://www.j-credit.or.jp/security/pdf/card_information_leakage_guide.pdf>
 
 ### イオンネットスーパーに不正アクセス、サービスを一時停止　影響範囲は調査中
 
@@ -2374,9 +2374,9 @@
 
 自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
 
+- 取得結果: HTTPError: HTTP Error 404: NotFound / <https://www.techno-edge.net/frontend_preview.php/article/2026/11/17/5747.html?pickup_list_click1=true>
 - 取得結果: HTTPError: HTTP Error 404: NotFound / <https://www.techno-edge.net/frontend_preview.php/article/2026/11/20/5784.html?pickup_list_click2=true>
 - 取得結果: ValueError: Source exceeds discovery size limit / <https://www.mext.go.jp/content/20261203-mxt_jyohoka01-000053694_012.pdf>
-- 取得結果: HTTPError: HTTP Error 404: NotFound / <https://www.techno-edge.net/frontend_preview.php/article/2026/11/17/5747.html?pickup_list_click1=true>
 
 ### 発電設備の運転および電力供給に影響なし ～ JERA利用システムへ不正アクセス
 
@@ -9384,8 +9384,8 @@
 
 自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
 
-- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://jpn.nec.com/news/info/20261020.html>
 - 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.osaka-u.ac.jp/ja/news/topics/2026/10/21004>
+- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://jpn.nec.com/news/info/20261020.html>
 
 ### ドコモが一部サイトで緊急メンテナンス、現在は完了　不正アクセスは確認されず
 
@@ -14603,15 +14603,26 @@
 - 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.ppc.go.jp/legal/?ref=topslide>
 - 取得結果: Remaining official links deferred by the per-run/per-article limit / <https://www.security-next.com/159337>
 
-### オーディション応募者の情報流出、対象範囲が拡大 - Brave group
+### デザイン建材通販サイトに不正アクセス - 個人情報流出の可能性
 
 内容確認が必要 / 報道・公表日: 2024-07-04
 
-<https://www.security-next.com/159282>
+<https://www.security-next.com/159215>
 
 自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
 
-- 取得結果: ValueError: Announcement date does not match the news time window / <https://bravegroup.co.jp/news/12429/>
+- 取得結果: ValueError: Cross-domain redirect requires review / <https://hags-ec.com/>
+
+### サイバー攻撃受け障害、従業員情報流出の可能性 - パルグループHD
+
+内容確認が必要 / 報道・公表日: 2024-07-03
+
+<https://www.security-next.com/159217>
+
+自動取得の結果による作業分類です。内容確認・掲載不要の判断は完了していません。
+
+- 取得結果: ValueError: PDF metadata needs review: publisher=False, date=True, title=True / <https://www.palgroup.holdings/wp/wp-content/uploads/2026/12/9135dcaa02a132a5d949d1a7686a9acf.pdf>
+- 取得結果: ValueError: Publisher identity, scoped date or first-party announcement could not be confirmed / <https://www.palgroup.holdings/news/%e5%bd%93%e7%a4%be%e3%82%b7%e3%82%b9%e3%83%86%e3%83%a0%e3%81%b8%e3%81%ae%e4%b8%8d%e6%ad%a3%e3%82%a2%e3%82%af%e3%82%bb%e3%82%b9%e3%81%ab%e3%82%88%e3%82%8b-%e5%80%8b%e4%ba%ba%e6%83%85%e5%a0%b1/>
 
 ### 北海道産地直送センターに不正アクセス - クレカ不正利用の可能性
 

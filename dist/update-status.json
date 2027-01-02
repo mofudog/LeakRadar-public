@@ -1,16 +1,20 @@
 {
   "status": "partial",
-  "lastAttemptAt": "2027-01-02T14:32:59+00:00",
+  "lastAttemptAt": "2027-01-02T20:03:06+00:00",
   "lastSuccessAt": null,
-  "lastPartialSuccessAt": "2027-01-02T14:32:59+00:00",
-  "successfulFetches": 605,
-  "failedFetches": 191,
+  "lastPartialSuccessAt": "2027-01-02T20:03:06+00:00",
+  "successfulFetches": 603,
+  "failedFetches": 195,
   "changedReviewedSources": 153,
   "automaticAnnouncements": 573,
-  "watchedDocumentCount": 743,
+  "watchedDocumentCount": 744,
   "watchedIndexCount": 52,
   "schedule": "毎時（GitHub Actionsの遅延・停止があり得ます）",
   "errors": [
+    {
+      "url": "https://scan.netsecurity.ne.jp/article/2026/12/23/57141.html",
+      "error": "HTTPError: HTTP Error 404: Not Found"
+    },
     {
       "url": "https://www.lashinbang.com/info/26357/",
       "error": "HTTP Error 403: Forbidden"
@@ -477,7 +481,7 @@
     },
     {
       "url": "https://tixplus.jp/information/",
-      "error": "Source body could not be read"
+      "error": "HTTP Error 503: Service Unavailable"
     },
     {
       "url": "https://www.release.tdnet.info/inbs/140120261103563387.pdf",
@@ -680,12 +684,24 @@
       "error": "HTTP Error 404: Not Found"
     },
     {
+      "url": "https://www.release.tdnet.info/inbs/140120261122584562.pdf",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://www.release.tdnet.info/inbs/140120261123584551.pdf",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://www.release.tdnet.info/inbs/140120261124585268.pdf",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
       "url": "https://www.rokkatei.co.jp/news/info/20261121-25796/",
       "error": "HTTP Error 404: Not Found"
     },
     {
       "url": "https://www.mf-shogyo.co.jp/pdf/info-20261126-95.pdf",
-      "error": "The read operation timed out"
+      "error": "HTTP Error 503: Service Unavailable"
     },
     {
       "url": "https://www.attenir.co.jp/news/pdf/news_20261126.pdf",
@@ -779,18 +795,18 @@
   "fullyComprehensive": false,
   "summaryReviewedAt": "2026-10-25",
   "cloudRun": true,
-  "retentionStart": "2024-01-02",
+  "retentionStart": "2024-01-03",
   "newsDiscovery": {
-    "lastAttemptAt": "2027-01-02T14:32:59+00:00",
+    "lastAttemptAt": "2027-01-02T20:03:06+00:00",
     "feedCount": 9,
     "successfulFeeds": 9,
     "successfulArchivePages": 1,
     "newsCandidates": 2231,
-    "newsArticlesChecked": 70,
+    "newsArticlesChecked": 69,
     "deferredNewsArticles": 0,
-    "officialFetches": 92,
+    "officialFetches": 68,
     "confirmedOfficialAnnouncements": 654,
-    "pendingNewsArticles": 1424,
+    "pendingNewsArticles": 1425,
     "skippedReviewedArticles": 24,
     "archiveCursors": {
       "Security NEXT 月別記事": [
@@ -833,7 +849,7 @@
       ]
     },
     "tdnet": {
-      "lastAttemptAt": "2027-01-02T14:35:38+00:00",
+      "lastAttemptAt": "2027-01-02T20:05:44+00:00",
       "listPagesChecked": 2,
       "documentsChecked": 20,
       "pendingListPages": 0,
@@ -841,17 +857,17 @@
     }
   },
   "automaticSummaries": {
-    "ready": 105,
+    "ready": 104,
     "partial": 239,
-    "pending": 281,
-    "fetchFailed": 153
+    "pending": 282,
+    "fetchFailed": 156
   },
   "aiSummary": {
     "status": "active",
     "model": "gemini-3.5-flash-lite",
     "requestsThisRun": 5,
     "requestsLast24Hours": 20,
-    "cachedSources": 177,
+    "cachedSources": 175,
     "acceptedSources": 0,
     "noMatchingSources": 0,
     "failedSources": 5,
@@ -864,7 +880,7 @@
     "fetches": 6,
     "linkedDocuments": 16,
     "matchedAlternatives": 0,
-    "pending": 3,
+    "pending": 4,
     "failed": 2,
     "report": "data/source-recovery-report.md",
     "ocr": {
@@ -880,10 +896,10 @@
     "reopened": 18,
     "fetch_failed": 147,
     "covered": 6,
-    "needs_review": 722,
+    "needs_review": 723,
     "duplicate": 2
   },
   "reviewBoard": "data/coverage-review.md",
-  "unresolvedNewsCandidates": 1550,
+  "unresolvedNewsCandidates": 1551,
   "deferredNewsCandidates": 0
 }
