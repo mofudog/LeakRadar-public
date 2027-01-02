@@ -1,20 +1,16 @@
 {
   "status": "partial",
-  "lastAttemptAt": "2027-01-02T06:28:46+00:00",
+  "lastAttemptAt": "2027-01-02T14:32:59+00:00",
   "lastSuccessAt": null,
-  "lastPartialSuccessAt": "2027-01-02T06:28:46+00:00",
-  "successfulFetches": 604,
-  "failedFetches": 192,
+  "lastPartialSuccessAt": "2027-01-02T14:32:59+00:00",
+  "successfulFetches": 605,
+  "failedFetches": 191,
   "changedReviewedSources": 153,
-  "automaticAnnouncements": 571,
-  "watchedDocumentCount": 742,
+  "automaticAnnouncements": 573,
+  "watchedDocumentCount": 743,
   "watchedIndexCount": 52,
   "schedule": "毎時（GitHub Actionsの遅延・停止があり得ます）",
   "errors": [
-    {
-      "url": "https://www.itmedia.co.jp/news/article/2610/20/2000002410/",
-      "error": "HTTPError: HTTP Error 503: Service Temporarily Unavailable"
-    },
     {
       "url": "https://www.lashinbang.com/info/26357/",
       "error": "HTTP Error 403: Forbidden"
@@ -689,7 +685,7 @@
     },
     {
       "url": "https://www.mf-shogyo.co.jp/pdf/info-20261126-95.pdf",
-      "error": "HTTP Error 503: Service Unavailable"
+      "error": "The read operation timed out"
     },
     {
       "url": "https://www.attenir.co.jp/news/pdf/news_20261126.pdf",
@@ -785,15 +781,15 @@
   "cloudRun": true,
   "retentionStart": "2024-01-02",
   "newsDiscovery": {
-    "lastAttemptAt": "2027-01-02T06:28:46+00:00",
+    "lastAttemptAt": "2027-01-02T14:32:59+00:00",
     "feedCount": 9,
     "successfulFeeds": 9,
     "successfulArchivePages": 1,
     "newsCandidates": 2231,
-    "newsArticlesChecked": 69,
+    "newsArticlesChecked": 70,
     "deferredNewsArticles": 0,
-    "officialFetches": 42,
-    "confirmedOfficialAnnouncements": 652,
+    "officialFetches": 92,
+    "confirmedOfficialAnnouncements": 654,
     "pendingNewsArticles": 1424,
     "skippedReviewedArticles": 24,
     "archiveCursors": {
@@ -837,7 +833,7 @@
       ]
     },
     "tdnet": {
-      "lastAttemptAt": "2027-01-02T06:31:22+00:00",
+      "lastAttemptAt": "2027-01-02T14:35:38+00:00",
       "listPagesChecked": 2,
       "documentsChecked": 20,
       "pendingListPages": 0,
@@ -846,7 +842,7 @@
   },
   "automaticSummaries": {
     "ready": 105,
-    "partial": 237,
+    "partial": 239,
     "pending": 281,
     "fetchFailed": 153
   },
@@ -855,20 +851,20 @@
     "model": "gemini-3.5-flash-lite",
     "requestsThisRun": 5,
     "requestsLast24Hours": 20,
-    "cachedSources": 176,
+    "cachedSources": 177,
     "acceptedSources": 0,
-    "noMatchingSources": 1,
-    "failedSources": 4,
-    "deferredSources": 155,
+    "noMatchingSources": 0,
+    "failedSources": 5,
+    "deferredSources": 157,
     "lastError": "irrelevant_count",
     "dailySafetyLimit": 100,
     "runSafetyLimit": 5
   },
   "sourceRecovery": {
     "fetches": 6,
-    "linkedDocuments": 15,
+    "linkedDocuments": 16,
     "matchedAlternatives": 0,
-    "pending": 4,
+    "pending": 3,
     "failed": 2,
     "report": "data/source-recovery-report.md",
     "ocr": {
@@ -882,9 +878,9 @@
     "out_of_scope": 9,
     "needs_source_lookup": 663,
     "reopened": 18,
-    "fetch_failed": 148,
+    "fetch_failed": 147,
     "covered": 6,
-    "needs_review": 721,
+    "needs_review": 722,
     "duplicate": 2
   },
   "reviewBoard": "data/coverage-review.md",
